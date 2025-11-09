@@ -1,0 +1,10 @@
+#dynamic 0x808017
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= Our Daughter brings too many men\nin her house...\lI wonder what is she doing up\lthere...\land why do I talk about my\lfamily's issues with a complete\lstranger...

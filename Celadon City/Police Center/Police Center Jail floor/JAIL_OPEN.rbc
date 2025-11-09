@@ -1,0 +1,41 @@
+#dynamic 0x80216F 
+#org @start 
+checkflag 0x2C9 
+if 0x1 goto @done
+checkflag 0x2CD 
+if 0x1 goto @done  
+msgbox @question 0x5
+compare LASTRESULT 0x1
+if 0x1 goto @yes
+msgbox @no 0x6
+release
+end
+
+#org @question 
+= You have the key!\nDo you want to open the door?
+
+#org @yes  
+msgbox @sure 0x6
+setflag 0x2C9 
+sound 0019 
+setmaptile 0x5 0x9 0x281 0x0   
+setmaptile 0x6 0x9 0x281 0x0 
+setmaptile 0x5 0xA 0x281 0x0 
+setmaptile 0x6 0xA 0x281 0x0
+special 0x8E
+release 
+end 
+
+#org @done
+msgbox @flag 0x6 
+release 
+end 
+
+#org @no
+= I have to better think of a plan\nfirst...
+
+#org @sure 
+= The JAIL KEY fits!
+
+#org @flag 
+= The Cage is already opened.

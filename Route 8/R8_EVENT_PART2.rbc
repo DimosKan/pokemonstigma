@@ -1,0 +1,28 @@
+#dynamic 0x84ACFF 
+#org @start 
+lock 
+faceplayer 
+msgbox @ba1 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+pause 0x32 
+fadescreen 0x3 
+pause 0x32 
+fadescreen 0x2 
+msgbox @ba2 0x6
+warp 3 26 0xFF 0x47 0xB 
+
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @hero1 
+= [Player]: Stop messing with my mind!\nYou are going down both you and\lyour virus!
+
+#org @ba1 
+= BURIED ALIVE: You see,\nTEAM NIHILUS wasn't able to get to\lthe very end with the curse.\lBut I'm totally different from\lthese mortals...
+
+#org @ba2 
+= BURIED ALIVE: Then let it be,\nI am waiting for you\lin my cozy little tower\lto end this...\lIt's show time!

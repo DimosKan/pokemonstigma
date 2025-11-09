@@ -1,0 +1,94 @@
+#dynamic 0x800000
+#org @start 
+lock
+faceplayer
+setvar 0x8008 0x6
+call @unown
+checkflag 0xCD
+if 0x1 goto @done
+msgbox @1 MSG_YESNO '"Hello, there! Do you happen to\nha..."
+compare LASTRESULT 0x0
+if 0x1 goto @no
+call @trade
+compare 0x8004 0x6
+if 0x4 goto @no
+call @kik
+comparevars LASTRESULT 0x8009
+if 0x5 goto @joke
+call @kouk
+msgbox @2 MSG_KEEPOPEN '"Thanks!"
+setflag 0xCD
+release
+end
+
+'---------------
+#org @unown
+copyvar 0x8004 0x8008
+special2 LASTRESULT 0xFC
+copyvar 0x8009 LASTRESULT
+return
+
+'---------------
+#org @done
+msgbox @3 MSG_KEEPOPEN '"The [buffer2] that I traded you,\n..."
+release
+end
+
+'---------------
+#org @no
+msgbox @4 MSG_KEEPOPEN '"Well, if you don't want to[.]"
+release
+end
+
+'---------------
+#org @trade
+special 0x9F
+waitstate
+lock
+faceplayer
+copyvar 0x800A 0x8004
+return
+
+'---------------
+#org @kik
+copyvar 0x8005 0x800A
+special2 LASTRESULT 0xFF
+copyvar 0x800B LASTRESULT
+return
+
+'---------------
+#org @joke
+bufferpokemon 0x0 0x8009
+msgbox @5 MSG_KEEPOPEN '"Hmmm?\nThis isn't a [buffer1].\pTh..."
+release
+end
+
+'---------------
+#org @kouk
+copyvar 0x8004 0x8008
+copyvar 0x8005 0x800A
+special 0xFD
+special 0xFE
+waitstate
+lock
+faceplayer
+return
+
+
+'---------
+' Strings
+'---------
+#org @1
+= Hello, there! Do you happen to\nhave a [buffer1]?\pWould you agree to a trade for\nmy [buffer2]?
+
+#org @2
+= Thanks!
+
+#org @3
+= The [buffer2] that I traded you,\nhas it grown stronger?
+
+#org @4
+= Well, if you don't want to[.]
+
+#org @5
+= Hmmm?\nThis isn't a [buffer1].\pThink of me if you get one.

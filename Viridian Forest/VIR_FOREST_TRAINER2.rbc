@@ -1,0 +1,20 @@
+#dynamic 0x817693
+#org @start 
+lock 
+trainerbattle 0x1 0x032 0x0 @begin @defeat @later 
+
+#org @later 
+showsprite 11 
+msgbox @thief 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @begin 
+= BURGLAR: What are you doing here,\nkid?
+
+#org @defeat 
+= BURGLAR DONALD: This can't be!\nNO! NO! NO! NO!
+
+#org @thief  
+= BURGLAR DONALD: Oh no! I dropped\nthe HM I just stole!

@@ -1,0 +1,12 @@
+#dynamic 0x801967 
+#org @start 
+lock
+faceplayer
+msgbox @talk 0x6 
+release 
+end
+
+
+
+#org @talk 
+= I came to visit the CINNABAR GYM,\nbut it is closed at the moment\lbecause of the Clergy's\linterference.

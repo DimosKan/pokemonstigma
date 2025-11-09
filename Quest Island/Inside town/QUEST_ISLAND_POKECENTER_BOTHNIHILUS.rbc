@@ -1,0 +1,31 @@
+#dynamic 0x842C62 
+#org @start
+lock
+applymovement 2 @discussright  
+waitmovement 2 
+msgbox @nih1 0x6
+applymovement 3 @discussleft 
+waitmovement 3 
+msgbox @nih2 0x6 
+applymovement 2 @discussright  
+waitmovement 2 
+msgbox @nih3 0x6
+release 
+end 
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @nih1 
+= [red_fr]GRUNT: Well...\nhow are the kids doing?
+
+#org @nih2 
+= [red_fr]GRUNT: They are dying\nfrom happiness...
+
+#org @nih3
+= [red_fr]GRUNT: Sucks to be you...

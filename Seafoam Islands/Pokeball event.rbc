@@ -1,0 +1,44 @@
+#dynamic 0x800000
+#org @start 
+lock
+giveitem 0x156 0x1 MSG_FIND
+showsprite 6 
+clearflag 0x25D 
+applymovement 6 @go
+applymovement 0xFF @faceleft  
+waitmovement 6
+msgbox @1 0x6 
+giveitem 0x12D 0x1 MSG_OBTAIN
+msgbox @2 0x6 
+applymovement 6 @ungo 
+waitmovement 6
+setflag 0x25D
+hidesprite 6 
+release 
+end 
+
+#org @faceleft 
+#raw 0x3
+#raw 0xFE
+
+#org @go 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @ungo
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @1
+= [blue_fr]A legendary POK\h1BMON named\nARTICUNO used to live here... It\lis said to appear to doomed people\lwho are lost in icy mountains...\lStrangely enough it is gone now...\lBy the way, how did you manage to\lmake it down here?\lYou must be a skilled trainer\lindeed.\lI know what, you can have this.
+
+#org @2
+= [blue_fr]I hope the best of luck to you!

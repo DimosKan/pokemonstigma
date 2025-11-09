@@ -1,0 +1,14 @@
+'---------------
+#dynamic 0x811915
+#org @start 
+lock
+textcolor 0x0 
+faceplayer 
+msgbox @talk1 0x6 
+release 
+end 
+
+#org @talk1
+= What is happening to all these\npeople?
+
+

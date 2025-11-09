@@ -1,0 +1,14 @@
+#dynamic 0x80A4AA 
+#org @start
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2 
+msgbox @ba1 0x6
+pause 0x16 
+setvar 0x40?7
+warp 3 57 0 0xFF 0xFF
+end 
+
+
+#org @ba1 
+= [black_fr]BURIED ALIVE: You see...\nI'm lonely here...\lso very lonely...

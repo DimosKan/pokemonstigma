@@ -1,0 +1,22 @@
+#dynamic 0x800000
+
+#org @start
+lock
+textcolor 0x2
+countpokemon
+compare 0x800D 0x0
+if 0x1 goto @no_pokemon
+msgbox @1 0x6 
+release
+end
+
+#org @no_pokemon
+msgbox @2 0x6
+release
+end
+
+#org @1
+= PROF. ROSE is going to have her own\nradio show soon.\pThe program will be called PROF.\nROSE's POK\h1BMON SEMINAR.
+
+#org @2
+= I study POK\h1BMON as PROF. ROSE's\nAIDE.

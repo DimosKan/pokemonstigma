@@ -1,0 +1,162 @@
+'---------------
+#dynamic 0x800681
+#org @start 
+lock
+textcolor 0x0
+setflag 0x281
+setflag 0x277
+setflag 0x282 
+hidesprite 6 
+hidesprite 2 
+hidesprite 22 
+applymovement 0xFF @go 
+waitmovement 0xFF
+lockall
+special 0x113
+applymovement 0x7F @movecamera
+waitmovement 0x7F
+sound 0x0012
+setmaptile 0x1A 0x1 0x28E 0x1
+setmaptile 0x1A 0x2 0x296 0x0
+special 0x8E 
+clearflag 0x282
+sound 0x0008
+showsprite 6 
+applymovement 6 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 6
+special 0x114
+trainerbattle 0x1 0x1E 0x0 @before @after @later 
+
+
+#org @later 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @talkminion 0x6
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 6 @goback
+waitmovement 6
+setflag 0x282 
+hidesprite 6  
+pause 0x40 
+clearflag 0x277
+sound 0x0008
+showsprite 2
+applymovement 2 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 2
+special 0x114
+applymovement 2 @lookup 
+waitmovement 2 
+msgbox @lyra1 0x6 
+applymovement 2 @facedown 
+waitmovement 2 
+trainerbattle 0x1 0x1F 0x0 @before2 @after2 @later2 
+
+
+#org @later2
+msgbox @givebadge 0x6
+fanfare 0x13E
+msgbox @dadadan 0x6 
+waitfanfare 
+msgbox @badgeafter 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+giveitem 0x123 0x1 MSG_OBTAIN
+msgbox @TM 0x6
+setflag 0x277
+hidesprite 2
+clearflag 0x281
+showsprite 22
+setflag 0x283
+clearflag 0x27E
+setflag 0x821 
+setvar 0x4032 0x1 
+release 
+end 
+
+#org @lookup 
+#raw 0x1
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @movecamera 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @moveback 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @go 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @surprised
+#raw 0x1
+#raw 0x1C
+#raw 0x1C
+#raw 0x62
+#raw 0x0
+#raw 0xFE
+
+#org @gotobattle 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @goback 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+
+#org @dadadan
+= [black_fr]\v\h01 received the\nEXPLORATION BADGE!
+
+#org @before 
+= You thought you would go against\nthe GYM LEADER, LYRA, so easily?\lThink again!
+
+#org @after
+= What? How?\nI lost to such a newbie?\lThat's unthikable!
+
+#org @talkminion
+= I can't... believe it...\nI... I...\lMiss LYRAAAAAAAAAAAAA!
+
+#org @lyra1 
+= LYRA: Wow...\nto think she was THAT sensitive...
+
+#org @before2
+= LYRA: Nevermind that,\lIt's time for a serious fight.\lDon't you think, [Player]?
+
+#org @after2
+= LYRA: ETHAN was not kidding...\nYou are the something else!
+
+#org @givebadge 
+= LYRA: And so you rise victorious!\nFor a second time!\lBut keep in mind that your journey\lhas just begun!\lThis is your second BADGE.\lThe EXPLORATION BADGE!
+
+#org @badgeafter
+= LYRA: Other than the BADGE,\nI have to give you a useful TM.
+
+#org @TM
+= LYRA: WATER PULSE is an attack\nwith a pulsing blast of water.\lIt may also confuse the foe.

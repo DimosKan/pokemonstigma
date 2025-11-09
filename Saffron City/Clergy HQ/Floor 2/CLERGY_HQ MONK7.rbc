@@ -1,0 +1,13 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x8F 0x0 @begin @defeat
+msgbox @beaten 0x6 
+
+#org @begin 
+= Attention! Attention! A kid who\nis definitely not God just showed\lup!
+
+#org @defeat 
+= Who are you, people?!
+
+#org @beaten 
+= Who are you, people?!

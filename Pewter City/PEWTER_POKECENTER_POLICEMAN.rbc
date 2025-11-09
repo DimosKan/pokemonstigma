@@ -1,0 +1,11 @@
+#dynamic 0x802A2D
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk
+= You fuck with me, kid? You fuck\nwith the best!

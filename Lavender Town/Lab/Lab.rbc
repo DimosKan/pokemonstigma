@@ -1,0 +1,127 @@
+#dynamic 0x800000
+
+#org @start
+setvar 0x6003 0x1
+textcolor 0x2
+applymovement 0xFF @PlayerApproaches
+waitmovement 0x0
+checkgender
+compare 0x800D 0x1
+if 0x1 goto @girl
+showpokepic 0xFE 0x0 0x3
+applymovement 0x8 @StepTalkRight
+applymovement 0xFF @FaceLeft
+msgbox @1 0x6
+hidepokepic
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkDown
+applymovement 0x8 @FaceUp
+applymovement 0xFF @FaceUp
+msgbox @2 0x6
+hidepokepic
+showpokepic 0x100 0x0 0x3
+applymovement 0xFF @StepTalkUp
+applymovement 0x8 @FaceRight
+msgbox @3 0x6
+hidepokepic
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkDown
+applymovement 0x8 @FaceUp
+msgbox @4 0x6
+hidepokepic
+applymovement 0x4 @FaceRight
+showpokepic 0xFE 0x0 0x3
+applymovement 0x8 @Alma
+applymovement 0xFF @FaceLeft
+msgbox @5 0x6
+hidepokepic
+release
+end
+
+#org @girl
+showpokepic 0x100 0x0 0x3
+applymovement 0xB @StepTalkRight
+applymovement 0xFF @FaceLeft
+msgbox @1_girl 0x6
+hidepokepic
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkDown
+applymovement 0xB @FaceUp
+applymovement 0xFF @FaceUp
+msgbox @2 0x6
+hidepokepic
+showpokepic 0xFE 0x0 0x3
+applymovement 0xFF @StepTalkUp
+applymovement 0xB @FaceRight
+msgbox @3 0x6
+hidepokepic
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkDown
+applymovement 0xB @FaceUp
+msgbox @4 0x6
+hidepokepic
+applymovement 0x4 @FaceRight
+showpokepic 0x100 0x0 0x3
+applymovement 0xB @Alma
+applymovement 0xFF @FaceLeft
+msgbox @5_girl 0x6
+hidepokepic
+release
+end
+
+#org @PlayerApproaches
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @StepTalkRight
+#raw 0x24
+#raw 0xFE
+
+#org @FaceLeft
+#raw 0x2
+#raw 0xFE
+
+#org @FaceUp
+#raw 0x1
+#raw 0xFE
+
+#org @1
+= SELENA: Finally!\nWhat took you so long?
+
+#org @1_girl
+= RYAN: Finally!\nWhat took you so long?
+
+#org @StepTalkDown
+#raw 0x21
+#raw 0xFE
+
+#org @2
+= PROF. ROSE: Happy birthday,\n[Player].\pOh my God look at\nyourself!\pI almost didn't recognize you!\pSeems like yesterday when I was\nhelping your mother change \lyour diapers!
+
+#org @StepTalkUp
+#raw 0x22
+#raw 0xFE
+
+#org @3
+= [Player]: ...
+
+#org @4
+= PROF. ROSE: Your mom told me you\ncan't wait to become a Trainer!\pBut first, you need\na POK\h1BMON.\pLuckily, I have three left.\nSo, go on and pick one.\lThey are on that table.
+
+#org @FaceRight
+#raw 0x3
+#raw 0xFE
+
+#org @Alma
+#raw 0x55
+#raw 0xFE
+
+#org @5
+= SELENA: Choose fast!
+
+#org @5_girl
+= RYAN: Choose fast!

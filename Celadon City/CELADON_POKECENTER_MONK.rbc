@@ -1,0 +1,11 @@
+#dynamic 0x8035E3 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk
+= BANG! BANG! BANG! MATHAFAKAS!

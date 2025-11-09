@@ -1,0 +1,464 @@
+'---------------
+#dynamic 0x80769B
+#org @start
+lock
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+playsong 0x0155 0x0 
+msgbox @talkrival 0x6
+sound 0x0015 
+applymovement 0xFF @movehero
+waitmovement 0xFF
+applymovement 10 @moveinfected
+waitmovement 10
+trainerbattle 0x1 0x026 0x0 @begin @finish @later
+
+#org @later
+playsong 0x0155 0x0 
+applymovement 8 @moverival
+applymovement 0xFF @movehero2
+waitmovement 0xFF
+msgbox @talkrival2 0x6
+clearflag 0x264
+showsprite 1
+showsprite 2
+showsprite 3
+applymovement 1 @moveinfected1
+applymovement 2 @moveinfected2
+applymovement 3 @moveinfected3
+waitmovement 3
+msgbox @talkstephano 0x6 
+clearflag 0x265
+sound 0x0015 
+applymovement 1 @surprisedinfected
+applymovement 2 @surprisedinfected
+applymovement 3 @surprisedinfected
+applymovement 7 @surprisedinfected
+applymovement 10 @surprisedinfected
+waitmovement 10 
+pause 0x20 
+showsprite 4
+showsprite 5
+showsprite 6
+fadesong 0x133 
+applymovement 4 @movemonk1
+applymovement 5 @movemonk2
+applymovement 6 @movemonk3
+waitmovement 5
+msgbox @talkstephano2 0x6
+fadescreen 0x3
+pause 0x15 
+fadescreen 0x2
+sound 0x000E 
+applymovement 1 @death
+applymovement 2 @death
+applymovement 3 @death
+applymovement 7 @death
+applymovement 10 @death
+waitmovement 10
+setflag 0x264 
+setflag 0x263 
+hidesprite 1 
+hidesprite 2 
+hidesprite 3 
+hidesprite 7 
+hidesprite 10
+pause 0x30
+applymovement 4 @movemonk4
+waitmovement 4
+msgbox @talkmonk 0x6
+applymovement 4 @leavemonk1
+waitmovement 4
+applymovement 5 @leavemonk100
+waitmovement 5
+applymovement 8 @follow
+applymovement 0xFF @follow
+applymovement 5 @leavemonk3
+applymovement 4 @leavemonk3
+applymovement 6 @leavemonk3
+waitmovement 6
+setflag 0x265
+hidesprite 4
+hidesprite 5
+hidesprite 6
+fadesong 0x126 
+applymovement 8 @moverival3
+applymovement 0xFF @facedown
+waitmovement 8 
+msgbox @talkrival4 0x6 
+applymovement 8 @moverival4
+applymovement 0xFF @faceleft 
+waitmovement 8 
+setflag 0x25D 
+hidesprite 8 
+setvar 0x4016 0x1
+setvar 0x4017 0x1 
+setvar 0x4018 0x1 
+release 
+end
+
+#org @girl
+playsong 0x0155 0x0 
+msgbox @talkrival5 0x6
+sound 0x0015 
+applymovement 0xFF @movehero
+waitmovement 0xFF
+applymovement 10 @moveinfected
+waitmovement 10
+trainerbattle 0x1 0x026 0x0 @begin @finish @later1
+
+#org @later1
+playsong 0x0155 0x0 
+applymovement 12 @moverival
+applymovement 0xFF @movehero2
+waitmovement 0xFF
+msgbox @talkrival6 0x6
+clearflag 0x264
+showsprite 1
+showsprite 2
+showsprite 3
+msgbox @infectedattack 0x6
+applymovement 1 @moveinfected1
+applymovement 2 @moveinfected2
+applymovement 3 @moveinfected3
+waitmovement 3
+msgbox @talkstephano 0x6 
+applymovement 1 @surprisedinfected
+applymovement 2 @surprisedinfected
+applymovement 3 @surprisedinfected
+applymovement 7 @surprisedinfected
+applymovement 10 @surprisedinfected
+waitmovement 10
+pause 0x20
+clearflag 0x265
+showsprite 4
+showsprite 5
+showsprite 6
+fadesong 0x133 
+applymovement 4 @movemonk1
+applymovement 5 @movemonk2
+applymovement 6 @movemonk3
+waitmovement 5
+msgbox @talkstephano2 0x6
+fadescreen 0x3
+pause 0x15 
+fadescreen 0x2
+sound 0x000F 
+applymovement 1 @death
+applymovement 2 @death
+applymovement 3 @death
+applymovement 7 @death
+applymovement 10 @death
+waitmovement 10
+setflag 0x263 
+setflag 0x264 
+hidesprite 1
+hidesprite 2 
+hidesprite 3
+hidesprite 7 
+hidesprite 10 
+pause 0x30
+applymovement 4 @movemonk4
+waitmovement 4
+msgbox @talkmonk 0x6
+applymovement 4 @leavemonk1
+waitmovement 4
+applymovement 5 @leavemonk100
+waitmovement 5
+applymovement 12 @follow
+applymovement 0xFF @follow
+applymovement 5 @leavemonk3
+applymovement 4 @leavemonk3
+applymovement 6 @leavemonk3
+waitmovement 6
+waitmovement 5
+waitmovement 4
+setflag 0x265 
+hidesprite 4
+hidesprite 5
+hidesprite 6
+fadesong 0x126 
+applymovement 12 @moverival3
+applymovement 0xFF @facedown 
+waitmovement 12 
+msgbox @talkrival8 0x6
+applymovement 12 @moverival4
+applymovement 0xFF @faceleft 
+waitmovement 12 
+setflag 0x25E
+hidesprite 12
+setvar 0x4016 0x1
+setvar 0x4017 0x1 
+setvar 0x4018 0x1 
+release 
+end
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @facedown
+#raw 0x0
+#raw 0xFE
+
+#org @movehero
+#raw 0x62
+#raw 0x1F
+#raw 0x1F
+#raw 0x1F
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0x6
+#raw 0xFE
+
+#org @moveinfected
+#raw 0x4A
+#raw 0xFE
+
+#org @moverival
+#raw 0x3
+#raw 0x62
+#raw 0xFE
+
+#org @movehero2
+#raw 0x3
+#raw 0x62
+#raw 0xFE
+
+#org @moveinfected1
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x1
+#raw 0x11 
+#raw 0x2
+#raw 0xFE
+
+#org @moveinfected2
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x1
+#raw 0x11 
+#raw 0x2
+#raw 0xFE
+
+#org @moveinfected3
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x1
+#raw 0x11
+#raw 0xFE
+
+#org @surprisedinfected
+#raw 0x3
+#raw 0x65
+#raw 0xFE
+
+#org @movemonk1 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @movemonk2
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @movemonk3
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @death
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x1A
+#raw 0x60 
+#raw 0xFE
+
+#org @movemonk4
+#raw 0x23
+#raw 0xFE
+
+#org @movemonk5
+#raw 0x3
+#raw 0xFE
+
+#org @movemonk6
+#raw 0x2
+#raw 0x12
+#raw 0xFE
+
+#org @moverival2
+#raw 0x23
+#raw 0xFE
+
+#org @movemonk7
+#raw 0x2
+#raw 0xFE
+
+#org @leavemonk1
+#raw 0x3
+#raw 0x13
+#raw 0x0
+#raw 0x10
+#raw 0x10
+#raw 0x2
+#raw 0xFE
+
+#org @leavemonk100
+#raw 0x0
+#raw 0x10
+#raw 0x2
+#raw 0xFE
+
+#org @leavemonk3
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @leavemonk4 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x1
+#raw 0x11
+#raw 0x11
+#raw 0x2
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @leavemonk5
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x1
+#raw 0x11
+#raw 0x11
+#raw 0x2
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @follow
+#raw 0x1C 
+#raw 0x1C 
+#raw 0x0
+#raw 0x1C 
+#raw 0x1C 
+#raw 0x2
+#raw 0xFE
+
+#org @moverival3
+#raw 0x3
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @moverival4
+#raw 0x2
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @talkrival
+= SELENA: There are more of them\nover here! Please give me a hand!
+
+#org @talkrival2
+= SELENA: Oh my God,\nmore of them on the sight!
+
+#org @talkstephano
+= [black_fr]???: Leave this place, evil spirits!
+
+#org @talkstephano2
+= [black_fr]STEPHANO: Disappear\nin the name of God!
+
+#org @talkmonk
+= [black_fr]MONK: Good job, Mister STEPHANO.\nLet's get going now...
+
+#org @talkrival4
+= SELENA: What the hell?!\nWhat happened to those creatures?\lWhat is the clergy doing here?\lLet's go find out!
+
+#org @talkrival5
+= RYAN: There are more of them\nover here! Please give me a hand!
+
+#org @talkrival6
+= RYAN: Oh my God,\nmore of them on the sight!
+
+#org @talkrival8
+= RYAN: What the hell?!\nWhat happened to those creatures?\lWhat is the clergy doing here?\lLet's go find out!
+
+#org @begin
+= INFECTED: GAAAAAH!
+
+#org @finish
+= The infected trainer fell on his\nknees and he is unable to move.
+
+#org @infectedattack
+= GURAAAAH!

@@ -1,0 +1,9 @@
+#dynamic 0x808017
+#org @start
+lock  
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= Guys... There is no way that monks\nwill save us, right?

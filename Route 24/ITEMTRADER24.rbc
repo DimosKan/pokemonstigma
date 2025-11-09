@@ -1,0 +1,132 @@
+#dynamic 0x81BDFA 
+#org @start 
+lockall
+textcolor 0x0 
+faceplayer 
+checkflag 0x2C8
+if 0x1 goto @done
+msgbox @akyro 0x6 
+
+#org @done
+checkitem 0x176 0x1 
+compare 0x800D 0x1 
+if 0x4 goto @got 
+msgbox @nope 0x6 
+release 
+end 
+
+#org @got
+msgbox @nope 0x6 
+sound 0x15 
+applymovement 10 @surp 
+waitmovement 10 
+msgbox @talk 0x5 
+compare LASTRESULT 0x1
+if 0x1 goto @yes
+msgbox @no 0x6
+
+#org @yes
+pause 0x20 
+msgbox @action 0x6 
+pause 0xA
+msgbox @love 0x6 
+removeitem 0x176 0x1 
+giveitem 0x171 0x1 MSG_OBTAIN
+setflag 0x24C
+msgbox @talk1 0x6
+applymovement 0xFF @facedown 
+compare PLAYERFACING 0x3 
+if 0x1 goto @left
+compare PLAYERFACING 0x2 
+if 0x1 goto @up 
+compare PLAYERFACING 0x4
+if 0x1 goto @right 
+compare PLAYERFACING 0x1
+if 0x1 goto @down 
+
+#org @left 
+applymovement 10 @leavenow 
+waitmovement 0x0 
+msgbox @hero1 0x6
+hidesprite 10 
+release
+end 
+
+#org @right 
+applymovement 10 @leavenow 
+waitmovement 0x0 
+msgbox @hero1 0x6 
+hidesprite 10 
+release
+end 
+
+#org @up
+applymovement 10 @leavenowup
+waitmovement 0x0 
+msgbox @hero1 0x6
+hidesprite 10  
+release
+end 
+
+#org @down 
+applymovement 10 @leavenow 
+waitmovement 0x0 
+msgbox @hero1 0x6 
+hidesprite 10 
+release
+end 
+
+
+#org @leavenowup
+#raw 0x13 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @leavenow 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @facedown 
+#raw 0x2D
+#raw 0xFE
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @nope  
+= I always wanted to become a\nmillionare. You know, having a\lboat, men, drugs...\lIf only I had a SAPPHIRE\lto sell...
+
+#org @no
+= Oh well...\nI guess dreams don't\lcome true anyway...
+
+#org @akyro  
+= If I were a rich woman...\ndeebee deebee deebee deebee\ldeebee deebee deebe tam.
+
+#org @talk 
+= What is this? Are you sure I can\nhave this SAPPHIRE?
+
+#org @love
+= Thank you, young boy. I have\nnothing special to give you\lin return,\lbut you can have this...
+
+#org @action 
+= [black_fr][Player] gives the SAPPHIRE\ncrystal to the ambitious lady.
+
+#org @talk1 
+= I am going to fucking\nNIMBASA CITY!!!
+
+#org @hero1 
+= [Player]: ...

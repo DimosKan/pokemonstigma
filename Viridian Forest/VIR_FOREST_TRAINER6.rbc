@@ -1,0 +1,16 @@
+#dynamic 0x8017FB
+#org @start 
+faceplayer  
+trainerbattle 0x0 0x036 0x0 @begin @defeat 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @begin 
+= BURGLAR: There are so many bugs\nhere!
+
+#org @defeat 
+= Bugs are evil!
+
+#org @talk 
+= BURGLAR: Begone, foul beings!

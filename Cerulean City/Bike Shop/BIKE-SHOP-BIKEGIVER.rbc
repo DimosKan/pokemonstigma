@@ -1,0 +1,33 @@
+#dynamic 0x801737
+#org @start 
+lock 
+faceplayer 
+msgbox @talkguy 0x6 
+giveitem 0x168 1 MSG_OBTAIN 
+waitfanfare 
+msgbox @talkguy2 0x6 
+closeonkeypress 
+applymovement 1 @goup 
+waitmovement 1 
+setflag 0x2b3 
+hidesprite 1 
+pause 0x30
+msgbox @talkhero 0x6 
+release
+end
+
+
+
+#org @goup 
+#raw 0x11
+#raw 0x11
+#raw 0xFE 
+
+#org @talkhero 
+= [Player]: What the hell?!
+
+#org @talkguy 
+= Why the hell am I stepping on the\ndesk?!\lAnyway... You seem to be a\ltrainer, right?\lWith all these infected freaks\laround you won't last a moment.\lThe hordes will rip your flesh\loff, they will tear you apart and\lthey will rape you to death..\lAnd you will die..\lI'm sad now.. I don't want to\llive on this planet anymore..\lPlease take my bike..
+
+#org @talkguy2 
+= Well... See ya!

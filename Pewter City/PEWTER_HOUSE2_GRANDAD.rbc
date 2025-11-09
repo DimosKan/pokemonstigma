@@ -1,0 +1,11 @@
+#dynamic 0x802CA1
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+giveitem 0x0CF 0x1 MSG_OBTAIN
+release 
+end 
+
+#org @talk 
+= I am teaching my son traditional\nChinese Karate. Here, you can have\lthis, it may help you practice\lyour Karate too!

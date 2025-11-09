@@ -1,0 +1,31 @@
+#dynamic 0x80A4AA 
+#org @start 
+textcolor 0x0 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @ba1 0x6
+applymovement 0xFF @discussdown
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+fadescreen 0x3
+setflag 0x22D
+hidesprite 1
+pause 0x20 
+fadescreen 0x2
+setvar 0x40C2 0x1 
+release 
+end 
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @ba1 
+= [black_fr]BURIED ALIVE: Nature will recover\nitself, but every being will be\ldead...\lAn empty world only for desperate\lsouls wandering aimlessly for all\leternity...
+
+#org @hero1 
+= [Player]: No, NO! \nYou are lying!\lThis can't be true!

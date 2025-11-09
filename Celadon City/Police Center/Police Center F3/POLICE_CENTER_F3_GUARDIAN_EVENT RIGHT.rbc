@@ -1,0 +1,205 @@
+#dynamic 0x801717
+#org @start 
+lock 
+textcolor 0x0  
+trainerbattle 0x1 0x85 0x0 @begin @defeat @later
+
+#org @later 
+trainerbattle 0x1 0x86 0x0 @begin2 @defeat2 @later2
+
+#org @later2
+applymovement 1 @faceright
+applymovement 2 @faceleft 
+msgbox @guard 0x6 
+applymovement 1 @discussright 
+waitmovement 1
+setvar 0x8004 0x2
+setvar 0x8005 0x2
+setvar 0x8006 0xA
+setvar 0x8007 0x3
+special 0x136
+msgbox @pol1 0x6
+clearflag 0x25D 
+showsprite 4
+applymovement 4 @boom 
+waitmovement 4
+sound 0x000E
+applymovement 0xFF @faceleft  
+applymovement 1 @leavepolice1 
+waitmovement 1
+setflag 0x2CD 
+hidesprite 1  
+applymovement 2 @discussleft 
+msgbox @pol2 0x6 
+applymovement 4 @discussright 
+waitmovement 4 
+msgbox @guard2 0x6 
+applymovement 4 @discussright 
+waitmovement 4 
+msgbox @dickslap 0x6 
+applymovement 2 @discussleft 
+msgbox @pol3 0x6 
+applymovement 4 @discussright 
+waitmovement 4 
+msgbox @guard3 0x6 
+applymovement 4 @discussright 
+waitmovement 4 
+msgbox @dickslap 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 3 @leer2
+waitmovement 3 
+msgbox @dickslap 0x6 
+msgbox @guardspecial 0x6
+applymovement 2 @leavepolice2
+setflag 0x2CE
+hidesprite 2
+waitmovement 2 
+msgbox @mommy 0x6
+applymovement 4 @comeguard 
+waitmovement 4
+msgbox @guard4 0x6 
+applymovement 0xFF @faceup 
+waitmovement 0xFF
+msgbox @hero2 0x6 
+applymovement 4 @discussdown
+waitmovement 4 
+trainerbattle 0x1 0x87 0x0 @begin3 @defeat3 @later4 
+ 
+#org @later4 
+pause 0x40 
+applymovement 4 @leavepolice2 
+waitmovement 4
+hidesprite 4  
+setflag 0x25D 
+release  
+end 
+
+#org @comeguard
+#raw 0x13
+#raw 0x0 
+#raw 0xFE 
+
+#org @leer2
+#raw 0x0
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0xFE
+
+#org @leer1 
+#raw 0x0
+#raw 0x1C
+#raw 0x1C
+#raw 0x2
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @leavepolice2 
+#raw 0x1E
+#raw 0x1E
+#raw 0xFE
+
+#org @leavepolice1 
+#raw 0x4C
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#org @boom 
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#org @begin 
+= How did you manage to pass\nthrough the PARADOX brothers?!\lImpossibru!
+
+#org @defeat 
+= Reported Verbal abuse!
+
+#org @begin2 
+= We are the guardians of the\nguardian of the exit door! That\lmeans you shall not pass through\lus! Or else, the GUARDIAN will\ldickslap us!
+
+#org @defeat2 
+= Damn! If we don't stop you, we\nwill all be in big trouble!
+
+#org @guard 
+= GUARDIAN:What the hell is going\non?!
+
+#org @mommy
+= MMMMMOOOOMYYYYYY!!! 
+
+#org @pol1 
+= POLICEMEN: Oh no! Here it comes!
+
+#org @pol2 
+= POLICEMAN: Master, please! We did\neverything we could!
+
+#org @guard2 
+= GUARDIAN: No, you did not!\nIf you had done your best that\lcrazy son of a criminal whore\lwouldn't be here fucking your\lasses!
+
+#org @pol3 
+= POLICEMAN: Please! Spare me!
+
+#org @guard3 
+= GUARDIAN: NO!
+
+#org @hero1 
+= [Player]: Stop dickslaping the\nguardians who guarded you who\lguarded the exit door!
+
+#org @guard4 
+= GUARDIAN: So, you are the crazy\nson of a criminal whore who is\ltrying to break out of our\loffice!
+
+#org @hero2 
+= [Player]: That's not very polite,\nyou know...
+
+#org @begin3 
+= GUARDIAN: I DON'T FUCKING CARE IF\nIT IS FUCKING POLITE!!!\lALL I FUCKING CARE IS HOW I WILL\lFUCKING FUCK YOU UP THROUGH YOUR\lFUCKED ASS!!!\lYOU SHALL FACE THE GUARDIAN OF THE\lDOOR!
+
+#org @defeat3 
+= FUCK! I screwed up!\nHow comes I lost to a fucking\lcrazy son of a criminal whore!?\lI better inform the Commander!
+
+#org @dickslap 
+= [black_fr]DICKSLAP 
+
+#org @guardspecial 
+= GUARDIAN: Leave at once! I don't\nwant to see your face anymore in\lmy life!
+

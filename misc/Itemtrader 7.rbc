@@ -1,0 +1,71 @@
+#dynamic 0x81BDFA 
+#org @start 
+lockall
+textcolor 0x0 
+faceplayer 
+checkflag 0x24C
+if 0x1 goto @done
+msgbox @akyro 0x6 
+
+#org @done
+checkflag 0x24D
+if 0x1 goto @telos 
+checkitem 0x171 0x1 
+compare 0x800D 0x1 
+if 0x4 goto @got 
+msgbox @nope 0x6 
+release 
+end 
+
+#org @got
+msgbox @akyro 0x6 
+sound 0x15 
+applymovement 4 @surp 
+waitmovement 4 
+msgbox @talk 0x5 
+compare LASTRESULT 0x1
+if 0x1 goto @yes
+msgbox @no 0x6
+
+#org @yes
+msgbox @action 0x6 
+pause 0xA
+msgbox @love 0x6 
+removeitem 0x171 0x1 
+giveitem 0x173 0x1 MSG_OBTAIN
+setflag 0x24D
+release
+end 
+
+#org @telos 
+msgbox @talkative 0x6 
+release 
+end 
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+
+#org @talkative
+= Didn't I tell you to leave?
+
+#org @nope  
+= I'm not getting paid enough for\nthis job...
+
+#org @no
+= Please!!!I will literally give\nyou anything for this TEA!
+
+#org @akyro  
+= I'm not getting paid enough for\nthis job...\lWe are rebuilding a whole route\lwith only a dozen of workers!\lThis is unspeakable! I will\lcomplain to the contractor!\lDamn I'm getting salty...\land thirsty...
+
+#org @talk 
+= Is that a TEA?!\nOh my god! IS THAT REALLY A\lDRINKABLE LIQUID RIGHT THERE?\lGive it to me please! I will give\lyou anything you want!
+
+#org @love
+= Thank you very much,\nyoung trainer!\lBut it is not safe for\lyou here until the construction\lis finished.\lI know!\lWhy don't\lyou take this ticket and go to a\lvacation!\lI'm sure you will be much\lsafer there!
+
+#org @action 
+= [black_fr][Player] gives the TEA to the\nthirstful worker.
+
+

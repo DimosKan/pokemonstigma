@@ -1,0 +1,24 @@
+#dynamic 0x8017C3
+#org @start 
+
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+
+#org @boy 
+hidesprite 1 
+setvar 0x6023 0x0 
+setflag 0x260
+release 
+end 
+
+#org @girl
+hidesprite 2 
+setvar 0x6023 0x0 
+setflag 0x261
+release 
+end 

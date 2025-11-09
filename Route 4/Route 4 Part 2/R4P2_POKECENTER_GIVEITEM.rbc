@@ -1,0 +1,27 @@
+#dynamic 0x80593C 
+#org @start 
+lock 
+faceplayer 
+checkflag 0x2A6
+if 0x1 goto @done 
+msgbox @talkgive 0x6 
+release 
+end 
+
+#org @done 
+msgbox @talk 0x6
+release 
+end 
+
+#org @talkgive
+msgbox @giveit 0x6 
+giveitem 15 0x5 MSG_OBTAIN 
+setflag 0x2A6 
+release 
+end 
+
+#org @talk 
+= When you die, can I have your\nPOK\h1BMON?
+
+#org @giveit 
+= You really want to go to MT. MOON?\nIf you do so, I'm pretty\lsure that you will suffer\la miserably painful death.\lBut you can have these anyway.

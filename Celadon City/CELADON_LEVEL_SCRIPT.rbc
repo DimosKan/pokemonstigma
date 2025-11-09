@@ -1,0 +1,32 @@
+#dynamic 0x8035E3 
+#org @start 
+lock
+setvar 0x6054 0x0  
+msgbox @talk1 0x6 
+closeonkeypress 
+msgbox @talk2 0x6 
+closeonkeypress 
+msgbox @talk3 0x6 
+closeonkeypress 
+pause 0x40 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @talkhero 0x6 
+release
+end 
+
+#org @discussdown  
+#raw 0x21
+#raw 0xFE
+
+#org @talk1 
+= INFECTED: Graaaahhhh!!
+
+#org @talk2 
+= MONK: Return to the depths of\nhell, evil creatures!
+
+#org @talk3 
+= [blue_fr]OFFICER: Order shall prevail,\nput your hands up in the air!
+
+#org @talkhero 
+= [Player]: What the...? 

@@ -1,0 +1,12 @@
+#dynamic 0x801967 
+#org @start 
+lock
+faceplayer
+msgbox @talk 0x6 
+release 
+end
+
+
+
+#org @talk 
+= Who the fuck are you and what are\nyou doing in my house?

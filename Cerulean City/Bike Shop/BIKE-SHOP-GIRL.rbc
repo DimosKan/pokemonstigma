@@ -1,0 +1,32 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+faceplayer 
+checkflag 0x454 
+if 0x1 goto @done 
+msgbox @talkgirl 0x6 
+closeonkeypress 
+msgbox @talkhero 0x6 
+closeonkeypress 
+msgbox @talkgirl2 0x6 
+closeonkeypress
+release 
+end 
+
+#org @done 
+msgbox @flagdone 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talkgirl
+= Look at my bike,\nmy bike is amazing!
+
+#org @talkhero
+= [Player]: Errrr... No. I'm not going to\nlisten to the whole song.
+
+#org @talkgirl2
+= But... But... 
+
+#org @flagdone 
+= Ok, I got it... No more singing\nfor you, you bad boy...

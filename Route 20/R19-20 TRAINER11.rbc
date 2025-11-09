@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 053 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= Day 23, still waiting to get a\nGYARADOS...
+
+#org @defeat 
+= What do you mean I can't fish\na GYARADOS with an OLD ROD.
+
+#org @beaten 
+= What do you mean I can't fish\na GYARADOS with an OLD ROD.

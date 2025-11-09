@@ -1,0 +1,12 @@
+'---------------
+#dynamic 0x802812
+#org @start
+setflag 0x264
+setflag 0x265
+hidesprite 1 
+hidesprite 2 
+hidesprite 3 
+hidesprite 4 
+hidesprite 5 
+hidesprite 6 
+end 

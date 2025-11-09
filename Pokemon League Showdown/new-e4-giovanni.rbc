@@ -1,0 +1,32 @@
+@dynamic 0x800000
+#org @start
+textcolor 0x0
+faceplayer
+checkflag 0xEF
+if 0x1 goto @next
+msgbox @1 MSG_NORMAL
+pause 0x20
+msgbox @2 MSG_NORMAL
+pause 0x20
+trainerbattle 0x1 0xF7 0x0 @3 @4 @next
+
+#org @next
+msgbox @5 MSG_NORMAL
+setflag 0xEF
+release
+end
+
+#org @1
+= GIOVANNI: Fufufufufu...\nOh, hi there!\lIt is nice to meet you there,\lyoung ten year-old challenger that\ltotally looks like that stupid\lRED kid!
+
+#org @2
+= [player]: Err, nice to meet you too,\nsir...\lWait, aren't you GIOVANNI,\lthe Head of TEAM ROCKET?!\lWeren't you supposed to be\la wanted criminal?!
+
+#org @3
+= GIOVANNI: Well...\nNow that you put it that way, yup,\lI'm that criminal guy.\lLook child, the years have passed,\li'm not that young man that wants\lto control KANTO's economy though\lGame Corner,\lcreate the world's strongest\lPokemon and stuff...\lAfter I overcame the depression\lof having my plans ruined\lby two 10 year-old children both\lin KANTO and JOHTO,\lI decided to make a new beginning\land become member of KANTO's\lElite Four!\lAnd who knows? Maybe someday I get\lpromoted to a Champion and rule\lthe world from there!\lSo, what do you say? Shall we\lbegin our demonstration?
+
+#org @4
+= What an intense fight...\nIt brings back memories from...
+
+#org @5
+= GIOVANNI: So...\nI got beaten again by a\lten year-old child...\lI become sad again...\lDunno, maybe I better disappear\lfor another 20 years or so...\lYou can continue to another\lchallenge if you wish,\lI don't really care...

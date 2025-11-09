@@ -1,0 +1,12 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xA3 0x0 @begin @defeat
+setvar 0x4095 0x1
+release 
+end 
+
+#org @begin 
+= ???: Bloooooooood!
+
+#org @defeat 
+= No bloody, no honey.

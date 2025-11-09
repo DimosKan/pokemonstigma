@@ -1,0 +1,23 @@
+#dynamic 0x804F4A
+#org @start 
+lock 
+faceplayer 
+checkflag 0x2d8 
+if 0x1 goto @done 
+msgbox @monk 0x6 
+giveitem 0x14C 0x1 MSG_OBTAIN
+setflag 0x2d8 
+release 
+end 
+
+#org @done 
+msgbox @after 0x6 
+release 
+end 
+
+
+#org @after 
+= God created earth and all \nIt's living creatures in seven days.\lAfter those seven days, he saw\lthat his work was perfect, and\lrested
+
+#org @monk 
+= Hello, young traveler.\nThis Gym is now closed since\lSABRINA has turned into\lan unholy demon.\lBut since you have come all this\lway, please consider this as a\lgift from God.

@@ -1,0 +1,13 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x9E 0x0 @begin @defeat
+msgbox @beaten 0x6 
+
+#org @begin 
+= Zzzz...
+
+#org @defeat 
+= Five more minutes please!
+
+#org @beaten 
+= Five more minutes please!

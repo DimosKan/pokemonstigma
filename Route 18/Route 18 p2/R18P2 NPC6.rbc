@@ -1,0 +1,10 @@
+#dynamic 0x800000 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6 
+release 
+end
+
+#org @talk 
+= Fuck it!\nEverything was going just fine,\lwe were just about to kidnap\lthat kid...\lAnd then some amateurs blasted in\lthreating us to drop our balls...

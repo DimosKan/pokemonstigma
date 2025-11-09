@@ -1,0 +1,13 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x91 0x0 @begin @defeat
+msgbox @beaten 0x6 
+
+#org @begin 
+= That item over there is said to\nbe cursed.\lYou shall never touch it!
+
+#org @defeat 
+= Oh, don't tell me you are that\nKidWhoIsDefinitelyNotGod!
+
+#org @beaten 
+= gah...

@@ -1,0 +1,9 @@
+#dynamic 0x81BD93 
+#org @start 
+lock 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= This old man is dumb as fuck!\nWhy did he came to a school\lif he can't even say his name?!

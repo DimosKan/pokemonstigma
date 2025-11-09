@@ -1,0 +1,198 @@
+'---------------
+#dynamic 0x800681
+#org @start 
+lock
+textcolor 0x0
+setflag 0x2A1
+setflag 0x2A2
+setflag 0x2A3
+setflag 0x2A4
+setflag 0x296
+hidesprite 4 
+hidesprite 24
+hidesprite 10
+hidesprite 9 
+hidesprite 16
+applymovement 0xFF @go 
+waitmovement 0xFF
+lockall
+special 0x113
+applymovement 0x7F @movecamera
+waitmovement 0x7F
+sound 0x0012
+setmaptile 0x42 0x1 0x28E 0x1
+setmaptile 0x42 0x2 0x296 0x0
+special 0x8E 
+clearflag 0x2A2
+sound 0x0008
+showsprite 11 
+applymovement 11 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 11 
+special 0x114
+trainerbattle 0x1 0x3D 0x0 @before @after @later2
+
+#org @later2 
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 11 @goback
+waitmovement 11
+setflag 0x2A2 
+hidesprite 11  
+pause 0x40 
+clearflag 0x2A3
+showsprite 9
+applymovement 9 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 9
+special 0x114
+trainerbattle 0x1 0x3E 0x0 @before2 @after2 @later3 
+
+#org @later3 
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 9 @goback
+waitmovement 9
+setflag 0x2A3 
+hidesprite 9  
+pause 0x40 
+clearflag 0x2A4
+showsprite 10
+applymovement 10 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 10
+special 0x114
+trainerbattle 0x1 0x3F 0x0 @before3 @after3 @later4
+
+#org @later4 
+applymovement 10 @discussdown 
+waitmovement 10 
+msgbox @talkminion 0x6
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 10 @goback
+waitmovement 10
+setflag 0x2A4
+hidesprite 10  
+pause 0x40 
+clearflag 0x296
+sound 0x0008
+showsprite 4
+applymovement 4 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 4
+special 0x114
+trainerbattle 0x1 0x43 0x0 @before4 @after4 @later5 
+
+#org @later5
+msgbox @givebadge 0x6
+fanfare 0x13E
+msgbox @dadadan 0x6 
+waitfanfare 
+msgbox @badgeafter 0x6 
+applymovement 4 @discussdown
+waitmovement 4 
+giveitem 0x12B 0x1 MSG_OBTAIN
+msgbox @TM 0x6
+setflag 0x296
+hidesprite 4
+showsprite 24
+clearflag 0x2A1
+setflag 0x823
+setvar 0x4047 0x1 
+release 
+end 
+
+#org @lookup 
+#raw 0x1
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @movecamera 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @moveback 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @go 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @surprised
+#raw 0x1
+#raw 0x1C
+#raw 0x1C
+#raw 0x62
+#raw 0x0
+#raw 0xFE
+
+#org @gotobattle 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @goback 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+
+#org @dadadan
+= [black_fr]\v\h01 received the\nEUPHORIA BADGE!
+
+#org @before 
+= And here comes your first\nchallenge.\lAnd the last, I hope!
+
+#org @after
+= Ha! That's hopeless!\nSooner or later you will submit!
+
+#org @before2
+= You know what my grandma told me\nbefore she kicks the bucket?
+
+#org @after2
+= She said: How far do you think\nI can kick that bucket?
+
+#org @before3
+= Please, my dear POK\h1BMON,\ngive me the courage to defeat\lthis guys.
+
+#org @after3 
+= You overpowered me... how...?
+
+#org @before4
+= MAY: Hey ,[Player]!\nGlad you made it till here,\lbut do you really think that\lyou will beat me?\lNope Nope
+
+#org @after4
+= No shit!... I mean,\ncongratulations!
+
+#org @talkminion
+= You won all of us, apprentices,\nin a fair and square battle...\lNow awaits the true challenge.\lPrepare yourself for MAY\lGYM LEADER of PEWTER CITY!
+
+#org @givebadge 
+= MAY: Your potential is endless\nI can see that much.\lYou managed to gather all those\lbadges at so short time!\lAnd so I present to you...\lThe EUPHORIA BADGE
+
+#org @badgeafter
+= MAY: Huh? What's the problem?\nYou seem a little moody!\lI know, take this TM,\lit will shine your day!
+
+#org @TM
+= MAY: SUNNY DAY Makes the weather\nsunny for five turns.\lWhile it's duration, Fire-type\lmoves are more powerful.

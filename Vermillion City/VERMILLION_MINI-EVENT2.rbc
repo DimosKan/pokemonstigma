@@ -1,0 +1,138 @@
+#dynamic 0x8031DC 
+#org @start 
+lock
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @nih1 0x6 
+applymovement 2 @discussleft
+waitmovement 2 
+msgbox @nih2 0x6 
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @ma1 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @nih3 0x6 
+applymovement 2 @discussleft
+waitmovement 2 
+msgbox @nih4 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @nih5 0x6 
+applymovement 1 @surp 
+applymovement 2 @surp 
+waitmovement 0x0 
+
+trainerbattle 0x1 0xB0 0x0 @begin @defeat @later
+#org @later 
+applymovement 2 @discussleft 
+waitmovement 2 
+fadescreen 0x3
+setflag 0x2E2
+clearflag 0x2E3
+hidesprite 4 
+showsprite 5
+fadescreen 0x2 
+msgbox @grand 0x6 
+applymovement 3 @faceright 
+waitmovement 3 
+msgbox @ma2 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @nih6 0x6 
+applymovement 3 @faceleft
+waitmovement 3 
+msgbox @ma3 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @nih7 0x6 
+applymovement 2 @discussleft
+waitmovement 2 
+msgbox @nih8 0x6
+fadescreen 0x1 
+hidesprite 1 
+hidesprite 2
+hidesprite 5 
+pause 0x20 
+fadescreen 0x0 
+release 
+end 
+
+#org @surp 
+#raw 0x62
+#raw 0x4A
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @nih1 
+= [red_fr]GRUNT Well well well... What an\nhonor to be in front of the last\lMayor standing alive in KANTO.
+
+#org @nih2 
+= [red_fr]GRUNT: Oh... I'm going to cry\nfrom the emotions!
+
+#org @ma1 
+= MAYOR: As long as I can stand\nstill,\lI will NOT let you harm my\lcitizens anymore!
+
+#org @nih3 
+= [red_fr]GRUNT: Citizens?\nWell, this gramps definately has\lsome humor.
+
+#org @nih4 
+= [red_fr]GRUNT: Yup, but I'm sorry,\nwe don't have the time to discuss\labout flying unicorns,\lwe have to get to Sevii Islands!\lEnd him!
+
+#org @nih5 
+= [red_fr]GRUNT: With pleasure...\nGood night, asshole...
+
+#org @begin 
+= [Player]: Stop!
+
+#org @grand 
+= ???: Graaahhh!
+
+#org @ma2 
+= MAYOR: Isabela!
+
+#org @nih6 
+= GRUNT: Oh...\nwhat a shame...\lThe Scar only got the bitch...
+
+#org @ma3 
+= MAYOR: How dare you!
+
+#org @nih7
+= [red_fr]GRUNT: Nahh, let them be,\nthey will get infected sooner or\llater...\lIMPERIO is waiting for us in the\lharbor.
+
+#org @nih8 
+= [red_fr]GRUNT: Ooops, almost forgot about\nthat...\lYa know, having so much fun here,\lOh, also, I hope you don't mind,\lwe are taking your ghoul-wife.\lhihihihi...
+
+#org @defeat 
+= What?! A little brat defeated us?\nIMPERIO won't be very pleased...

@@ -1,0 +1,688 @@
+#dynamic 0x8042AB
+#org @start 
+lock
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+applymovement 0xFF @faceleft2 
+applymovement 2 @surprisedrival 
+waitmovement 2 
+msgbox @talkrival 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @ericadd1 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @talkplayer 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @eric1 0x6 
+pause 0x20
+playsong 0x0 0x0 
+applymovement 0xFF @allsurprised
+applymovement 0x2 @allsurprised
+applymovement 0x3 @allsurprised
+sound 0x0015 
+waitmovement 0xFF 
+special 0x113
+applymovement 0x7F @movecamera
+waitmovement 0x7F
+applymovement 4 @discussright 
+waitmovement 4
+fadesong 0x112 
+msgbox @stephano 0x6
+applymovement 0x7F @movecameraback
+waitmovement 0x7F
+special 0x114
+pause 0x30 
+applymovement 3 @faceright 
+waitmovement 3 
+msgbox @quick 0x6
+applymovement 0xFF @go1
+applymovement 2 @go2 
+applymovement 3 @go4
+waitmovement 0xFF
+applymovement 2 @parameriste
+waitmovement 2 
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @lyra 0x6 
+applymovement 4 @discussright
+waitmovement 4
+msgbox @stephano2 0x6 
+pause 0x30
+sound 0x0015 
+applymovement 4 @surprisedrival
+waitmovement 4
+msgbox @stephano3 0x6 
+applymovement 4 @gostephano 
+waitmovement 4 
+trainerbattle 0x1 0x15 0x0 @begin @after @later
+
+#org @later 
+applymovement 4 @discussright 
+msgbox @stephano5 0x6 
+playsong 0x110 0x0 
+applymovement 4 @leavestephano
+applymovement 6 @leavemonk1 
+applymovement 5 @leavemonk2 
+waitmovement 4
+applymovement 4 @goawayp1
+applymovement 6 @goawayp1
+applymovement 5 @goawayp1
+waitmovement 4 
+pause 0x40
+sound 0x0015 
+applymovement 7 @paramerise 
+waitmovement 7
+applymovement 0xFF @delayfollowdown 
+applymovement 3 @delayfollowdown 
+applymovement 7 @delayfollowup 
+applymovement 2 @delayfollowup 
+applymovement 4 @goawayp2
+applymovement 6 @goawayp2
+applymovement 5 @goawayp2
+waitmovement 0x0 
+setflag 0x276
+hidesprite 4
+hidesprite 6 
+hidesprite 5 
+pause 0x20
+fadesong 0x117 
+applymovement 7 @thesoula
+applymovement 0xFF @ericnear 
+waitmovement 0x0 
+applymovement 0xFF @faceup
+applymovement 2 @facedown
+applymovement 7 @facedown
+applymovement 3 @faceup 
+msgbox @lyra2 0x6
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @talkplayer2 0x6 
+applymovement 7 @discussdown 
+waitmovement 7 
+msgbox @lyra3 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @eric2 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @talkrival2 0x6 
+applymovement 7 @discussup
+waitmovement 7 
+msgbox @lyra4 0x6 
+applymovement 3 @discussup
+msgbox @eric3 0x6  
+applymovement 7 @discussdown
+waitmovement 7 
+msgbox @lyra5 0x6
+applymovement 7 @faceup
+waitmovement 7 
+msgbox @lyra6 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @talkplayer3 0x6 
+applymovement 7 @discussdown
+waitmovement 7 
+msgbox @lyra7 0x6
+applymovement 7 @goawaylyra 
+waitmovement 7
+setdooropened 0x14 0x4
+doorchange 
+applymovement 7 @stepup
+waitmovement 7
+setdoorclosed 0x14 0x4 
+setflag 0x277
+hidesprite 7 
+doorchange 
+applymovement 2 @faceplayer 
+applymovement 0xFF @facerival 
+waitmovement 2 
+msgbox @talkrival3 0x6
+applymovement 2 @goaway 
+waitmovement 2
+setdooropened 0x14 0x4 
+doorchange 
+setdoorclosed 0x14 0x4 
+applymovement 2 @stepup 
+waitmovement 2 
+setflag 0x25D
+hidesprite 2
+setdoorclosed 0x14 0x4 
+doorchange  
+applymovement 7 @faceplayer 
+waitmovement 7  
+applymovement 0xFF @faceleft2
+applymovement 3 @faceplayer
+waitmovement 3 
+msgbox @eric4 0x6
+applymovement 3 @goaway1
+waitmovement 3
+applymovement 0xFF @faceright 
+msgbox @eric5 0x6 
+applymovement 3 @goawayeric
+waitmovement 3
+setflag 0x27C
+hidesprite 3
+setvar 0x4028 0x1 
+release 
+end
+
+#org @girl
+applymovement 0xFF @faceleft2 
+applymovement 1 @surprisedrival 
+waitmovement 1 
+msgbox @talkrival4 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @ericadd1 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @talkplayer 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @eric1 0x6 
+pause 0x20
+playsong 0x0 0x0 
+applymovement 0xFF @allsurprised
+applymovement 0x2 @allsurprised
+applymovement 0x3 @allsurprised 
+sound 0x0015 
+waitmovement 0xFF 
+special 0x113
+applymovement 0x7F @movecamera
+waitmovement 0x7F
+applymovement 4 @discussright 
+waitmovement 4
+fadesong 0x112 
+msgbox @stephano 0x6
+applymovement 0x7F @movecameraback
+waitmovement 0x7F
+special 0x114
+pause 0x30 
+applymovement 3 @faceright 
+waitmovement 3 
+msgbox @quick 0x6
+applymovement 0xFF @go1
+applymovement 1 @go2 
+applymovement 3 @go4
+waitmovement 0xFF
+applymovement 1 @parameriste
+waitmovement 1 
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @lyra 0x6 
+applymovement 4 @discussright
+waitmovement 4
+msgbox @stephano2 0x6 
+pause 0x30
+sound 0x0015 
+applymovement 4 @surprisedrival 
+waitmovement 4
+msgbox @stephano3 0x6 
+applymovement 4 @gostephano 
+waitmovement 4 
+trainerbattle 0x1 0x15 0x0 @begin @after @later2
+
+#org @later2 
+applymovement 4 @discussright 
+msgbox @stephano5 0x6 
+playsong 0x110 0x0 
+applymovement 4 @leavestephano
+applymovement 6 @leavemonk1 
+applymovement 5 @leavemonk2 
+waitmovement 4
+applymovement 4 @goawayp1
+applymovement 6 @goawayp1
+applymovement 5 @goawayp1
+waitmovement 4 
+pause 0x40
+sound 0x0015 
+applymovement 7 @paramerise 
+waitmovement 7
+applymovement 0xFF @delayfollowdown 
+applymovement 3 @delayfollowdown 
+applymovement 7 @delayfollowup 
+applymovement 1 @delayfollowup 
+applymovement 4 @goawayp2
+applymovement 6 @goawayp2
+applymovement 5 @goawayp2
+waitmovement 0x0 
+setflag 0x276
+hidesprite 4
+hidesprite 6 
+hidesprite 5 
+pause 0x20
+fadesong 0x117 
+applymovement 7 @thesoula
+applymovement 0xFF @ericnear 
+waitmovement 0x0 
+applymovement 0xFF @faceup
+applymovement 1 @facedown
+applymovement 7 @facedown
+applymovement 3 @faceup 
+msgbox @lyra2 0x6
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @talkplayer2 0x6 
+applymovement 7 @discussdown 
+waitmovement 7 
+msgbox @lyra3 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @eric2 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @talkrival5 0x6 
+applymovement 7 @discussup
+waitmovement 7 
+msgbox @lyra4 0x6 
+applymovement 3 @discussup
+msgbox @eric3 0x6  
+applymovement 7 @discussdown
+waitmovement 7 
+msgbox @lyra5 0x6
+applymovement 7 @faceup
+waitmovement 7 
+msgbox @lyra6 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @talkplayer3 0x6 
+applymovement 7 @discussdown
+waitmovement 7 
+msgbox @lyra7 0x6
+applymovement 7 @goawaylyra 
+waitmovement 7
+setdooropened 0x14 0x4
+doorchange 
+applymovement 7 @stepup
+waitmovement 7
+setdoorclosed 0x14 0x4 
+setflag 0x277
+hidesprite 7 
+doorchange 
+applymovement 1 @faceplayer 
+applymovement 0xFF @facerival 
+waitmovement 1 
+msgbox @talkrival6 0x6
+applymovement 1 @goaway 
+waitmovement 1
+setdooropened 0x14 0x4 
+doorchange 
+setdoorclosed 0x14 0x4 
+applymovement 1 @stepup 
+waitmovement 1 
+setflag 0x25D
+hidesprite 1
+setdoorclosed 0x14 0x4 
+doorchange  
+applymovement 7 @faceplayer 
+waitmovement 7  
+applymovement 0xFF @faceleft2
+applymovement 3 @faceplayer
+waitmovement 3 
+msgbox @eric4 0x6
+applymovement 3 @goaway1
+waitmovement 3
+applymovement 0xFF @faceright 
+msgbox @eric5 0x6 
+applymovement 3 @goawayeric
+waitmovement 3
+setflag 0x27B
+hidesprite 3
+setvar 0x4028 0x1 
+release 
+end
+
+#org @stepup 
+#raw 0x11
+#raw 0xFE
+
+#org @goaway 
+#raw 0x13
+#raw 0x13
+#raw 0x10
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @delayfollowdown
+#raw 0x1C
+#raw 0x1C
+#raw 0x1
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0xFE
+
+#org @delayfollowup 
+#raw 0x1C
+#raw 0x1C
+#raw 0x0
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0xFE
+
+#org @paramerise
+#raw 0x62
+#raw 0x13
+#raw 0x11
+#raw 0x0
+#raw 0xFE
+
+#org @thesoula 
+#raw 0x10
+#raw 0x12
+#raw 0xFE
+
+#org @surprisedrival 
+#raw 0x62
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussup
+#raw 0x22
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @allsurprised
+#raw 0x2
+#raw 0x62
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @parameriste 
+#raw 0x11
+#raw 0x11
+#raw 0x12
+#raw 0xFE
+
+#org @go1 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @go2
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @go4
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @gostephano
+#raw 0x13
+#raw 0x10
+#raw 0x10
+#raw 0x3
+#raw 0xFE
+
+#org @leavestephano 
+#raw 0x11
+#raw 0x11
+#raw 0x3
+#raw 0xFE
+
+#org @leavemonk1 
+#raw 0x13
+#raw 0x11
+#raw 0x3
+#raw 0xFE
+
+#org @leavemonk2 
+#raw 0x10
+#raw 0x3
+#raw 0xFE
+
+#org @goawayp1
+#raw 0x13
+#raw 0xFE
+
+#org @goawayp2
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @ericnear 
+#raw 0x13
+#raw 0x11
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0 
+#raw 0xFE 
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE 
+
+#org @faceleft2
+#raw 0x2 
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0xFE 
+
+#org @goawaylyra
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0xFE 
+
+#org @faceplayer
+#raw 0x4A 
+#raw 0xFE
+
+#org @facerival 
+#raw 0x3
+#raw 0xFE
+
+#org @goaway1
+#raw 0x10 
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @goawayeric 
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @waitright 
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0xFE
+
+#org @movecamera
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x11
+#raw 0x11
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @movecameraback 
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x10
+#raw 0x10
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @lyra
+= LYRA: But, you don't try to cure\nthose people!\lYou simply eliminate them!
+
+#org @lyra2
+= LYRA: Thank you for your help\nguys.\lYou must be the ones that ETHAN\ltold me about.
+
+#org @lyra3
+= LYRA: I don't know much.\nA strange type of virus\lis spreading over KANTO\land it is infecting\lhumans and POK\h1BMON alike.\lThis virus is somehow related\lto a group of masked men,\lcalled TEAM NIHILUS.\lThe Clergy believes it\lis caused by a curse that can\lonly be stopped with the power\lof God.\lBut, with their methods\lthey are killing the infected\lpeople instead of curing\lthem.\lFurthermore, they are preaching\lto people,\ltrying to take them by their side.
+
+#org @lyra4
+= LYRA: The truth is I haven't seen\nthem since I first met them in\lJOHTO, but rumors have it they\lhave moved to NAVEL ROCK.
+
+#org @lyra5
+= LYRA: That's all I know.\nI'll be waiting for you\lat my GYM...
+
+#org @lyra6
+= LYRA: Oh yes, could you do me a\nfavor?\lThat mansion over there has been\labandoned for years,\lbut since all this started we have\lbeen hearing strange voices coming\lfrom the building...\lCould you please go and check if\lany infected people managed to\lget in there?
+
+#org @lyra7
+= LYRA: Ok, thanks a lot! I would\ncheck it out myself but...\lI have... some other things to\ldo...\lyep, I am not scared at all...\lI'm just busy!\lAt any rate, see you at the GYM!
+
+#org @stephano
+= [black_fr]STEPHANO: You have to listen!\nThese are dark times,\lthere is no denying it.\lThe only way to stop this menace\lis to believe in God's Power!
+
+#org @stephano2
+= [black_fr]STEPHANO: I'm afraid it is the\nonly way...
+
+#org @stephano3
+= [black_fr]STEPHANO: Hmmm, you are those kids\nwe met on ROUTE 13...
+
+#org @stephano5
+= [black_fr]STEPHANO: Hmmm, I knew it.\nYou are different.\lThe power inside you is truly...\loutstanding!\lWe shall meet again someday.\lMy name is STEPHANO, by the way.
+
+#org @talkrival 
+= SELENA: Hey, what's happening\nhere?
+
+#org @talkrival2
+= SELENA: Indeed. ETHAN told us to\nask you if you know anything about\lthe legendary POK\h1BMON LUGIA\land HO-OH.
+
+#org @talkrival3
+= SELENA: OK, in the meantime I\nwill go challenge LYRA.\lSee you later!
+
+#org @talkrival4
+= RYAN: Hey, what's happening\nhere?
+
+#org @talkrival5
+= RYAN: Indeed. ETHAN told us to\nask you if you know anything about\lthe legendary POK\h1BMON LUGIA\land HO-OH.
+
+#org @talkrival6
+= RYAN: OK, in the meantime I\nwill go challenge LYRA.\lSee you later.
+
+#org @ericadd1
+= ERIC: Oh, hey! At last you are\nhere.
+
+#org @eric1
+= ERIC: I didn't find anything\nsuspicious at CELADON CITY,\lso I took a ship from VERMILLION\land got here.
+
+#org @quick
+= ERIC: Quick, it seems GYM LEADER\nLYRA is arguing with the Clergy.\lLet's go and hear what they are\ltalking about.
+
+#org @eric2
+= ERIC: That's awful!
+
+#org @eric3
+= ERIC: Hmmm, in NAVEL ROCK...
+
+#org @eric4
+= ERIC: Errr... and I have to check\nsome stuff too... Smell ya later!
+
+#org @eric5
+= ERIC: (Hmm...NAVEL ROCK it is...)
+
+#org @talkplayer 
+= \v\h01: How did you get here\nbefore us?
+
+#org @talkplayer2 
+= \v\h01: It's alright.\pDo you have any idea what's\nhappening in KANTO?
+
+#org @talkplayer3 
+= \v\h01: Sure thing, you can count on\nme.
+
+#org @after
+= May God always be at your side!
+
+#org @begin 
+= STEPHANO: You sir, you seem to\nhave a positive aura.\lLet me test it with a battle...

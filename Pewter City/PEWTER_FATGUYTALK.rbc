@@ -1,0 +1,20 @@
+#dynamic 0x8025F6
+#org @start 
+lock 
+faceplayer 
+checkflag 0x293
+if 0x1 goto @done 
+msgbox @xontros 0x6 
+release 
+end 
+
+#org @done 
+msgbox @xontros2 0x6 
+release 
+end 
+
+#org @xontros 
+= Please help ! The Museum has\npriceless exhibite inside it!
+
+#org @xontros2 
+= You have my deepest thanks\n,friend,for saving the museum!\lThings could have been worse if\lyou weren't there!

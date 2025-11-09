@@ -1,0 +1,97 @@
+#dynamic 0x80A4AA 
+#org @start 
+textcolor 0x0 
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2
+msgbox @ba1 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero1 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @ba2 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero2 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @ba3 0x6 
+applymovement 0xFF @surp
+waitmovement 0xFF
+msgbox @hero3 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @ba4 0x6
+fadescreen 0x3 
+pause 0x10 
+fadescreen 0x2
+pause 0x30 
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2
+pause 0x30 
+fadescreen 0x3 
+pause 0x30 
+fadescreen 0x2
+pause 0x30 
+setvar 0x40C2 0x0 
+warp 3 50 30 0xFF 0xFF 
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @ba1
+= [black_fr]BURIED ALIVE: You see, [Player],\nat one time I had a beautiful\lface...\lI had arms and legs and everything\lin order to be called ''alive''
+
+#org @hero1
+= [Player]: That's why you try to summon\nMISSINGNO?\lIn order to be resurrected?
+
+#org @ba2
+= [black_fr]BURIED ALIVE: Not quite...\nThat was TEAM NIHILUS' plan...\lBut my objective is different...\lYou see...\lOnce I was alive I was a\lNecromancer,\lone of the greatest Spiritualists\lhumanity had ever knew...\lI dedicated my whole life learning\lhow to control life and death...\lBut I got discovered...\lthey killed me...\lexcept they didn't...\lThey buried me alive!\lAlive in an empty and cold grave!\lHere, in LAVENDER TOWN!\lBut they accomplished nothing...\lI was already able to interact with\lMISSINGNO's dimension and take\lcontrol of It's Power!\lBut my body was way too weak to\lhandle it...\lMy plan to recreate the\lWorld was frozen...\luntil the deal with TEAM NIHILUS\lcame...\lI offered them the power of the\lScar!\lThe ability to spread a curse,\la virus created directly my\lMISSINGNO!\lMy achievement?
+
+#org @hero2
+= [Player]: With every mutated being you\nare getting stronger...
+
+#org @ba3
+= [black_fr]BURIED ALIVE: Exactly!\nBut it isn't enough...\lI need a body...\la new, fresh body in order to gain\lfull control of this Unbelievable\lPower!\lThat's why I chose you...\lSince you started your journey\lI've been watching at you,\lcompleting each task after the\lother. Your energy is definitely\loutstanding.\lTogether, [Player], we can achieve\leverything!\lJoin me and we can\lbecome living Gods,\lGods of a new world!
+
+#org @hero3
+= [Player]: You are nuts...\nI will never fuse with you!
+
+#org @ba4 
+= [black_fr]BURIED ALIVE: I don't think you\nhave a choice.\lYou see, I may have started the\lvirus but its spread doesn't have\lto do anything with me.\lEven if you defeat me,\lthe virus won't stop.\lWant to know what happens next?
+

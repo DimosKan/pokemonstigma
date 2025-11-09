@@ -1,0 +1,9 @@
+#dynamic 0x84ACFF
+#org @start 
+lock 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk
+= The ghoul is wandering around\nwhispering some creepy stuff...

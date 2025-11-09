@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x8E 0x0 @begin @defeat
+faceplayer  
+msgbox @beaten 0x6
+release 
+end 
+
+#org @begin 
+= [black_fr]Hi, boy.\nYou want some company?
+
+#org @defeat 
+= Ohhh.\nNow that I was turning on.
+
+#org @beaten 
+= [black_fr]You are totally a turn off...

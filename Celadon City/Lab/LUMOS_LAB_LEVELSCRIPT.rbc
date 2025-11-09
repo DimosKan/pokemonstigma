@@ -1,0 +1,37 @@
+#dynamic 0x800000
+#org @start
+setflag 0x2d7 
+hidesprite 7 
+hidesprite 8 
+hidesprite 9
+checkflag 0x2CF 
+if 0x1 goto @ok 
+setflag 0x2d5
+hidesprite 1 
+release 
+end 
+
+#org @ok 
+checkflag 0x2d6 
+if 0x1 goto @alldone 
+clearflag 0x2d5
+showsprite 1 
+release 
+end 
+
+#org @alldone 
+setflag 0x2d5 
+setflag 0x2d7 
+hidesprite 1
+hidesprite 2 
+hidesprite 3 
+hidesprite 4 
+hidesprite 5 
+hidesprite 6 
+hidesprite 7
+hidesprite 8 
+hidesprite 9 
+release 
+end 
+
+

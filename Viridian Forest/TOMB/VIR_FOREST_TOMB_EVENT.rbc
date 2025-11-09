@@ -1,0 +1,15 @@
+#dynamic 0x8058A2
+#org @start 
+lock 
+fadesong 0x0 
+pause 0x30 
+msgbox @talk1 0x6
+fadescreen 0x1 
+pause 0x20  
+warp 0x1 0x0 0xFF 0x19 0x18 
+fadescreen 0x0 
+release 
+end 
+
+#org @talk1 
+= ???:  I'm lonely...\nSo very lonely...

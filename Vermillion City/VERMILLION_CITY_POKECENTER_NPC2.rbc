@@ -1,0 +1,12 @@
+#dynamic 0x803262 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= [red_fr]GRUNTS: Man, I love POKÈMON,\nespecially when they are glitched.
+
+

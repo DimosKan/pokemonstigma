@@ -1,0 +1,30 @@
+#dynamic 0x800000
+#org @start 
+lock
+checkflag 0x18A
+if 0x1 goto @done 
+msgbox @talk1 0x6 
+countpokemon
+compare 0x800D 0x6
+if 0x1 goto @akyro
+giveegg 0x56
+setflag 0x18A
+release
+end
+
+
+#org @done
+msgbox @metatalk 0x6 
+release
+end
+
+
+#org @metatalk
+= Did the EGG I gave you\nhatched yet?
+
+#org @akyro
+= There is no room in your party\nfor this...
+
+#org @talk1 
+= Quick, take this!
+

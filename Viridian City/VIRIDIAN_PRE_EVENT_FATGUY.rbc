@@ -1,0 +1,26 @@
+#dynamic 0x8162B1
+#org @start 
+lock 
+applymovement 6 @faceplayer
+applymovement 0xFF @faceleft  
+waitmovement 6 
+msgbox @xontros1 0x6
+applymovement 6 @lookup 
+setvar 0x3036 0x0
+release 
+end 
+
+#org @xontros1 
+= I would advise you not to talk\nto that old man in the ground.\lHe's at the point of losing it...
+
+#org @faceplayer 
+#raw 0x4A
+#raw 0xFE
+
+#org @lookup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE

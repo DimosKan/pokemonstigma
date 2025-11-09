@@ -1,0 +1,10 @@
+#dynamic 0x808017
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= Help me dude! I am stuck with\nthose god nerds!\lI signed up becuase they said they\lhad free cookies!

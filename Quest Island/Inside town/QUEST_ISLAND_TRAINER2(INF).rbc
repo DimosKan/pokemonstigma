@@ -1,0 +1,22 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x1 0x0C3 0x0 @begin @lost @later 
+
+#org @later
+fadescreen 0x1
+setflag 0x204
+hidesprite 4
+pause 0x16 
+fadescreen 0x0 
+msgbox @defeat 0x6 
+release 
+end 
+
+#org @begin 
+= [black_fr]Draa...draaaaaaaaaagh!
+
+#org @lost
+= GYAAAAAAH!
+
+#org @defeat 
+= [black_fr]The Ghoul couldn't take the\npressure and collapsed into dust. 

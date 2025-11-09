@@ -1,0 +1,196 @@
+#dynamic 0x800000
+#org @start
+lock
+textcolor 0x0
+fadesong 0x157 
+clearflag 0x25D 
+showsprite 14
+showsprite 13
+applymovement 13 @comenih
+applymovement 14 @comenih 
+waitmovement 13 
+applymovement 0xFF @faceleft 
+applymovement 13 @discussright 
+waitmovement 0x0 
+msgbox @1 0x6
+applymovement 0xFF @faceright 
+applymovement 14 @discussleft 
+waitmovement 0x0 
+msgbox @2 0x6 
+applymovement 0xFF @faceleft 
+applymovement 13 @discussright 
+waitmovement 0x0 
+msgbox @3 0x6
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @4 0x6
+applymovement 0xFF @faceright 
+applymovement 14 @discussleft 
+waitmovement 0x0 
+msgbox @5 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @6 0x6
+applymovement 0xFF @faceright 
+applymovement 14 @discussleft 
+waitmovement 0x0 
+msgbox @7 0x6 
+applymovement 0xFF @faceleft 
+applymovement 13 @discussright 
+waitmovement 0x0 
+msgbox @8 0x6
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @9 0x6 
+applymovement 0xFF @faceleft 
+applymovement 13 @discussright 
+waitmovement 0x0 
+msgbox @10 0x6
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @11 0x6
+applymovement 0xFF @faceright 
+applymovement 14 @discussleft 
+waitmovement 0x0 
+msgbox @12 0x6 
+applymovement 0xFF @discussright
+waitmovement 0xFF 
+msgbox @13 0x6
+applymovement 0xFF @faceleft 
+applymovement 13 @discussright 
+waitmovement 0x0 
+trainerbattle 0x1 0xF5 0x0 @14 @defeat @later
+
+#org @later
+playsong 0x157 0x0 
+applymovement 0xFF @faceright 
+applymovement 14 @discussleft 
+waitmovement 0x0 
+msgbox @15 0x6 
+applymovement 0xFF @faceleft 
+applymovement 13 @discussright 
+waitmovement 0x0 
+msgbox @16 0x6
+applymovement 0xFF @faceright 
+applymovement 14 @discussleft 
+waitmovement 0x0 
+msgbox @17 0x6 
+applymovement 0xFF @faceleft 
+applymovement 13 @discussright 
+waitmovement 0x0 
+msgbox @18 0x6
+fadescreen 0x1
+pause 0x20 
+setflag 0x25D
+hidesprite 13 
+hidesprite 14
+fadesong 0x120 
+fadescreen 0x0
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @19 0x6
+setvar 0x40C6 0x1  
+release
+end 
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @comenih 
+#raw 0x10
+#raw 0x10 
+#raw 0x10 
+#raw 0x10 
+#raw 0x10 
+#raw 0x10
+#raw 0x4A 
+#raw 0xFE
+
+#org @1
+= [red_fr]ELITE: Oh, look what we've got\nhere...\lThe little brat managed to get\lthrough the rest of the GRUNTS.
+
+#org @2
+= [red_fr]ELITE: Well...\nthey were a bunch of weaklings\lfrom the 10th Division...
+
+#org @3
+= [red_fr]ELITE: On the contrary, we are\nmembers of Division 0!
+
+#org @4
+= [Player]: I don't fucking care,\nyou will get beaten anyway!\lLet me pass!
+
+#org @5
+= [red_fr]ELITE: I'm afraid that's not\npossible...\lYou see, our Boss needs some\lprivate time with the Champion.\lYou don't want to interrupt the\lchatting,\ldon't you?
+
+#org @6
+= [Player]: When will you realize\nthat your organization doesn't\lhave a purpose to exist?\lYou can't summon MISSINGNO.\lNot anymore.
+
+#org @7
+= [red_fr]ELITE: Fufufufufu!\nOh, Seven,\ldo you hear anything?
+
+#org @8
+= [red_fr]ELITE: Hmm, now that you mention\nit, Eight...\lI think I hear some little\lcockroach ridiculate our\lMaster's mastering masterplan!
+
+#org @9
+= [Player]: What?
+
+#org @10 
+= [red_fr]ELITE: Yes!
+
+#org @11
+= [Player]: ...
+
+#org @12
+= [red_fr]ELITE: Now...\nhow about getting\lthe fuck out of our way?
+
+#org @13
+= [Player]: Um, no.
+
+#org @14
+= [red_fr]ELITE: THEN FEEL THE POWER\nOF THE SCAAAR!
+
+#org @15
+= [red_fr]ELITE: No!\nNot again!
+
+#org @16
+= [red_fr]ELITE: Quick!\nLets inform our Master!\lThere is no room for brats\lspoiling our Masters\lmastering masterplan!
+
+#org @17
+= [red_fr]ELITE: What?
+
+#org @18 
+= [red_fr]ELITE: Yes!
+
+#org @19 
+= [Player]: What are they up to?\nCan it be real that they are\labout to summon MISSINGNO?\lIf that is the case,\lI better hurry!
+
+#org @defeat 
+= For fuck's sake!\nNo! Not again!

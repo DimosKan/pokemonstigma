@@ -1,0 +1,11 @@
+#dynamic 0x8059AC 
+#org @start 
+lock 
+faceplayer
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= Don't worry about the infected,\nthe police will take care of them.

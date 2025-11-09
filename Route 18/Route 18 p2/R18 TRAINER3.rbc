@@ -1,0 +1,17 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x138 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end
+
+#org @begin 
+= How could a ship from\nVERMILION CITY 
+get here?
+
+#org @defeat 
+= This part of the sea is not even\nconnected to VERMILLION CITY!
+
+#org @beaten 
+= This part of the sea is not even\nconnected to VERMILLION CITY!

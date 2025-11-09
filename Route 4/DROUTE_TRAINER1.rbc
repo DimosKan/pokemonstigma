@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x2E6 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= I don't like sand.\nIt's coarse\land rough and irritating\land it gets everywhere.
+
+#org @defeat 
+= In my point of you\nthe trainers are evil!
+
+#org @beaten 
+= I don't like sand.\nIt's coarse\land rough and irritating\land it gets everywhere.

@@ -1,0 +1,235 @@
+#dynamic 0x800000
+#org @start
+lock 
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+
+#org @boy 
+applymovement 0xFF @faceup 
+waitmovement 0xFF
+pause 0x30
+fadesong 0x012E
+sound 0x15
+applymovement 0xFF @facedownsurp
+msgbox @1 0x6 
+clearflag 0x25D
+showsprite 10
+applymovement 10 @comehere
+waitmovement 10
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @2 0x6 
+applymovement 10 @discussup
+waitmovement 10
+msgbox @3 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+checkflag 0x252
+if 0x1 goto @elekid
+checkflag 0x254
+if 0x1 goto @magby
+checkflag 0x253 
+if 0x1 goto @eevee
+
+#org @elekid 
+trainerbattle 0x1 0x0D9 0x0 @4 @defeat @later
+#org @magby
+trainerbattle 0x1 0xDA 0x0 @4 @defeat @later 
+#org @eevee 
+trainerbattle 0x1 0xDB 0x0 @4 @defeat @later 
+
+#org @later
+playsong 0x012E 0x0  
+applymovement 10 @discussup 
+waitmovement 10 
+msgbox @5 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @6 0x6 
+applymovement 10 @discussup 
+waitmovement 10 
+msgbox @7 0x6 
+applymovement 0xFF @paramerise 
+waitmovement 0xFF 
+msgbox @8 0x6 
+applymovement 10 @discussup 
+waitmovement 10 
+msgbox @9 0x6 
+applymovement 10 @leavep1 
+waitmovement 10 
+setdooropened 0x8 0x5
+doorchange
+applymovement 10 @leavep2 
+waitmovement 10 
+setflag 0x25D
+hidesprite 10
+setdoorclosed 0x8 0x5
+doorchange
+fadesong 0x0125
+setvar 0x40D7 0x1
+release
+end 
+
+#org @girl
+applymovement 0xFF @faceup 
+waitmovement 0xFF
+pause 0x30
+fadesong 0x012E
+sound 0x15 
+applymovement 0xFF @facedownsurp
+msgbox @1m 0x6 
+clearflag 0x25E
+showsprite 9
+applymovement 9 @comehere
+waitmovement 9
+msgbox @2m 0x6 
+applymovement 9 @discussup 
+waitmovement 9
+msgbox @3m 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+checkflag 0x252
+if 0x1 goto @elekid2
+checkflag 0x254
+if 0x1 goto @magby2
+checkflag 0x253 
+if 0x1 goto @eevee2 
+
+#org @elekid2 
+trainerbattle 0x1 0x0DC 0x0 @4m @defeat @later2
+#org @magby2
+trainerbattle 0x1 0xDD 0x0 @4m @defeat @later2
+#org @eevee2 
+trainerbattle 0x1 0xDE 0x0 @4m @defeat @later2 
+
+#org @later2
+playsong 0x012E 0x0 
+applymovement 9 @discussup 
+waitmovement 9 
+msgbox @5m 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @6m 0x6 
+applymovement 0xFF @faceup
+waitmovement 0xFF 
+msgbox @7m 0x6 
+applymovement 9 @discussup 
+waitmovement 9 
+msgbox @8m 0x6 
+applymovement 0xFF @facedown
+waitmovement 0xFF 
+msgbox @9m 0x6 
+setdooropened 0x8 0x5
+doorchange
+applymovement 0xFF @leavep1 
+waitmovement 0xFF
+setflag 0x25E
+setvar 0x40D7 0x1
+warp 28 0 0x2 0xFF 0xFF 
+end 
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @facedownsurp
+#raw 0x2D
+#raw 0x62
+#raw 0xFE
+
+#org @discussup
+#raw 0x22
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @facedown
+#raw 0x0
+#raw 0xFE
+
+#org @paramerise 
+#raw 0x13
+#raw 0x2
+#raw 0xFE
+
+#org @leavep1 
+#raw 0x11
+#raw 0xFE
+
+#org @leavep2 
+#raw 0x11
+#raw 0xFE
+
+#org @comehere 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @1
+= SELENA: [Player]!
+
+#org @2
+= [Player]: SELENA! I knew\nI would find you somewhere\laround here!\lHow are you going with your\lPOK\h1BMON Training?
+
+#org @3
+= SELENA: I can't answer to that\nquestion!\lMind if you find out yourself?
+
+#org @4
+= [Player]: You bet!
+
+#org @5
+= SELENA: Well, I couldn't expect\nless from the "little brat" that\lspoiled TEAM NIHILUS' plan!
+
+#org @6 
+= [Player]: Oh, come on, we are at\nthe same level.\lI was just lucky...
+
+#org @7
+= SELENA: Well...\nPOK\h1BMON LEAGUE is waiting\lfor us it seems!\llet's go!
+
+#org @8
+= [Player]: Ladies first.
+
+#org @9
+= SELENA: Hahaha, oh, but thank you,\nGood sir!
+
+#org @1m
+= RYAN: [Player]!
+
+#org @2m
+= [Player]: RYAN! I knew\nI would find you somewhere\laround here!\lHow are you going with your\lPOK\h1BMON Training?
+
+#org @3m
+= RYAN: I can't answer to that\nquestion!\lMind if you find out yourself?
+
+#org @4m
+= [Player]: You bet!
+
+#org @5m
+= RYAN: Well, I couldn't expect\nless from the "little brat" that\lspoiled TEAM NIHILUS' plan!
+
+#org @6m 
+= [Player]: Oh, come on, we are at\nthe same level.\lI was just lucky...
+
+#org @7m
+= [Player]: Well...\nPOK\h1BMON LEAGUE is waiting\lfor us it seems!\llet's go!
+
+#org @8m
+= RYAN: Ladies first.
+
+#org @9m
+= [Player]: Hahaha, oh, but thank you,\nGood sir!
+
+#org @defeat 
+= And so you've beaten me for\na second time... Dammit...\lYou gained so much experience\lin so little time!

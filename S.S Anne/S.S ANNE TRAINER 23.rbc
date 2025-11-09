@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x12F 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= Who the fuck is this BARRY anyway?
+
+#org @defeat 
+= Am I not supposed to catch you?
+
+#org @beaten 
+= Am I not supposed to catch you?

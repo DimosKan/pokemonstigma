@@ -1,0 +1,39 @@
+#dynamic 0x80A4AA 
+#org @start 
+lock
+pause 0x20 
+fadescreen 0x3
+hidesprite 2 
+showsprite 3 
+showsprite 4 
+clearflag 0x25D 
+pause 0x20 
+fadescreen 0x2 
+applymovement 3 @stepdown 
+applymovement 4 @stepdown 
+waitmovement 0x0 
+trainerbattle 0x1 0x0D6 0x0 @begin @defeat @later 
+
+#org @later 
+fadescreen 0x3 
+hidesprite 4 
+hidesprite 3
+setflag 0x25D 
+pause 0x16 
+setweather 0x9 
+fadescreen 0x2 
+doweather
+setvar 0x40BA 0x1 
+setvar 0x40BB 0x1 
+release 
+end 
+
+#org @stepdown 
+#raw 0x10
+#raw 0xFE
+
+#org @begin 
+= 
+
+#org @defeat
+= 

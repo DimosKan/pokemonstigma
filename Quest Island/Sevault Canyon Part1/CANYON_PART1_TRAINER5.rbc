@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x0C9 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6
+release
+end 
+
+#org @begin 
+= [red_fr]Could you please stop defeating\nour crew?\lThe rent for healing centers is\ltoo damn high!
+
+#org @defeat 
+= Where is my money?!
+
+#org @beaten 
+= [red_fr]I want my money back!

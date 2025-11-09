@@ -1,0 +1,11 @@
+#dynamic 0x802C33 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= HA! Did you see that? NIDORAN bit\nthat ungraceful shit i call son\lagain!\pI love seeing that!!!

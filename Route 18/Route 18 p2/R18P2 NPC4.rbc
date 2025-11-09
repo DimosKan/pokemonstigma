@@ -1,0 +1,10 @@
+#dynamic 0x800000 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6 
+release 
+end
+
+#org @talk 
+= Some mean people told me to get\nof the ship in exchange for a\lGameboy Advance!\lBut they forgot to give\lthe charger...

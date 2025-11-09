@@ -1,0 +1,28 @@
+#dynamic 0x802B5E
+#org @start
+lock 
+trainerbattle 0x1 0x58 0x0 @begin @defeat @then
+
+#org @then
+checkflag 0x411
+if 0x1 goto @muchlater 
+msgbox @giveitem 0x6 
+giveitem 60 1 MSG_OBTAIN
+release 
+end
+
+#org @muchlater 
+msgbox @later 0x6 
+release 
+end 
+
+#org @begin 
+= My body... is... changiiiiing!
+
+#org @defeat 
+= No... I mustn't...
+
+#org @giveitem 
+= Please... take... this...
+
+#org @later 

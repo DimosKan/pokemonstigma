@@ -1,0 +1,27 @@
+#dynamic 0x800000
+#org @start 
+lock 
+trainerbattle 0x1 0x01C 0x0 @begin @defeat @later 
+
+#org @later 
+msgbox @girl2 0x6 
+fadescreen 0x1
+pause 0x20 
+hidesprite 1 
+fadescreen 0x0
+setflag 0x281 
+setvar 0x6034 0x1 
+release 
+end 
+
+#org @begin 
+= ???: Come here!
+
+#org @defeat 
+= .........
+
+#org @narrator 
+= The girl dissapeared \nin thin air.
+
+#org @girl2 
+= ???: He was burried alive...\nHe has returned...

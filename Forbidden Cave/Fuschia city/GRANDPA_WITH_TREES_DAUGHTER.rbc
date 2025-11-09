@@ -1,0 +1,10 @@
+#dynamic 0x815A7D
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= My Grandpa is obsessed with trees.\pHe is staring at them through his\nwindow for at least\l5 hours per day.\lAt night, he usually pees on them\lin order to "Mark them".\lHow cute!

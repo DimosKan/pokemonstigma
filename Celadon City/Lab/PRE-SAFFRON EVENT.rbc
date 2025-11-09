@@ -1,0 +1,374 @@
+#dynamic 0x804F4A 
+#org @start 
+lock
+textcolor 0x0 
+compare PLAYERFACING 0x2
+if 0x1 goto @meta
+compare PLAYERFACING 0x1
+if 0x1 goto @down 
+compare PLAYERFACING 0x4
+if 0x1 goto @right 
+
+#org @right 
+applymovement 0xFF @rightfix 
+waitmovement 0xFF 
+goto @meta 
+
+#org @down 
+applymovement 0xFF @downfix
+waitmovement 0xFF 
+goto @meta 
+
+#org @meta 
+applymovement 1 @facedown 
+applymovement 2 @facedown 
+waitmovement 0x0 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @lumos1 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero1 0x6
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @lumos2 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero2 0x6
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @lumos3 0x6
+applymovement 1 @faceup
+waitmovement 1 
+msgbox @speciallumos 0x6 
+applymovement 1 @facedown
+waitmovement 1 
+msgbox @speciallumos2 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero3 0x6
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @lumos4 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero4 0x6
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @lumos5 0x6
+special 0x0
+sound 0001 
+waitfanfare
+pause 0x40  
+applymovement 0xFF @gotodawn 
+waitmovement 0xFF 
+trainerbattle 0x1 0x088 0x0 @begin @defeat @later 
+
+#org @later 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dawn 0x6
+fanfare 0x13E
+setflag 0x825 
+msgbox @badge 0x6 
+waitfanfare
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dawn2 0x6
+fanfare 0x13E
+giveitem 0x12D 0x1 MSG_OBTAIN
+waitfanfare 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @herolol 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dawn3 0x6
+applymovement 1 @discussdown
+applymovement 2 @faceleft 
+waitmovement 0x0  
+msgbox @lumos6 0x6 
+applymovement 0xFF @gotolumos
+waitmovement 0xFF 
+msgbox @hero5 0x6
+applymovement 1 @faceup 
+applymovement 2 @faceup
+applymovement 3 @opentunnel   
+waitmovement 0x0
+sound 0008 
+setmaptile 0x6 0x4 0x16B 0x0
+special 0x8E
+msgbox @messagespecial 0x6 
+applymovement 1 @discussdown 
+applymovement 2 @facedown 
+waitmovement 0x0 
+msgbox @lumos7 0x6
+applymovement 3 @facedown 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero6 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @lumos8 0x6
+sound 0x23 
+pause 0x30 
+sound 0009 
+pause 0x20 
+clearflag 0x2D7
+showsprite 5 
+applymovement 5 @gotolumosup 
+waitmovement 5 
+msgbox @rich1 0x6 
+applymovement 1 @faceleft 
+waitmovement 1 
+msgbox @lumos9 0x6
+showsprite 7 
+showsprite 8 
+showsprite 9
+playsong 0x155 0x0 
+applymovement 7 @approach 
+applymovement 8 @approach 
+applymovement 9 @approach
+applymovement 1 @facedown 
+applymovement 0xFF @facedown
+applymovement 3 @facedown 
+applymovement 4 @facedown 
+applymovement 5 @facedown 
+applymovement 6 @facedown 
+waitmovement 0x0 
+msgbox @inf1 0x6  
+applymovement 6 @gather
+applymovement 4 @thesismaxis2 
+waitmovement 0x0 
+applymovement 1 @discussdown 
+applymovement 0xFF @faceup 
+waitmovement 1 
+msgbox @lumos10 0x6 
+applymovement 0xFF @discussup 
+msgbox @hero7 0x6  
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @lumos11 0x6
+applymovement 5 @gotoplayer
+waitmovement 5 
+msgbox @rich2 0x6 
+applymovement 1 @stinakri 
+waitmovement 1 
+pause 0x30  
+applymovement 5 @facedown 
+applymovement 0xFF @leaveplayer 
+waitmovement 0xFF
+setflag 0x2D6 
+setvar 0x408C 0x1
+warp 1 95 0 0xFF 0xFF
+release 
+end 
+
+#org @downfix 
+#raw 0x12
+#raw 0x10
+#raw 0x10
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @rightfix 
+#raw 0x10
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @gotostart
+#raw 0x11
+#raw 0x11
+#raw 0xFE 
+
+#org @stinakri 
+#raw 0x12
+#raw 0x0
+#raw 0xFE
+
+#org @leaveplayer 
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0xFE
+
+#org @gotoplayer 
+#raw 0x10
+#raw 0x3
+#raw 0xFE
+
+#org @gotolumosup 
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0x1F
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0x7
+#raw 0xFE
+
+#org @thesismaxis2
+#raw 0x11
+#raw 0x11
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @gather
+#raw 0x1D
+#raw 0x1D
+#raw 0x20
+#raw 0x20
+#raw 0xFE
+
+#org @approach
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @opentunnel
+#raw 0x11
+#raw 0x11
+#raw 0x12
+#raw 0x1
+#raw 0xFE
+
+#org @gotolumos 
+#raw 0x12
+#raw 0x1
+#raw 0xFE
+
+#org @gotodawn 
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @messagespecial 
+= [black_fr]The Scientist pressed a button\nbehind the bookcase.
+
+#org @badge 
+= [black_fr]\v\h01 received the\nAWE BADGE.
+
+#org @defeat 
+= Truly outstanding skills! LUMOS\nwas right about you! I am looking\lforward to see what will you do\lnext!
+
+#org @lumos1 
+= LUMOS: Are out of your mind\nor something, [PLAYER]?!\lYou know that you are wanted!\lYou know that the police,\lthe infected and the clergy are\lafter you, RIGHT?!\lYou are very important to be\lcaught... or even worse...
+
+#org @hero1 
+= [Player]: I am sorry, but I had no\nchoice.\lThe entrance door was the\lonly way to escape.\lBy the way, thanks for helping me\lbreaking out.
+
+#org @lumos2 
+= LUMOS: What do you mean? I didn't\ndo anything...
+
+#org @hero2 
+= [PLAYER]: Say what?\nThen who was it?
+
+#org @lumos3
+= LUMOS: It's absolutely of no\nimportance right now!
+
+#org @speciallumos 
+= This is my secret laboratory. And\nmy main one.\lAfter a long time of\lresearch, we have discovered\lsomething very important...\lAnd really weird.\lThe DNA samples we collected from\lthe infected POK\h1BMON don't match\lwith the ones we have discovered\lso far.
+
+#org @speciallumos2 
+= Not a single one from all the 801\nknown POK\h1BMON!\lAs you may understand,\lsomething is definitely not\lright..
+
+#org @hero3 
+= [Player]: You mean... that an unknown\ncreature that science has never\lmet before may exist?\lIs that why we can't find the\lsource of this mysterious illness?
+
+#org @lumos4 
+= LUMOS: That is what we conclude\nfrom the current data.\lIf my suspicions are right, the\lvirus derives from a mysterious\lPOK\h1BMON that may devastate the\lwhole world!\lI will search for the\lsource of the outbreak in the\lmarks curved on the infected\lcreatures. There has to be a\lsolution...
+
+#org @hero4 
+= [Player]: What do you need me to do?
+
+#org @lumos5
+= LUMOS: For the time being, you\nhave to collect all the badges.\lLet me introduce you to DAWN.\lShe is CELADON CITY'S GYM LEADER.\lAlso, let me heal your POK\h1BMON...
+
+#org @begin
+= DAWN: As long as we can't have an\nofficial battle to the GYM,\lwe will have to battle here. Give\lme your best shot!
+
+#org @dawn
+= DAWN: A surprisingly amazing\nbattle!\lIt has been a long since\lI last battled an opponent with\lsuch a strong spirit who made my\lPOK\h1BMON reach their limits!\lYou definitely deserve this BADGE!
+
+#org @dawn2 
+= DAWN: Also you will need this TM\nfor the upcoming war.
+
+#org @herolol 
+= [Player]: You really think there is\ngoing to be a war?
+
+#org @dawn3 
+= I am positive. It will be worse\nthan what happened to SINNOH
+
+#org @lumos6 
+= LUMOS: Enough with the\nblabbering!\lThere is no time to waste! You\lhave to collect all the badges as\lfast as possible!
+
+#org @hero5 
+= [Player]: Why all this fuss about the\nbadges?\lWe have bigger problems to\lworry about!
+
+#org @lumos7
+= LUMOS: SHUT UP AND GO TO MY\nUNDERGROUND LAB PASSAGE.
+
+#org @hero6 
+= [Player]: But...
+
+#org @lumos8 
+= LUMOS: DO AS I SAY!
+
+#org @rich1 
+= SCIENTIST: LUMOS, we have a\nproblem!\lThe infected totally destroyed the\loutdoor and they are heading to\lthe laboratory!
+
+#org @lumos9 
+= LUMOS: What?!
+
+#org @inf1 
+= INFECTED: Graaaah!
+
+#org @lumos10 
+= LUMOS: [Player], please you have to\nlisten to me! Go! Now!\lThis door leads to our old\llaboratory.\lIn there you will find a path\lleading directly to SAFFRON CITY..
+
+#org @hero7 
+= [Player]: I can't leave you here!
+
+#org @lumos11 
+= LUMOS: GO NOW, BEFORE I LOSE MY\nTEMPER!
+
+#org @rich2 
+= SCIENTIST: Please go! We can handle it!

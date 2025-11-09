@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x11E 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= I’ll never let you reach our boss\nbrat!
+
+#org @defeat 
+= Ok, you might get to reach our\nboss, brat...
+
+#org @beaten 
+= Ok, you might get to reach our\nboss, brat...

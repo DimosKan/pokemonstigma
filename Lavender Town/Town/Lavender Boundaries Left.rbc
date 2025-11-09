@@ -1,0 +1,32 @@
+#dynamic 0x8061C9
+
+#org @start
+lock
+textcolor 0x2
+countpokemon
+compare 0x800D 0x1
+if 0x1 goto @got_pokemon
+msgbox @first_pokemon 0x4 
+closeonkeypress
+applymovement 0xFF @1
+waitmovement 0x0
+release
+end
+
+#org @got_pokemon
+msgbox @pokemon_tower 0x4
+closeonkeypress
+applymovement 0xFF @1
+waitmovement 0x0
+release
+end
+
+#org @pokemon_tower
+= I probably should visit\nKIRLIA's grave first.
+
+#org @first_pokemon
+= I probably should pick\nmy first POK\h1BMON first.
+
+#org @1
+#raw 0x13
+#raw 0xFE

@@ -1,0 +1,20 @@
+#dynamic 0x800000
+
+#org @start
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+msgbox @sign 0x3
+release
+end
+
+#org @boy
+msgbox @sign_boy 0x3
+release
+end
+
+#org @sign
+= RYAN's house
+
+#org @sign_boy
+= SELENA's house

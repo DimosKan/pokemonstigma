@@ -1,0 +1,10 @@
+#dynamic 0x808017
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk
+= You know what they say... What\nhappens in SAFFRON CITY stays in\lSAFFRON CITY.

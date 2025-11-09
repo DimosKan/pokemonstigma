@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 053 0x164 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release 
+end 
+
+#org @begin 
+= This area is under construction!
+
+#org @defeat 
+= Stay out of here until we are\nfinished!
+
+#org @beaten 
+= Stay out of here until we are\nfinished!

@@ -1,0 +1,11 @@
+#dynamic 0x801737
+#org @start 
+lock 
+faceplayer 
+msgbox @guy 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @guy 
+= Seems many strong trainers have\ngathered around the great bridge\lof Cerulean.\pA big event must be\ntaking place there.\lI've got to go there!

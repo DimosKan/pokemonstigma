@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x120 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= Hahah!\nI knew I saw someone fighting\lthree feet next to me!
+
+#org @defeat 
+= Was that you?
+
+#org @beaten 
+= Damn... I need a pair of glasses.

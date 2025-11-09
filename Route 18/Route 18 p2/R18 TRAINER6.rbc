@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x13B 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= ta-ta-touch me like you do, touch\nme touch me like you do...
+
+#org @defeat 
+= What are you waiting foooooor?
+
+#org @beaten 
+= What are you waiting foooooor?

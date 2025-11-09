@@ -1,0 +1,60 @@
+#dynamic 0x800000
+#org @start
+checkflag 0x20C
+if 0x1 goto @realdone
+msgbox @vermi 0x5
+compare LASTRESULT 0x1
+if 0x1 goto @takeverm
+msgbox @2 0x6
+release
+end
+
+#org @realdone 
+preparemsg @talk1
+waitmsg
+multichoice 0xE 0x0 0x38 0x0
+copyvar 0x8000 0x800D
+compare 0x8000 0x0
+if 0x1 goto @takenavel
+compare 0x8000 0x1
+if 0x1 goto @takeone
+compare 0x8000 0x2
+if 0x1 goto @takeverm
+compare 0x8000 0x3
+closeonkeypress
+release 
+end 
+
+#org @takeone
+msgbox @ahoy 0x6
+setvar 0x8006 0x1
+setvar 0x8004 0x1
+special 0x17B
+
+#org @takeverm
+msgbox @ahoy 0x6 
+setvar 0x8006 0x0
+setvar 0x8004 0x1
+special 0x17B
+end
+
+#org @takenavel
+msgbox @ahoy 0x6
+setvar 0x8006 0x9
+setvar 0x8004 0x1
+special 0x17B
+
+#org @quest 
+= Hey kid! I've heard you wanna go\nto SEVENTH ISLAND,\lis that true?
+
+#org @vermi
+= Do you want to return to\nVERMILION CITY?
+
+#org @ahoy
+= AHOYYYYY
+
+#org @talk1
+= There is a Beautiful day today.\nI will travel wherever ye want!
+
+#org @2 
+= Have a nice day!

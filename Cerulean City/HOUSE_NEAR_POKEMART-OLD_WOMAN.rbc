@@ -1,0 +1,25 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+faceplayer 
+checkflag 0x455 
+if 0x1 goto @done 
+msgbox @oldwoman 0x6 
+giveitem 0x040 5 MSG_OBTAIN
+msgbox @hero 0x6   
+release 
+end 
+
+#org @done 
+msgbox @after 0x6
+release 
+end  
+
+#org @hero 
+= I... just... won't comment on\nthat...
+
+#org @oldwoman
+= Hmmm... This furniture looks so\nhorny.\lOh yeah! Come to me baby!\lOh yeah! Oh oh oh!\lOhhhhhhhhhhhhhhhhhh!
+
+#org @after
+= You want a second ride, you sexy\nthing?

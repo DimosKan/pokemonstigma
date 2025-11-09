@@ -1,0 +1,14 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x3A 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+
+#org @begin 
+= [red_fr]I won't let you to those stairs!
+
+#org @defeat 
+= [red_fr]Boss SECTUM is there!
+
+#org @beaten 
+= [red_fr]Boss SECTUM is there!

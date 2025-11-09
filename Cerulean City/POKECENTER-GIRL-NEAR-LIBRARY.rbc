@@ -1,0 +1,11 @@
+#dynamic 0x801737
+#org @start 
+lock 
+faceplayer 
+msgbox @guy 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @guy 
+= There are two invisible guys\nbehind the library...

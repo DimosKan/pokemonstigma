@@ -1,0 +1,86 @@
+#dynamic 0x81BDFA 
+#org @start 
+lock
+textcolor 0x0 
+faceplayer 
+checkflag 0x28D
+if 0x1 goto @done
+msgbox @akyro 0x6 
+release 
+end 
+
+#org @done
+checkflag 0x2A0 
+if 0x1 goto @comeback 
+checkflag 0x29F
+if 0x1 goto @done2 
+checkitem 0x118 0x1 
+compare 0x800D 0x1 
+if 0x4 goto @got 
+msgbox @nope 0x6 
+release 
+end 
+
+#org @got
+applymovement 5 @surp 
+waitmovement 5 
+msgbox @talk 0x6 
+compare LASTRESULT 0x1
+if 0x1 goto @yes
+msgbox @no 0x6
+
+#org @yes
+msgbox @action 0x6 
+pause 0xA 
+removeitem 0x118 0x1 
+msgbox @talk2 0x6 
+setflag 0x29F
+release 
+end
+
+#org @comeback
+msgbox @love 0x6 
+giveitem 0x118 0x1 MSG_OBTAIN
+msgbox @aftergive 0x6 
+release 
+end
+
+#org @done2
+msgbox @ty 0x6 
+release 
+end 
+
+#org @ty 
+= That METEORITE was able to expand\nour researches even further!\lThank you for your help!
+
+#org @nope  
+= Shh! I am in research about the\norigin of METEORITE.\lIf only I had a sample...
+
+#org @no
+= What?!\nAre you an enemy of science?\lWe need to do some progress here!
+
+#org @akyro  
+= How did you get in here?\nThis is a place for science!\lBut we don't have anything to\lreally work with right now...
+
+#org @talk 
+= What is this METEORITE?!\nGive it to me!
+
+#org @talk2 
+= Oh my, that's amazing!\lWhere did you find this beauty?\pLet me test something with It and\ncome back later.
+
+#org @love
+= Splendid!\nYou wouldn't imagine what was\lhiding in that rock!\lAs a man of science,\lit's not right to keep other\lpeople's property,\lso you shall have it...
+
+#org @action 
+= [black_fr][Player] gives the METEORITE\nto the mysterious scientist
+
+#org @aftergive 
+= Here you go!
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @antiface 
+#raw 0x4B
+#raw 0xFE

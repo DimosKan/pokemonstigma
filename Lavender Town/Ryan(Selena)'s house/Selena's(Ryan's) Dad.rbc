@@ -1,0 +1,23 @@
+#dynamic 0x800000
+
+#org @start
+lock
+faceplayer
+textcolor 0x2
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+msgbox @2 0x6
+release
+end
+
+#org @boy
+msgbox @1 0x6
+release
+end
+
+#org @1
+= SELENA'S DAD: Happy birthday,\n[Player]!\lDid you get your first Pok\h1Bmon?
+
+#org @2
+= RYAN'S DAD: Happy birthday,\n[Player]!\lDid you get your first Pok\h1Bmon?

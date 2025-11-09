@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x7C 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= [blue_fr]What do you mean this was\nsupposed to be\lthe TEAM ROCKET hideout?
+
+#org @defeat 
+= My whole life is a lie..
+
+#org @beaten 
+= [blue_fr]My whole life is a lie..

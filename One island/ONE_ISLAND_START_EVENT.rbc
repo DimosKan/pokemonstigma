@@ -1,0 +1,507 @@
+#dynamic 0x80458A 
+#org @start 
+lock
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+
+#org @boy 
+applymovement 0xFF @dis
+waitmovement 0xFF
+applymovement 2 @goup 
+applymovement 3 @goup 
+applymovement 0xFF @goup 
+waitmovement 0x0
+sound 0x0015
+applymovement 2 @surp1 
+applymovement 3 @surp2 
+applymovement 0xFF @surp3
+waitmovement 0x0 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @hi1 0x6 
+applymovement 2 @discussleft
+waitmovement 2 
+msgbox @rival1 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @hero1 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @hi2 0x6 
+fadesong 0x157
+applymovement 4 @comenih 
+applymovement 5 @comenih 
+waitmovement 0x0
+applymovement 2 @faceup 
+applymovement 3 @faceup 
+waitmovement 0x0 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @nih1 0x6 
+applymovement 5 @discussleft
+waitmovement 5 
+msgbox @nih2 0x6 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @nih3 0x6 
+sound 0x0015
+applymovement 5 @surpnih
+applymovement 4 @surpnih 
+waitmovement 0x0
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @nih4 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi3 0x6 
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @nih5 0x6 
+applymovement 5 @discussdown
+waitmovement 5 
+msgbox @nih6 0x6 
+applymovement 4 @discussdown
+countpokemon
+compare 0x800D 0x1
+if 0x1 goto @cont
+trainerbattle 0x1 0xB5 0x0 @nih7 @defeat @later 
+
+#org @cont
+trainerbattle 0x1 0xB6 0x0 @nih7 @defeat @later
+
+#org @later 
+playsong 0x157 0x1 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @nih8 0x6 
+applymovement 5 @discussleft
+waitmovement 5 
+msgbox @nih9 0x6 
+applymovement 4 @facedown 
+applymovement 5 @facedown 
+waitmovement 0x0
+fadescreen 0x1 
+hidesprite 4 
+hidesprite 5 
+setflag 0x2FA
+pause 0x10
+fadesong 0x14F 
+fadescreen 0x0 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @hero2 0x6 
+applymovement 2 @discussleft
+applymovement 3 @faceright 
+waitmovement 2 
+msgbox @rival2 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @hi4 0x6 
+applymovement 3 @tryleave
+applymovement 2 @faceup 
+waitmovement 3 
+sound 0002
+msgbox @message 0x6 
+pause 0x50 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @hi5 0x6 
+pause 0x20 
+applymovement 3 @facedown   
+waitmovement 3 
+msgbox @hi6 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @hero3 0x6 
+applymovement 3 @discussdown    
+waitmovement 3 
+msgbox @hi7 0x6 
+applymovement 3 @leavehilda
+applymovement 2 @facedown 
+applymovement 0xFF @facedown  
+waitmovement 3
+hidesprite 3 
+setflag 0x2F9
+applymovement 2 @comerival
+applymovement 0xFF @faceright
+waitmovement 0x0 
+msgbox @rival3 0x6 
+applymovement 2 @leaverival 
+waitmovement 2
+hidesprite 2
+setflag 0x2F8
+setvar 0x40A5 0x1
+release 
+end 
+
+
+#org @girl
+applymovement 0xFF @dis
+waitmovement 0xFF
+applymovement 1 @goup 
+applymovement 3 @goup 
+applymovement 0xFF @goup 
+waitmovement 0x0
+sound 0x0015
+applymovement 1 @surp1 
+applymovement 3 @surp2 
+applymovement 0xFF @surp3
+waitmovement 0x0 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @hi1 0x6 
+applymovement 1 @discussleft
+waitmovement 1 
+msgbox @rival4 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @hero1 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @hi2 0x6 
+fadesong 0x157
+applymovement 4 @comenih 
+applymovement 5 @comenih 
+waitmovement 0x0
+applymovement 1 @faceup 
+applymovement 3 @faceup 
+waitmovement 0x0 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @nih1 0x6 
+applymovement 5 @discussleft
+waitmovement 5 
+msgbox @nih2 0x6 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @nih3 0x6
+sound 0x0015
+applymovement 5 @surpnih
+applymovement 4 @surpnih 
+waitmovement 0x0
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @nih4 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi3 0x6 
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @nih5 0x6 
+applymovement 5 @discussdown
+waitmovement 5 
+msgbox @nih6 0x6 
+applymovement 4 @discussdown
+countpokemon
+compare 0x800D 0x1
+if 0x1 goto @cont2
+trainerbattle 0x1 0xB5 0x0 @nih7 @defeat @later2 
+
+#org @cont2
+trainerbattle 0x1 0xB6 0x0 @nih7 @defeat @later2
+
+#org @later2 
+playsong 0x157 0x1 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @nih8 0x6 
+applymovement 5 @discussleft
+waitmovement 5 
+msgbox @nih9 0x6 
+applymovement 4 @facedown 
+applymovement 5 @facedown 
+waitmovement 0x0
+fadescreen 0x1 
+hidesprite 4 
+hidesprite 5 
+fadesong 0x14F
+setflag 0x2FA 
+pause 0x10 
+fadescreen 0x0 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @hero2 0x6 
+applymovement 1 @discussleft
+applymovement 3 @faceright 
+waitmovement 1 
+msgbox @rival5 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @hi4 0x6 
+applymovement 3 @tryleave
+applymovement 1 @faceup 
+waitmovement 3 
+sound 0002
+msgbox @message 0x6 
+pause 0x50 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @hi5 0x6 
+pause 0x20 
+applymovement 3 @facedown   
+waitmovement 3 
+msgbox @hi6 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @herogenderkiller 0x6 
+applymovement 3 @discussdown    
+waitmovement 3 
+msgbox @hi7 0x6 
+applymovement 3 @leavehilda
+applymovement 1 @facedown 
+applymovement 0xFF @facedown  
+waitmovement 3
+hidesprite 3
+setflag 0x2F9
+applymovement 1 @comerival
+applymovement 0xFF @faceright
+waitmovement 0x0 
+msgbox @rival6 0x6 
+applymovement 1 @leaverival 
+waitmovement 1
+hidesprite 1
+setflag 0x2F7
+setvar 0x40A5 0x1
+release 
+end 
+
+
+#org @dis 
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @surpnih 
+#raw 0x0
+#raw 0x62
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @leaverival
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x10
+#raw 0x10
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @comerival 
+#raw 0x10
+#raw 0x2
+#raw 0xFE
+
+#org @leavehilda 
+#raw 0x1F
+#raw 0x1F
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#raw 0xFE
+
+#org @tryleave
+#raw 0x1E
+#raw 0x20
+#raw 0x20
+#raw 0x62
+#raw 0xFE
+
+#org @comenih 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @surp1 
+#raw 0x62
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x0
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x2
+#raw 0xFE
+
+#org @surp2 
+#raw 0x62
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x0
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x2
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0xFE
+
+#org @surp3
+#raw 0x62
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x2
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1
+#raw 0xFE
+
+#org @goup 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @hi1 
+= HILDA: What happened here?!
+
+#org @rival1 
+= SELENA: Can It be?\nAre we too late?!
+
+#org @hero1 
+= [Player]: Damn you SECTUM!\nLet's hurry, there might be still\lsome time!
+
+#org @hi2 
+= HILDA: I hope so...
+
+#org @nih1 
+= [red_fr]ELITE: Well...\nThat went better than expected...
+
+#org @nih2 
+= [red_fr]ELITE: Yup, didn't think\nthat the whole place would blow up\lthat easily.
+
+#org @nih3 
+= [red_fr]ELITE: Now It is up to the boss\nto see if he manages to get the\lgod-damned bird.
+
+#org @nih4 
+= [red_fr]ELITE: Huh?\nHow long have you been here?
+
+#org @hi3 
+= HILDA: Long enough to hear\nwhat you have done!
+
+#org @nih5 
+= [red_fr]ELITE: Fair enough,\nseems that the useless Rank 3\lGrunts couldn't hold you back to\lVERMILLION CITY.
+
+#org @nih6 
+= [red_fr]ELITE: To be completely honest,\nI'm glad about that.\lI will be more than happy to take\lthe promotion for capturing\lyou two.
+
+#org @nih7
+= [red_fr]ELITE: Or to be more precise, to\ninfect you with our Grand Virus!
+
+#org @nih8 
+= [red_fr]ELITE: How can It be?!\nWe are the Elite Members of\lTEAM NIHILUS!
+
+#org @nih9 
+= [red_fr]ELITE: Stop crying like a bitch!\nThere is no way they will be able\lto reach Leader SECTUM!
+
+#org @hero2 
+= [Player]: If only I could get my hands\non them!
+
+#org @rival2 
+= SELENA: You will, once we stop\nthem!
+
+#org @hi4 
+= HILDA: Let's hurry then!
+
+#org @message 
+= C-GEAR is ringing...
+
+#org @hi5 
+= HILDA: What? No, no,\nI can't believe it...\lOk, I am right there...
+
+#org @hi6 
+= HILDA: The mayor on VERMILLION\nneeds my help,\lI'm sorry, but I have to help\lthe survivors on the main\lland...\lThink you can handle them on your\lown?
+
+#org @hero3 
+= [Player]: Sure thing!\nMe and SELENA are unstoppable!
+
+#org @hi7 
+= HILDA: I hope so...\nfor our own shake...\lSee you later... I guess...
+
+#org @rival3
+= SELENA: There is no time to\nwaste!\lIt's time to settle the score!
+
+#org @defeat 
+= Say WHAAAAAAAAAAT??
+
+#org @rival4 
+= RYAN: Can It be?\nAre we too late?!
+
+#org @rival5 
+= RYAN: You will,\nonce we stop them!
+
+#org @rival6 
+= RYAN: There is no time to waste!\nIt's time to settle the score!
+
+#org @herogenderkiller
+= [Player]: Sure thing!\nMe and RYAN are unstoppable!

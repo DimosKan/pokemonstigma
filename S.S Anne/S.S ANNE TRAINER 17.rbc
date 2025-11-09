@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x129 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= I paid for a cabin 1st class...\nIs this dog house considered\l1st class?!
+
+#org @defeat 
+= I want my money back!
+
+#org @beaten 
+= I want my money back!

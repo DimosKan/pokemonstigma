@@ -1,0 +1,64 @@
+'---------------
+#dynamic 0x8010AB
+#org @start
+lock
+checkflag 0x275
+if 0x1 goto @girl2
+applymovement 1 @moverival 
+waitmovement 1
+msgbox @talkrival2 0x6
+setflag 0x275 
+goto @girl2 
+
+#org @girl2 
+faceplayer
+msgbox @question3 0x5
+compare LASTRESULT 0x1
+if 0x1 goto @yes2
+msgbox @nomale 0x6 
+
+#org @yes2
+msgbox @positive2 0x6 
+applymovement 1 @moverival2 
+applymovement 0xFF @movehero 
+waitmovement 0x0
+setvar 0x4026 0x1 
+clearflag 0x25F
+sound 009
+setvar 0x602A 0x1
+setvar 0x8006 0x8
+setvar 0x8004 0x0
+special 0x17B
+release 
+end 
+
+#org @question3
+= RYAN: Are you ready to leave\nFUCHSIA CITY?
+
+#org @talkrival2 
+= RYAN: So this is the boat that\nETHAN was talking about.
+
+#org @nomale 
+= RYAN: I will be waiting for you\nhere then.
+
+#org @positive2
+= RYAN: Let's go then!
+
+#org @moverival2 
+#raw 0x0 
+#raw 0x10
+#raw 0xFE 
+
+#org @movehero 
+#raw 0x0
+#raw 0x10
+#raw 0xFE 
+
+#org @shipmove 
+#raw 0x12
+#raw 0x12
+#raw 0xFE 
+
+#org @moverival 
+#raw 0x0 
+#raw 0xFE

@@ -1,0 +1,16 @@
+#dynamic 0x80180B
+#org @start 
+faceplayer
+trainerbattle 0x0 0x037 0x0 @begin @defeat
+msgbox @talk 0x6
+release 
+end 
+
+#org @begin 
+= BURGLAR: I'll take your POK\h1BEMON\nIf you don't mind.
+
+#org @defeat 
+= BURGLAR CONOR: I hate you!
+
+#org @talk 
+= BURGLAR: There is no escape!

@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 053 0x162 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release 
+end 
+
+#org @begin 
+= One... Two...Three meters...\nHey! Out of my way, I'm counting!
+
+#org @defeat 
+= Damn it, now I have to\nstart all over again!
+
+#org @beaten 
+= Damn it, now I have to\nstart all over again!

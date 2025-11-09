@@ -1,0 +1,451 @@
+#dynamic 0x80A4AA 
+#org @start
+lock 
+checkflag 0x221
+if 0x1 goto @part2
+textcolor 0x0
+msgbox @talk 0x6 
+setvar 0x40B3 0x1
+release 
+end 
+
+#org @talk
+= [Player]: Oh no!\nLAVENDER TOWN got infected too!\lMOM! Professor ROSE!\lI have to find them!
+
+
+#org @part2 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+textcolor 0x0 
+applymovement 0xFF @confused 
+waitmovement 0xFF 
+msgbox @mom1 0x6 
+applymovement 0xFF @faceleft 
+waitmovement 0xFF 
+msgbox @hero1 0x6   
+applymovement 0xFF @faceright
+waitmovement 0xFF 
+msgbox @herospecial 0x6 
+applymovement 0xFF @faceright 
+applymovement 18 @discussleft
+waitmovement 0x0 
+msgbox @rival1 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 0xFF @facedown 
+applymovement 11 @discussup 
+waitmovement 0x0 
+msgbox @rose1 0x6 
+applymovement 12 @discussdown
+applymovement 0xFF @faceup 
+waitmovement 12 
+msgbox @lumos1 0x6 
+applymovement 0xFF @facedown
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+applymovement 18 @discussleft
+applymovement 0xFF @faceright 
+waitmovement 0x0 
+msgbox @rival2 0x6 
+applymovement 12 @discussdown
+applymovement 0xFF @faceup 
+waitmovement 0x0 
+msgbox @lumos2 0x6 
+applymovement 15 @discussright 
+applymovement 0xFF @faceleft 
+waitmovement 0x0 
+msgbox @mom2 0x6 
+applymovement 0xFF @discussleft
+waitmovement 0xFF
+msgbox @hero5 0x6 
+applymovement 18 @discussleft
+applymovement 0xFF @faceright
+waitmovement 18 
+msgbox @rival3 0x6 
+applymovement 0xFF @discussright
+waitmovement 0xFF
+msgbox @hero6 0x6
+applymovement 12 @discussdown
+applymovement 0xFF @faceup
+waitmovement 0x0 
+msgbox @lumos3 0x6 
+applymovement 18 @discussleft 
+applymovement 0xFF @faceright
+waitmovement 0x0 
+msgbox @rival4 0x6 
+applymovement 0xFF @facedown 
+applymovement 11 @discussup 
+waitmovement 0x0 
+msgbox @rose2 0x6 
+applymovement 18 @discussleft 
+applymovement 0xFF @faceright
+waitmovement 0x0 
+msgbox @rival5 0x6 
+applymovement 15 @discussright
+applymovement 0xFF @faceleft  
+waitmovement 15 
+msgbox @mom3 0x6
+fadescreen 0x1
+setflag 0x222
+hidesprite 12 
+hidesprite 15 
+hidesprite 11 
+applymovement 18 @faceleft 
+pause 0x20
+fadescreen 0x0
+msgbox @rival6 0x6 
+applymovement 0xFF @facedown 
+applymovement 18 @gotoplayer 
+waitmovement 18 
+msgbox @rivalspecial 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero7 0x6 
+applymovement 18 @discussup
+waitmovement 18 
+msgbox @rival7 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero8 0x6 
+applymovement 18 @discussup
+waitmovement 18 
+msgbox @rival8 0x6 
+applymovement 18 @faceleft 
+msgbox @rival11 0x6
+applymovement 18 @faceup
+msgbox @rival12 0x6
+applymovement 18 @leaverival
+applymovement 0xFF @faceleft 
+waitmovement 18 
+applymovement 0xFF @facedown 
+waitmovement 0xFF 
+msgbox @hero12 0x6 
+setflag 0x225
+hidesprite 18 
+setvar 0x40B3 0x1 
+release 
+end 
+
+#org @girl
+lock 
+textcolor 0x0 
+applymovement 0xFF @confused 
+waitmovement 0xFF 
+msgbox @momm1 0x6 
+applymovement 0xFF @faceleft 
+waitmovement 0xFF 
+msgbox @heromale1 0x6   
+applymovement 0xFF @faceright
+waitmovement 0xFF 
+msgbox @herospecial 0x6 
+applymovement 0xFF @faceright 
+applymovement 17 @discussleft
+waitmovement 0x0 
+msgbox @rival13 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 0xFF @facedown 
+applymovement 11 @discussup 
+waitmovement 0x0 
+msgbox @rose1 0x6 
+applymovement 12 @discussdown
+applymovement 0xFF @faceup 
+waitmovement 12 
+msgbox @lumos1 0x6 
+applymovement 0xFF @facedown
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+applymovement 17 @discussleft
+applymovement 0xFF @faceright 
+waitmovement 0x0 
+msgbox @rival14 0x6 
+applymovement 12 @discussdown
+applymovement 0xFF @faceup 
+waitmovement 0x0 
+msgbox @lumos2 0x6 
+applymovement 15 @discussright 
+applymovement 0xFF @faceleft 
+waitmovement 0x0 
+msgbox @mom2 0x6 
+applymovement 0xFF @discussleft
+waitmovement 0xFF
+msgbox @hero5 0x6 
+applymovement 17 @discussleft
+applymovement 0xFF @faceright
+waitmovement 17 
+msgbox @rival15 0x6 
+applymovement 0xFF @discussright
+waitmovement 0xFF
+msgbox @hero6 0x6
+applymovement 12 @discussdown
+applymovement 0xFF @faceup
+waitmovement 0x0 
+msgbox @lumos3 0x6 
+applymovement 17 @discussleft 
+applymovement 0xFF @faceright
+waitmovement 0x0 
+msgbox @rival16 0x6 
+applymovement 0xFF @facedown 
+applymovement 11 @discussup 
+waitmovement 0x0 
+msgbox @rose2 0x6 
+applymovement 17 @discussleft 
+applymovement 0xFF @faceright
+waitmovement 0x0 
+msgbox @rival17 0x6 
+applymovement 15 @discussright
+applymovement 0xFF @faceleft  
+waitmovement 15 
+msgbox @mom3 0x6
+fadescreen 0x1
+setflag 0x222
+hidesprite 12 
+hidesprite 15 
+hidesprite 11 
+applymovement 17 @faceleft 
+pause 0x20
+fadescreen 0x0
+msgbox @rival18 0x6 
+applymovement 0xFF @facedown 
+applymovement 17 @gotoplayer 
+waitmovement 17 
+msgbox @rivalspecial 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero7 0x6 
+applymovement 17 @discussup
+waitmovement 17 
+msgbox @rival19 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero8 0x6 
+applymovement 17 @discussup
+waitmovement 17 
+msgbox @rival20 0x6 
+applymovement 17 @faceleft 
+msgbox @rival23 0x6
+applymovement 17 @faceup
+msgbox @rival24 0x6
+applymovement 17 @leaverival
+applymovement 0xFF @faceleft 
+waitmovement 17
+applymovement 0xFF @facedown 
+waitmovement 0xFF 
+msgbox @herom12 0x6  
+setflag 0x225
+hidesprite 17 
+setvar 0x40B3 0x1 
+release 
+end 
+
+#org @gotoplayer
+#raw 0x10
+#raw 0x12
+#raw 0x1
+#raw 0xFE
+
+#org @confused
+#raw 0x63 
+#raw 0x3
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x2
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0xFE
+
+#org @leaverival
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+
+#org @mom1
+= MOM: Thank God,\nhe is ok!
+
+#org @hero1
+= [Player]: M.. MOM... SELENA...
+
+#org @herospecial 
+= everyone?\nWh... what happened?
+
+#org @rival1
+= SELENA: You made it, [Player]!\nYou defeated the creature!
+
+#org @hero2
+= [Player]: Re... really?
+
+#org @hero3
+= [Player]: What happened to\nPOK\h1BMON TOWER?
+
+#org @rose1
+= PROF.ROSE: There was a giant\nearthquake\land the building started collapsing,\lthen you teleported here,\lunconscious.
+
+#org @lumos1
+= LUMOS: And the sun shined again,\nyou stopped the summon!
+
+#org @hero4
+= [Player]: What about the virus?\nThe cities?
+
+#org @rival2
+= SELENA: The cities returned back\nto normal.\lAnd LUMOS' scientists\lwere able to finally create the\lmedicine to\lheal the infected cells!
+
+#org @lumos2 
+= LUMOS: Right now,\nthe police is arresting them\land bringing them to the\lhospitals.\lThe clergy is helping too!
+
+#org @mom2
+= MOM: You did it honey!\nYou saved the world!
+
+#org @hero5
+= [Player]: It wasn't only me, MOM.\nAll of you helped in this.\lWithout each other,\lwe would all be souless ghouls...
+
+#org @rival3
+= SELENA: Yup....\nBut it sucks that ERIC\lturned out to be with\lTEAM NIHILUS...
+
+#org @hero6
+= [Player]: Speaking of which....\nwhat happened to them?\lDid they made any moves?
+
+#org @lumos3
+= LUMOS: No, and I doubt they will.\nNow they have completely lost\lconnection with MISSINGNO.\lWithout the spell,\lthey are harmless
+
+#org @rival4
+= SELENA: So...\neverything returns to normal now?
+
+#org @rose2 
+= PROF.ROSE: Pretty much yes,\nbut don't let your guard down\lyou two!\lYou managed to collect all\leight GYM BADGES,\land you know what that means...
+
+#org @rival5
+= SELENA: Now we can compete at\nKANTO'S POK\h1BMON LEAGUE! Yayyy!
+
+#org @mom3
+= MOM: Well, and I have to finish\nthe household chores...\lWith all this panic I forgot to\lwash the dishes!\lSee you later, honeys!
+
+#org @rival6
+= SELENA: Off they go.....
+
+#org @rivalspecial 
+= So....\nErr.....\lhow is it going?
+
+#org @hero7
+= [Player]: Really now?
+
+#org @rival7
+= SELENA: Oh come on,\nyou are no fun!\lStop being moody, it ended!
+
+#org @hero8
+= [Player]: I guess it did...\nsign...\lI hope our little KIRLIA,\las well as all the rest POK\h1BMON\lbodies destroyed within the\lPOK\h1BMON TOWER will rest in peace....
+
+#org @rival8
+= SELENA: They will!\nI'm sure about it!
+
+#org @rival11
+= SELENA: Well then...\nVICTORY ROAD is waiting for us!
+
+#org @rival12
+= teehee! 
+
+#org @hero12
+= [Player]: Well....\nShe definitely is excited...\lI guess I am off to VICTORY ROAD\lnow that it ended...\lThank you, all of my POK\h1BMON.
+
+#org @heromale1
+= [Player]: M..MOM.. RYAN...\neveryone?\lWh...what happened?
+
+#org @rival13
+= RYAN: You made it, [Player]!\nYou defeated the creature!
+
+#org @rival14
+= RYAN: The cities returned back\nto normal.\lAnd LUMOS' scientists\lwere able to finally create the\lmedicine to\lheal the infected cells!
+
+#org @rival15
+= RYAN: Yup....\nBut it sucks that ERIC\lturned out to be with\lTEAM NIHILUS...
+
+#org @rival16
+= RYAN: So...\neverything returns to normal now?
+
+#org @rival17
+= RYAN: Now we can compete at\nKANTO'S POK\h1BMON LEAGUE! Yayyy!
+
+#org @rival18
+= RYAN: Off they go.....\n
+
+#org @rivalspecialmale 
+= So....\nErr.....\lhow is it going?
+
+#org @rival19
+= RYAN: Oh come on,\nyou are no fun!\lStop being moody, it ended!
+
+#org @rival20
+= RYAN: They will!\nI'm sure about it!
+
+#org @rival21
+= RYAN: And I thought\nyou would never ask!\lWe didn't nhave a battle\lfor quite a while,\lso bring it on!
+
+#org @rival22
+= RYAN: Well,\nI couldn't Nexpect less\lfrom the ''little brat''\lthat spoiled TEAM NIHILUS' plan!
+
+#org @rival23
+= RYAN: Well then...\nVICTORY ROAD is waiting for us!
+
+#org @rival24
+= lolwut! 
+
+#org @momm1
+= Thank god! She is ok!
+
+#org @herom12
+= [Player]: Well....\nHe definitely is excited...\lI guess I am off to VICTORY ROAD\lnow that it ended...\lThank you, all of my POK\h1BMON.

@@ -1,0 +1,10 @@
+#dynamic 0x815B3A 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= Whoaa! You are a tall one!

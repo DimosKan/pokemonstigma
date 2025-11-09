@@ -1,0 +1,4 @@
+#org @start
+giveitem 0x55 0x1 MSG_FIND
+hidesprite 0xC
+end

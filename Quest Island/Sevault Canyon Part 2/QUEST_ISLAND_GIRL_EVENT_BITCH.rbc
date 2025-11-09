@@ -1,0 +1,51 @@
+#dynamic 0x80A4AA
+#org @start 
+lock
+clearflag 0x25D 
+applymovement 4 @appear
+waitmovement 4 
+showsprite 4 
+msgbox @talk 0x6 
+pause 0x16
+applymovement 4 @hidesprite 
+waitmovement 4
+setflag 0x25D 
+hidesprite 4 
+setvar 0x40AD 0x1 
+release 
+end 
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+
+#org @hidesprite 
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x60
+#raw 0xFE
+
+#org @appear
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60 
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0xFE
+
+#org @talk 
+= GIRL: The NIHILUS commander is on\none of these islands.\lYou better find it fast,\lthere is no time left!
+

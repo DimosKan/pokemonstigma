@@ -1,0 +1,13 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x94 0x0 @begin @defeat
+msgbox @beaten 0x6 
+
+#org @begin 
+= A man of my age has seen many\nstrange things.
+
+#org @defeat 
+= And you are one of them.
+
+#org @beaten 
+= Yeap, strange indeed.

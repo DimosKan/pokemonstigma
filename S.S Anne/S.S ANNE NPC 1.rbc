@@ -1,0 +1,10 @@
+#dynamic 0x800000 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6 
+release 
+end
+
+#org @talk 
+= Mr STEPHANO deciced to give us a\nday off!\lAnd what’s better than a luxurious\lcruise!

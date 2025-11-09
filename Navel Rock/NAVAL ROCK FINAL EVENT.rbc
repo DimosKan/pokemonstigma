@@ -1,0 +1,1047 @@
+#dynamic 0x80A4AA 
+#org @start
+lock 
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+setflag 0x201
+setflag 0x202
+setflag 0x203
+hidesprite 3 
+hidesprite 4 
+hidesprite 5 
+hidesprite 6 
+hidesprite 7 
+applymovement 0xFF @hidesprite
+waitmovement 0xFF 
+playsong 0x157 0x0 
+applymovement 3 @faceright 
+pause 0x50
+applymovement 3 @faceleft 
+pause 0x60
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @sec1 0x6
+applymovement 0xFF @godown  
+applymovement 3 @godown
+waitmovement 0x0
+pause 0x40
+sound 009 
+clearflag 0x201
+showsprite 4 
+applymovement 4 @comeimp
+applymovement 3 @faceleft
+waitmovement 0x0   
+msgbox @imp0 0x6 
+applymovement 4 @comeimp2
+applymovement 3 @discussleft
+msgbox @sec2 0x6
+applymovement 0xFF @gotostairs 
+waitmovement 0xFF
+sound 0x9 
+applymovement 0xFF @showsprite 
+waitmovement 0xFF 
+sound 0x15 
+applymovement 3 @surp 
+applymovement 4 @surp 
+waitmovement 0x0 
+pause 0x20
+applymovement 0xFF @gotoevil
+applymovement 3 @facedown 
+applymovement 4 @facedown 
+msgbox @sec3 0x6 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @imp1 0x6 
+applymovement 4 @facedown 
+applymovement 0xFF @discussup 
+waitmovement 0x0 
+msgbox @hero1 0x6 
+applymovement 4 @discussright
+waitmovement 4
+msgbox @imp2 0x6 
+applymovement 4 @facedown 
+applymovement 3 @discussdown 
+waitmovement 0x0 
+msgbox @sec4 0x6 
+applymovement 4 @discussright  
+waitmovement 3
+msgbox @imp3 0x6
+applymovement 4 @facedown 
+applymovement 0xFF @discussup
+waitmovement 0x0  
+msgbox @hero2 0x6
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @imp4 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero3 0x6 
+applymovement 3 @discussdown 
+waitmovement 3  
+msgbox @sec5 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero4 0x6
+sound 0x9 
+clearflag 0x25E
+showsprite 2
+applymovement 0xff @faceright 
+applymovement 2 @stepleft 
+waitmovement 0x0  
+msgbox @rival1 0x6 
+applymovement 0xFF @discussright  
+waitmovement 0xFF
+msgbox @hero5 0x6
+applymovement 0xFF @faceup 
+applymovement 3 @discussdown 
+waitmovement 0x0 
+msgbox @sec6 0x6 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @imp5 0x6
+applymovement 3 @discussleft
+waitmovement 3 
+msgbox @sec7 0x6
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @imp6 0x6
+applymovement 3 @facedown 
+applymovement 4 @facedown 
+applymovement 0xff @gobattle 
+waitmovement 0x0
+clearflag 0x202
+showsprite 5
+sound 0xF
+pause 0x20
+cry 0x92 0x0
+msgbox @moltres 0x6
+pause 0x20 
+sound 0xF
+pause 0x20
+showsprite 6
+cry 0x90 0x0
+trainerbattle 0x1 0xBF 0x0 @articuno @defeat @later
+
+#org @later
+playsong 0x157 0x0 
+fadescreen 0x1 
+hidesprite 6
+cry 0x90 0x1 
+sound 0x000E 
+fadescreen 0x0
+pause 0x20
+applymovement 3 @faceleft 
+applymovement 4 @discussdown 
+waitmovement 0x0 
+msgbox @imp7 0x6 
+applymovement 2 @discussup 
+waitmovement 2
+msgbox @rival2 0x6 
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @secattack 0x6 
+applymovement 5 @attack
+waitmovement 5 
+applymovement 2 @goback
+waitmovement 2 
+msgbox @rivalafter 0x6 
+applymovement 0xFF @discussright
+waitmovement 0xFF
+msgbox @hero6 0x6
+setflag 0x202 
+hidesprite 5 
+applymovement 3 @gotoplayer
+trainerbattle 0x1 0x0C0 0x0 @begin @defeat2 @later2
+
+#org @later2
+playsong 0x157 0x0 
+applymovement 3 @defeated
+waitmovement 3
+setflag 0x200
+clearflag 0x203
+hidesprite 3 
+showsprite 7
+msgbox @ericrash 0x6 
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @sec9 0x6
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @imp9 0x6
+sound 0x15
+applymovement 2 @surprise 
+applymovement 0xFF @surprise 
+waitmovement 0x0 
+applymovement 7 @ericlooks
+waitmovement 0x0 
+applymovement 2 @discussup 
+waitmovement 2
+msgbox @rival3 0x6 
+applymovement 7 @discussup 
+waitmovement 7
+msgbox @sec10 0x6
+applymovement 4 @discussdown
+waitmovement 4
+msgbox @imp10 0x6
+applymovement 0xFF @discussright
+applymovement 7 @faceleft 
+waitmovement 0x0
+msgbox @hero8 0x6
+applymovement 2 @discussup 
+applymovement 7 @facedown 
+waitmovement 0x0
+msgbox @rival4 0x6 
+applymovement 7 @discussup 
+waitmovement 7
+msgbox @sec11 0x6
+applymovement 4 @discussdown
+applymovement 0xff @faceup 
+waitmovement 4
+msgbox @imp11 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero9 0x6
+applymovement 0xFF @gotoimp
+pause 0x10 
+fadescreen 0x1 
+setflag 0x203
+setflag 0x201
+hidesprite 7 
+hidesprite 4
+fadesong 0x14B
+fadescreen 0x0 
+pause 0x30 
+applymovement 0xFF @facedown 
+msgbox @hero10 0x6 
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival5 0x6 
+applymovement 0xFF @gotorival 
+waitmovement 0xFF 
+msgbox @hero11 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival6 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero12 0x6
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero13 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival7 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero14 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival8 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero15 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival9 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero16 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival0 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero17 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival11 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero18 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival12 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero19 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival13 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero20 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival14 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero21 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival15 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero22 0x6
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival16 0x6 
+applymovement 2 @facedown 
+waitmovement 2 
+msgbox @rival17 0x6
+applymovement 2 @leaverival  
+waitmovement 2
+sound 0x009 
+hidesprite 2 
+setflag 0x25E
+setvar 0x40AA 0x1
+release
+end  
+
+
+#org @girl
+setflag 0x201
+setflag 0x202
+setflag 0x203
+hidesprite 3 
+hidesprite 4 
+hidesprite 5 
+hidesprite 6 
+hidesprite 7 
+applymovement 0xFF @hidesprite
+waitmovement 0xFF 
+playsong 0x157 0x0 
+applymovement 3 @faceright 
+pause 0x50
+applymovement 3 @faceleft 
+pause 0x60
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @sec1 0x6
+applymovement 0xFF @godown  
+applymovement 3 @godown
+waitmovement 0x0
+pause 0x40
+sound 009 
+clearflag 0x201
+showsprite 4 
+applymovement 4 @comeimp
+applymovement 3 @faceleft
+waitmovement 0x0   
+msgbox @imp0 0x6 
+applymovement 4 @comeimp2
+applymovement 3 @discussleft
+msgbox @sec2 0x6
+applymovement 0xFF @gotostairs 
+waitmovement 0xFF
+sound 0x9 
+applymovement 0xFF @showsprite 
+waitmovement 0xFF 
+sound 0x15 
+applymovement 3 @surp 
+applymovement 4 @surp 
+waitmovement 0x0 
+pause 0x20
+applymovement 0xFF @gotoevil
+applymovement 3 @facedown 
+applymovement 4 @facedown 
+msgbox @sec3 0x6 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @imp1 0x6 
+applymovement 4 @facedown 
+applymovement 0xFF @discussup 
+waitmovement 0x0 
+msgbox @hero1 0x6 
+applymovement 4 @discussright
+waitmovement 4
+msgbox @imp2 0x6 
+applymovement 4 @facedown 
+applymovement 3 @discussdown 
+waitmovement 0x0 
+msgbox @sec4 0x6 
+applymovement 4 @discussright  
+waitmovement 3
+msgbox @imp3 0x6
+applymovement 4 @facedown 
+applymovement 0xFF @discussup
+waitmovement 0x0  
+msgbox @hero2 0x6
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @imp4 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero3 0x6 
+applymovement 3 @discussdown 
+waitmovement 3  
+msgbox @sec5 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero4 0x6
+sound 0x9 
+clearflag 0x25D
+showsprite 1
+applymovement 0xff @faceright 
+applymovement 1 @stepleft 
+waitmovement 0x0  
+msgbox @rival18 0x6 
+applymovement 0xFF @discussright  
+waitmovement 0xFF
+msgbox @hero23 0x6
+applymovement 0xFF @faceup 
+applymovement 3 @discussdown 
+waitmovement 0x0 
+msgbox @sec6 0x6 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @imp5 0x6
+applymovement 3 @discussleft
+waitmovement 3 
+msgbox @sec7 0x6
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @imp6 0x6
+applymovement 3 @facedown 
+applymovement 4 @facedown 
+applymovement 0xff @gobattle 
+waitmovement 0x0
+clearflag 0x202
+showsprite 5
+sound 0xF
+pause 0x20
+cry 0x92 0x0
+msgbox @moltres 0x6
+pause 0x20 
+sound 0xF
+pause 0x20
+showsprite 6
+cry 0x90 0x0
+trainerbattle 0x1 0xBF 0x0 @articuno @defeat @alter
+
+#org @alter
+playsong 0x157 0x0 
+fadescreen 0x1 
+hidesprite 6
+cry 0x90 0x1 
+sound 0x000E 
+fadescreen 0x0
+pause 0x20
+applymovement 3 @faceleft 
+applymovement 4 @discussdown 
+waitmovement 0x0 
+msgbox @imp7 0x6 
+applymovement 1 @discussup 
+waitmovement 1
+msgbox @rival19 0x6 
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @secattack 0x6 
+applymovement 5 @attack
+waitmovement 5 
+applymovement 1 @goback
+waitmovement 1 
+msgbox @rival20 0x6 
+applymovement 0xFF @discussright
+waitmovement 0xFF
+msgbox @hero24 0x6
+setflag 0x202 
+hidesprite 5 
+applymovement 3 @gotoplayer
+trainerbattle 0x1 0x0C0 0x0 @begin @defeat2 @alter2
+
+#org @alter2
+playsong 0x157 0x0 
+applymovement 3 @defeated
+waitmovement 3
+setflag 0x200
+clearflag 0x203
+hidesprite 3 
+showsprite 7
+msgbox @ericrash 0x6 
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @sec9 0x6
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @imp9 0x6
+sound 0x15
+applymovement 1 @surprise 
+applymovement 0xFF @surprise 
+waitmovement 0x0 
+applymovement 7 @ericlooks
+waitmovement 0x0 
+applymovement 1 @discussup 
+waitmovement 1
+msgbox @rival21 0x6 
+applymovement 7 @discussup 
+waitmovement 7
+msgbox @sec10 0x6
+applymovement 4 @discussdown
+waitmovement 4
+msgbox @imp10 0x6
+applymovement 0xFF @discussright
+applymovement 7 @faceleft 
+waitmovement 0x0
+msgbox @hero8 0x6
+applymovement 1 @discussup 
+applymovement 7 @facedown 
+waitmovement 0x0
+msgbox @rival22 0x6 
+applymovement 7 @discussup 
+waitmovement 7
+msgbox @sec11 0x6
+applymovement 4 @discussdown
+applymovement 0xff @faceup 
+waitmovement 4
+msgbox @imp11 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero9 0x6
+applymovement 0xFF @gotoimp
+pause 0x10 
+fadescreen 0x1 
+setflag 0x203
+setflag 0x201
+hidesprite 7 
+hidesprite 4
+fadesong 0x14B
+fadescreen 0x0 
+pause 0x30 
+applymovement 0xFF @facedown 
+msgbox @hero10 0x6 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival23 0x6 
+applymovement 0xFF @gotorival 
+waitmovement 0xFF 
+msgbox @hero11 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival24 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero12 0x6
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero25 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival25 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero14 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival26 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero15 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival27 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero16 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival28 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero17 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival29 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero18 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival30 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero19 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival31 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero20 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival32 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero21 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival33 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero22 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival34 0x6 
+applymovement 1 @facedown 
+waitmovement 1 
+msgbox @rival35 0x6
+applymovement 1 @leaverival  
+waitmovement 1
+sound 0x009 
+hidesprite 1 
+setflag 0x25D
+setvar 0x40AA 0x1
+release
+end  
+
+#org @hidesprite 
+#raw 0x60
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE 
+
+#org @showsprite
+#raw 0x61
+#raw 0xFE 
+
+#org @gotosec 
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE 
+
+#org @leaverival 
+#raw 0x13
+#raw 0x11
+#raw 0xFE 
+
+#org @surprise 
+#raw 0x62
+#raw 0xFE 
+
+#org @gotorival 
+#raw 0x13
+#raw 0x13
+#raw 0x10
+#raw 0x10
+#raw 0xFE 
+
+#org @gotoimp
+#raw 0x1E
+#raw 0x1E
+#raw 0xFE 
+
+#org @ericlooks 
+#raw 0x62
+#raw 0x1C
+#raw 0x2
+#raw 0x1C
+#raw 0x1C
+#raw 0x0
+#raw 0x1C
+#raw 0x1C
+#raw 0xFE 
+
+#org @defeated 
+#raw 0x4C
+#raw 0x20
+#raw 0x3
+#raw 0x4D
+#raw 0xFE 
+
+#org @gotoplayer 
+#raw 0x1D
+#raw 0x1D
+#raw 0x1F
+#raw 0xFE 
+
+#org @goback
+#raw 0x4C
+#raw 0x1D
+#raw 0x1
+#raw 0x4D
+#raw 0xFE 
+
+#org @attack 
+#raw 0x1D
+#raw 0x18
+#raw 0x18
+#raw 0x1E
+#raw 0xFE 
+
+#org @gobattle 
+#raw 0x12
+#raw 0x1
+#raw 0xFE 
+
+#org @stepleft 
+#raw 0x12
+#raw 0x1
+#raw 0xFE 
+
+#org @gotoevil
+#raw 0x12
+#raw 0x12
+#raw 0x1
+#raw 0xFE  
+
+#org @gotostairs
+#raw 0x10
+#raw 0x10
+#raw 0x13
+#raw 0x2
+#raw 0xFE 
+
+#org @surp 
+#raw 0x0
+#raw 0x62
+#raw 0x3
+#raw 0xFE 
+
+#org @comeimp2
+#raw 0x11
+#raw 0x11
+#raw 0x3
+#raw 0xFE 
+
+#org @comeimp 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE 
+
+#org @godown 
+#raw 0x10 
+#raw 0x10 
+#raw 0x10 
+#raw 0x10 
+#raw 0x10 
+#raw 0xFE  
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @sec1
+= [red_fr]SECTUM: No, no no no no NOOOOO!\nWhy isn't it here?!\lIt had to be here!\lThat pathetic old man lied to us!\lWE GOT ALL THE WAY UP TO\lHERE FOR NOTHING.\lDAMN YOU HO-OH!
+
+#org @imp0
+= [red_fr]IMPERIO: pff...LUGIA is missing ...\nWe found nothing but water down\lthere...\lCan it be that we got tricked?
+
+#org @sec2
+= [red_fr]SECTUM: We are going to be\npunished anyway...\lI hope SONOROUS didn't fuck up\las well...
+
+#org @sec3
+= [red_fr]SECTUM: And I thought that this\nday wouldn't get worse...\lweren't you supposed to make him a\lghoul?!
+
+#org @imp1 
+= [red_fr]IMPERIO: He got lucky again,\ndon't judge me!
+
+#org @hero1 
+= [Player]: Why are you doing this?\nWhy do you enslave the Legendaries\llike that?!
+
+#org @imp2 
+= [red_fr]IMPERIO: Oh... our little cockroach\nis going to cry...\lBetter kill him right now!
+
+#org @sec4
+= [red_fr]SECTUM: Yup, indeed.\nSeems today is your lucky day!\lYou will have the honor to feel\lthe wrath of Two Legendaries\lat once!
+
+#org @imp3
+= [red_fr]IMPERIO: Oh SECTUM, don't spoil\nthe fun!\lI wanted to see his\lreaction live!
+
+#org @hero2
+= [Player]: So... the gift you were\ntalking about was\la Legendary...
+
+#org @imp4
+= [red_fr]IMPERIO: We learn fast, don't we?
+
+#org @hero3
+= [Player]: Well... to be completely\nhonest... I don't care.\lI'm fed up with your crimes!\lYou are going to get defeated\lright here, right now!
+
+#org @sec5
+= [red_fr]SECTUM: How pathetic.... You really\nthink that you can defeat us\lalone?
+
+#org @hero4
+= [Player]: If I have to, yes!
+
+#org @rival1 
+= SELENA: He is not alone!
+
+#org @hero5
+= [Player]: SELENA!
+
+#org @sec6
+= [red_fr]SECTUM: How touching... the old\ngroup gathering up again...
+
+#org @imp5
+= [red_fr]IMPERIO: Two in the prize of one...\nFeeling lucky?
+
+#org @sec7
+= [red_fr]SECTUM: Not quite... we missed\nthe Legendaries...
+
+#org @imp6
+= [red_fr]IMPERIO: Stop moaning like a baby\nand battle them already!
+
+#org @imp7
+= [red_fr]IMPERIO: Damn you, you brat!\nArghh, my..
+
+#org @imp8
+= [red_fr]IMPERIO: MY ARM!
+
+#org @rival2
+= SELENA: damn, he is too strong!
+
+#org @secattack 
+= [red_fr]SECTUM: MOLTRES,\nuse FLAMETHROWER!
+
+#org @rivalafter
+= SELENA: Arghh!
+
+#org @hero6
+= [Player]: SELENA, no!
+
+#org @sec8
+= [red_fr]SECTUM: IMPERIO!\nWhat did you do to her?!
+
+#org @sec9
+= [red_fr]SECTUM: What? NO!
+
+#org @imp9
+= [red_fr]IMPERIO: Argggg, my arm!
+
+#org @hero7
+= [Player]: !!!
+
+#org @rival3
+= SELENA: E...ERIC?
+
+#org @sec10
+= [red_fr]SECTUM: IMPERIO, WE ARE LEAVING!
+
+#org @imp10
+= [red_fr]IMPERIO: Shut the fu-ARRGGGG....\nM..my scar... why is it shining?!
+
+#org @hero8
+= [Player]: ERIC... you are...\nSECTUM?
+
+#org @rival4
+= SELENA: No, it can't be!
+
+#org @sec11
+= [red_fr]SECTUM: IMPERIO! WE-ARE-LEAVING!
+
+#org @imp11
+= [red_fr]IMPERIO: I AM TRY-ARGGGG!
+
+#org @hero9
+= [Player]: NO YOU WONT!
+
+#org @hero10
+= [Player]: . . .
+
+#org @rival5
+= SELENA: So... it was ERIC all this\ntime....\lThe one who murdered all\lthese innocent people...
+
+#org @hero11
+= [Player]:.... No....it can't be....\nI CANT BELIEVE IT.\lOur childhood friend... was...\la traitor?\lDAMN YOU, JUST DAMN YOU!
+
+#org @rival6
+= SELENA: Did it really have to be\nhim...\lJust a few hours ago we were\lbattling together against the\lmonks...
+
+#org @hero12
+= [Player]: Seems like he was using us\nthe whole time...
+
+#org @hero13
+= [Player]: SELENA. There is still\nanother executive on an Island...\lBut where can it be...
+
+#org @rival7
+= SELENA: QUEST ISLAND...
+
+#org @hero14
+= [Player]: What? 
+
+#org @rival8
+= SELENA: He is on QUEST ISLAND...
+
+#org @hero15
+= [Player]: How do you know?
+
+#org @rival9
+= SELENA: QUEST ISLAND... the Temple\nof the UNOWN...
+
+#org @hero16
+= [Player]: Oh no they won't....
+
+#org @rival0
+= SELENA: They will if we don't\nhurry...\lThey are trying to Summon\lMissing Number!
+
+#org @hero17
+= [Player]: Not as long as I have the\nUNOWN stone the old man gave me on\lmy side!
+
+#org @rival11
+= SELENA: You... you do realize that\nthey need to defeat you in order\lto obtain it...\lAs STEPHANO said, they probably\lneed all the UNOWN to summon the\lGlitched POK\h1BMON...
+
+#org @hero18
+= [Player]: Then I must pay them\na visit...\lwe won't be able to win\lunless we battle them\lone more time...
+
+#org @rival12
+= SELENA: I don't know...\nand I really don't know if I care\lanymore...
+
+#org @hero19
+= [Player]: What?
+
+#org @rival13
+= SELENA: Don't you see [Player]?\nI can't keep up anymore...\lI wasn't able to beat SECTUM...\lto beat ERIC...\lhow am I supposed to\lbeat a possibly even stronger\lExecutive?\lYou are far better than me...\lI think I am a heavy lift.
+
+#org @hero20
+= [Player]: How can you say that! No!\nWe are together in this!
+
+#org @rival14
+= SELENA: [Player],\nyou said it yourself..\lyou are better on your own...
+
+#org @hero21
+= [Player]: I was wrong!\n...You... you cant leave now...\lnow that we are near the end...\lWe need you...\lI need you...
+
+#org @rival15
+= SELENA: Really? You... you mean it?
+
+#org @hero22
+= [Player]: Yes.
+
+#org @rival16
+= SELENA: Fine... then lets do this!
+
+#org @rival17
+= SELENA: To the QUEST ISLAND!
+
+#org @rival18 
+= RYAN: He is not alone!
+
+#org @rival19
+= RYAN: damn, he is too strong!
+
+#org @rival20
+= RYAN: Arghh!
+
+#org @rival21
+= RYAN: E...ERIC?
+
+#org @rival22
+= RYAN: No, it can't be!
+
+#org @rival23
+= RYAN: So... it was ERIC all this\ntime....\lThe one who murdered all\lthese innocent people...
+
+#org @rival24
+= RYAN: Did it really have to be\nhim...\lJust a few hours ago we were\lbattling together against the\lmonks...
+
+#org @rival25
+= RYAN: QUEST ISLAND...
+
+#org @rival26
+= RYAN: He is on QUEST ISLAND...
+
+#org @rival27
+= RYAN: QUEST ISLAND... the Temple\nof the UNOWN...
+
+#org @rival28
+= RYAN: They will if we don't\nhurry...\lThey are trying to Summon\lMissing Number!
+
+#org @rival29
+= RYAN: You... you do realize that\nthey need to defeat you in order\lto obtain it...\lAs STEPHANO said, they probably\lneed all the UNOWN to summon the\lGlitched POK\h1BMON...
+
+#org @rival30
+= RYAN: I don't know...\nand I really don't know if I care\lanymore...
+
+#org @rival31
+= RYAN: Don't you see [Player]?\nI can't keep up anymore...\lI wasn't able to beat SECTUM...\lto beat ERIC...\lhow am I supposed to\lbeat a possibly even stronger\lExecutive?\lYou are far better than me...\lI think I am a heavy lift.
+
+#org @rival32
+= RYAN: [Player],\nyou said it yourself..\lyou are better on your own...
+
+#org @rival33
+= RYAN: Really? You.. you mean it?
+
+#org @rival34
+= RYAN: Fine... then lets do this!
+
+#org @rival35
+= RYAN: To the QUEST ISLAND!
+
+#org @hero23
+= [Player]: RYAN!
+
+#org @hero24
+= [Player]: RYAN, no!
+
+#org @hero25
+= [Player]: RYAN. There is still\nanother Executive on one Island...\lBut where can it be...
+
+#org @moltres 
+= MOLTRES: Gyaoo!
+
+#org @articuno
+= ARTICUNO: Gyaoo!
+
+#org @defeat
+= Unbelievable!\nThere is no way you...\lARRRGHHH MY...
+
+#org @begin 
+= [red_fr]SECTUM: IMPERIO!\nI AM COMING FOR YOU!
+
+#org @defeat2 
+= No! What have you done to her!\nWhat the hell!!
+
+#org @ericrash 
+= [black_fr]SECTUM's mask breaks apart as a\nresult of the tough collision\lagainst you.

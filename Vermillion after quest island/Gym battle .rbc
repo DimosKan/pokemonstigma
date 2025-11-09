@@ -1,0 +1,53 @@
+#dynamic 0x800000
+#org @start
+lock
+faceplayer
+checkflag 0x827
+if 0x1 goto @done
+trainerbattle 0x1 0x0D4 0x0 @lol @defeat @later 
+
+#org @later
+msgbox @hil1 0x6
+giveitem 0x13A 0x1 MSG_OBTAIN 
+msgbox @earth 0x6 
+pause 0x15 
+msgbox @hil2 0x6 
+setflag 0x827
+fanfare 0x13E
+msgbox @badge 0x6 
+waitfanfare
+msgbox @hil3 0x6
+setvar 0x40B3 0x0 
+release
+end
+
+
+#org @done
+msgbox @hilafter 0x6
+release
+end 
+
+
+#org @lol
+= HILDA: Oh nice! So you came!\nI am sorry I am keeping you\lfrom such a great mission,\lbut you have to trust me!\lIt is important!\lNow, this is your final test\lin order to challenge the\lworld's five greatest trainers!\lPrepare to show me the maximum\lof your POK\h1BMONs' strength!
+
+#org @defeat
+= Whoohoo! What an intense battle!\nYou sure got the guts for the\lPOK\h1BMON LEAGUE
+
+#org @hil1
+= HILDA: You have become\nunbeatable, [Player],\lthat's the passion needed to reach\lthe end of this madness...\lPlease take this as a little gift
+
+#org @earth 
+= HILDA: With EARTHQUAKE The\nuser sets off an earthquake that\lhits all the POK\h1BMON\lin the battle.
+
+#org @hil2 
+= HILDA: Also take this,\nit's your last GYM BADGE!
+
+#org @badge
+= [Player] received\n the COURAGE BADGE!
+
+#org @hil3
+= HILDA: Now, go!\nThere is no much time we can waste\lthe KANTO is in a total chaos!
+
+#org @hilafter
+= There is no much time to waste!\nWhatever transmit this evil virus\lmust be perished!

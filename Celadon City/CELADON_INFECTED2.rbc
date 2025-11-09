@@ -1,0 +1,10 @@
+#dynamic 0x8035E3 
+#org @start 
+lock 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk
+= GAAAH!!

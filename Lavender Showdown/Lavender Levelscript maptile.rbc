@@ -1,0 +1,85 @@
+#dynamic 0x800000
+#org @start
+checkflag 0x827 
+if 0x1 goto @done
+setflag 0x222
+setflag 0x223 
+setflag 0x224
+setflag 0x21B
+setflag 0x21C
+setflag 0x220
+setflag 0x225
+end
+
+
+#org @done
+checkflag 0x221
+if 0x1 goto @verydone 
+clearflag 0x21C
+clearflag 0x21B
+clearflag 0x220 
+setflag 0x21D
+setflag 0x259
+setmapfooter 0xFA
+end
+
+#org @verydone
+checkflag 0x225
+if 0x1 goto @end
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+showsprite 14
+showsprite 15
+showsprite 16
+hidesprite 17 
+showsprite 18
+clearflag 0x222
+clearflag 0x223
+clearflag 0x225
+setflag 0x224 
+playsong2 0x13A
+setflag 0x220
+clearflag 0x259
+clearflag 0x21D
+setflag 0x21C
+setflag 0x21B
+setflag 0x220
+setmapfooter 0xEC 
+end
+
+#org @girl
+showsprite 14
+showsprite 15
+showsprite 16
+showsprite 17 
+hidesprite 18
+clearflag 0x222
+clearflag 0x223
+setflag 0x225 
+clearflag 0x224
+playsong2 0x13A
+setflag 0x220
+clearflag 0x259
+clearflag 0x21D
+setflag 0x21C
+setflag 0x21B
+setflag 0x220
+setmapfooter 0xEC 
+end
+
+#org @end
+playsong2 0x13A
+setflag 0x220
+clearflag 0x259
+clearflag 0x21D
+setflag 0x21C
+setflag 0x21B
+setflag 0x220
+setmapfooter 0xEC 
+end

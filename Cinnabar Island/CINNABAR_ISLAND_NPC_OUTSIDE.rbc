@@ -1,0 +1,12 @@
+#dynamic 0x801967 
+#org @start 
+lock
+faceplayer
+msgbox @talk 0x6 
+release 
+end
+
+
+
+#org @talk 
+Welcome to CINNABAR ISLAND!\nIn our town everything is so calm!

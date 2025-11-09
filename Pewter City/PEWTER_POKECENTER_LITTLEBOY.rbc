@@ -1,0 +1,23 @@
+#dynamic 0x80289C 
+#org @start 
+lock 
+faceplayer 
+checkflag 0x418 
+if 0x1 goto @done 
+msgbox @agorina 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @done 
+msgbox @agorina2 0x6 
+closeonkeypress 
+release 
+end 
+
+
+#org @agorina 
+= Some masked men broke into the\nmuseum! I heard they are about to\lsteal some fossils...
+
+#org @agorina2 
+= I heard the museum is safe thanks\nto a hero who appeared out of thin\lair! Yipee!

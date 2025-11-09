@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x83 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= [blue_fr]Have mercy! I am new!
+
+#org @defeat 
+= Phew... Thanks for sparing my\nlife!
+
+#org @beaten 
+= [blue_fr]Phew... Thanks for sparing my\nlife!

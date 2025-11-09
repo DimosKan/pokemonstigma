@@ -1,0 +1,175 @@
+'---------------
+#dynamic 0x800681
+#org @start 
+lock
+textcolor 0x0
+setflag 0x28B
+setflag 0x28C
+setflag 0x289
+setflag 0x28A
+hidesprite 7 
+hidesprite 3 
+hidesprite 23
+hidesprite 8 
+applymovement 0xFF @go 
+waitmovement 0xFF
+lockall
+special 0x113
+applymovement 0x7F @movecamera
+waitmovement 0x7F
+sound 0x0012
+setmaptile 0x2E 0x1 0x28E 0x1
+setmaptile 0x2E 0x2 0x296 0x0
+special 0x8E 
+clearflag 0x28B
+sound 0x0008
+showsprite 7 
+applymovement 7 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 7
+special 0x114
+trainerbattle 0x1 0x2A 0x0 @before @after @later2
+
+
+#org @later2 
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 7 @goback
+waitmovement 7
+setflag 0x282 
+hidesprite 7  
+pause 0x40 
+clearflag 0x278C
+showsprite 8
+applymovement 8 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 8
+special 0x114
+trainerbattle 0x1 0x2B 0x0 @before2 @after2 @later3 
+
+#org @later3 
+applymovement 8 @discussdown 
+waitmovement 8 
+msgbox @talkminion 0x6
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 8 @goback
+waitmovement 8
+setflag 0x28C 
+hidesprite 8  
+pause 0x40 
+clearflag 0x289
+sound 0x0008
+showsprite 3
+applymovement 3 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 3
+special 0x114
+trainerbattle 0x1 0x2C 0x0 @before3 @after3 @later4 
+
+#org @later4
+msgbox @givebadge 0x6
+fanfare 0x13E
+msgbox @dadadan 0x6 
+waitfanfare 
+msgbox @badgeafter 0x6 
+applymovement 3 @discussdown
+waitmovement 3 
+giveitem 0x142 0x1 MSG_OBTAIN
+msgbox @TM 0x6
+setflag 0x289
+hidesprite 3
+showsprite 23
+clearflag 0x28A
+setflag 0x822 
+setvar 0x4037 0x1 
+release 
+end 
+
+#org @lookup 
+#raw 0x1
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @movecamera 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @moveback 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @go 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @surprised
+#raw 0x1
+#raw 0x1C
+#raw 0x1C
+#raw 0x62
+#raw 0x0
+#raw 0xFE
+
+#org @gotobattle 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @goback 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+
+#org @dadadan
+= [black_fr]\v\h01 received the\nDAYDREAM BADGE!
+
+#org @before 
+= My my!\nWhat do we have here?\lA pity you won't EVEN reach\lBRENDAN in order to defeat him.
+
+#org @after
+= Or maybe I was wrong...\nVery well, your next challenge\lawaits!
+
+#org @before2
+= Well hello there!\nYou still seem full of\lhopes and dreams!\lIt's time to crush all of them!
+
+#org @after2
+= What? my tactics were flawless!
+
+#org @talkminion
+= You have earned the right to\nchallenge our god and sav...\lhuh...\lGYM LEADER of VIRIDIAN CITY\lthe one and only BRENDAN!
+
+#org @before3
+= I am BRENDAN, VIRIDIAN's\nGYM LEADER.\lSo what are you waiting for?\lAren't you going to challenge me?\lGive me everything you have!
+
+#org @after3 
+= haha! What an interesting battle!\nI sure had real fun,\lhow about you?
+
+#org @givebadge 
+= One more challenge ended for you.\nAnd you were successful.\lwithout further ado\lI present to you,\lThe DAYDREAM BADGE!
+
+#org @badgeafter
+= Did you really thing that this was\nyour only reward?\lNope. Next one is my favourite TM!
+
+#org @TM
+= BRENDAN: with SHOCK WAVE The user\nstrikes the foe with a quick jolt\lof electricity.\lThis attack cannot be evaded.

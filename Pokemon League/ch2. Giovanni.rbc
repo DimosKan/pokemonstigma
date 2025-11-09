@@ -1,0 +1,54 @@
+#dynamic 0x80A4AA 
+#org @start
+textcolor 0x0 
+faceplayer 
+checkflag 0x2FF 
+if 0x1 goto @after1st
+checkflag 0x18C
+if 0x1 goto @defeated 
+msgbox @gio1 0x6
+pause 0x20 
+msgbox @hero1 0x6
+pause 0x20 
+trainerbattle 0x1 0x7F 0x0 @gio2 @defeat @later
+
+#org @later
+sound 0xC
+setmaptile 0x6 0x2 0x296 0x0 
+setmaptile 0x6 0x1 0x28E 0x0 
+special 0x8E 
+pause 0x20 
+msgbox @gio3 0x6 
+setflag 0x18C
+release
+end
+
+#org @after1st
+trainerbattle 0x1 0x7F 0x0 @again @defeat @later
+
+#org @defeated 
+msgbox @ok 0x6 
+release
+end
+
+#org @again
+= So, you' ve come to challenge me\nonce more?\lI assure you this one will be\la rather interesting battle...
+
+#org @ok
+= Good job on beating me, kid...\nNext time, I want to see your\lfull potential.
+
+#org @defeat
+= What an intense fight...\nIt brings back memories from...
+
+#org @gio1
+= GIOVANNI: Fufufufufu...\nOh, hi there!\lIt is nice to meet you there,\lyoung ten year-old challenger that\ltotally looks like that stupid\lRED kid!
+
+#org @hero1
+= [Player]: Err, nice to meet you too,\nsir...\lWait, aren't you GIOVANNI,\lthe Head of TEAM ROCKER?!\lWeren't you supposed to be\la wanted criminal?!
+
+#org @gio2
+= GIOVANNI: Well...\nNow that you put it that way, yup,\lI'm that criminal guy.\lLook child, the years have passed,\li'm not that young man that wants\lto control KANTO's economy though\lGame Corner,\lcreate the world's strongest\lPokemon and stuff...\lAfter I overcame the depression\lof having my plans ruined\lby two 10 year-old children both\lin KANTO and JOHTO,\lI decided to make a new beginning\land become member of KANTO's\lElite Four!\lAnd who knows? Maybe someday I get\lpromoted to a Champion and rule\lthe world from there!\lSo, what do you say? Shall we\lbegin our demonstration?
+
+#org @gio3
+= GIOVANNI: So...\nI got beaten again by a\lten year-old child...\lI become sad again...\lDunno, maybe I better disappear\lfor another 20 years or so...\lYou can continue to the third\lchallenge if you wish,\lI don't really care...
+

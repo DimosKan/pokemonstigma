@@ -1,0 +1,24 @@
+'---------------
+#dynamic 0x8003E1
+#org @start
+lock
+checkflag 0x270
+if 0x1 goto @done
+msgbox @talk1 0x6 
+setflag 0x270 
+release
+end
+
+#org @talk1
+= Hey kiddo!\nSafari Zone is out due to\ltechnical difficulties!
+
+#org @done
+msgbox @talk2 0x6
+release
+end
+
+#org @talk2
+= Why are you still here?\nGo annoy some other policeman!
+
+
+

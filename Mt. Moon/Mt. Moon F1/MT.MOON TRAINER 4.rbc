@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 056 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Your blood may stay forever in\nthis cave!
+
+#org @defeat 
+= The infected trainer fell on his\nknees and he is unable to move
+
+#org @beaten 
+= duh...

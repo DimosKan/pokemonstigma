@@ -1,0 +1,27 @@
+#dynamic 0x80DC51 
+#org @start 
+lock
+textcolor 0x0 
+checkflag 0x266 
+if 0x1 goto @done 
+applymovement 0xFF @faceup 
+waitmovement 0xFF 
+msgbox @help 0x6 
+applymovement 0xFF @stepup
+waitmovement 0xFF 
+
+#org @done 
+setvar 0x4019 0x1
+release 
+end 
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @stepup 
+#raw 0x11
+#raw 0xFE
+
+#org @help 
+= What are you doing [Player]?\nI need some help over there!

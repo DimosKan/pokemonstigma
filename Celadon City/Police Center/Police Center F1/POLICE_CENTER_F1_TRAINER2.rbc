@@ -1,0 +1,15 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+trainerbattle 0x0 0x78 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= [blue_rs]The runaway has been spotted!
+
+#org @defeat 
+= I need backup!
+
+#org @beaten 
+= [blue_rs]I need backup!

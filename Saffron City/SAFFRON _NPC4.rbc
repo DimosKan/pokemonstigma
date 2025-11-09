@@ -1,0 +1,11 @@
+#dynamic 0x808017
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk
+= I want to be a monk someday. I\nhave been 
+admiring monks since I\lwas a little kid!

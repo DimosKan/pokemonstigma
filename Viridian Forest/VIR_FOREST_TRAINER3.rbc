@@ -1,0 +1,16 @@
+#dynamic 0x8017CB
+#org @start
+faceplayer 
+trainerbattle 0x0 0x033 0x0 @begin @defeat
+msgbox @talk 0x6 
+release 
+end 
+
+#org @begin 
+= BURGLAR: Give me your items!
+
+#org @defeat 
+= Damn it!
+
+#org @talk 
+= BURGLAR: Double Dammit!!!

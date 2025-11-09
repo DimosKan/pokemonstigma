@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x166 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= The new Cycling Road,\na dream finally coming true..
+
+#org @defeat 
+= You ruined the moment!
+
+#org @beaten
+= You ruined the moment!

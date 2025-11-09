@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 068 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Go away, you crazy lunatic! This\nis our area!
+
+#org @defeat 
+= Hehehe. You may have defeated me,\nbut you won't survive round 2!
+
+#org @beaten 
+= Hehehe. You may have defeated me,\nbut you won't survive round 2!

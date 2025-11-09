@@ -1,0 +1,53 @@
+'---------------
+#dynamic 0x811673
+#org @start
+lock
+textcolor 0x00 
+playsong 0x155 0x0
+sound 0x0015 
+applymovement 3 @attack 
+waitmovement 3 
+trainerbattle 0x1 0x009 0x0 @begin @defeat @after 
+
+#org @after 
+pause 0x20 
+applymovement 3 @retreat
+waitmovement 3
+setflag 0x262
+hidesprite 3 
+setvar 0x4012 0x1
+release
+end 
+
+#org @begin 
+= Grwwaaaah!
+
+#org @defeat
+= The infected trainer fell on his\nknees and he is unable to move.
+
+#org @attack 
+#raw 0x1
+#raw 0x1C
+#raw 0x1C
+#raw 0x62
+#raw 0x11
+#raw 0x13
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @retreat
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x62
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE

@@ -1,0 +1,21 @@
+#dynamic 0x80A4AA 
+#org @start 
+lock
+checkflag 0x277 
+if 0x1 goto @done
+release
+end 
+
+#org @done 
+msgbox @hero1 0x6
+setvar 0x40BC 0x1 
+release
+end
+
+
+
+
+
+
+#org @hero1 
+= [Player]: Arhhh! Stop it!\nJust...\lstop....

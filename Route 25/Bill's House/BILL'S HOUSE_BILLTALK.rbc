@@ -1,0 +1,10 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= [Player]: Rest in peace, mate.

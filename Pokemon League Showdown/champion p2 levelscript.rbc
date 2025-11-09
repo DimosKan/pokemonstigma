@@ -1,0 +1,24 @@
+#dynamic 0x800000
+#org @start 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+setflag 0x199 
+clearflag 0x25D
+hidesprite 1 
+hidesprite 9
+release
+end
+
+#org @girl
+clearflag 0x25E
+setflag 0x199 
+hidesprite 2 
+hidesprite 9 
+release
+end

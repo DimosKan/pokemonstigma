@@ -1,0 +1,14 @@
+#dynamic 0x8219DD 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+
+
+
+
+#org @talk 
+= Taking care of POK\h1BMON is great!

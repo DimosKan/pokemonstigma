@@ -1,0 +1,12 @@
+#dynamic 0x800000
+
+#org @start
+lock
+faceplayer
+textcolor 0x2
+msgbox @1 0x6
+release
+end
+
+#org @1
+= They say that a CUBONE was\nkilled by TEAM ROCKET\lin POK\h1BMON TOWER...\pI hope its soul found peace...

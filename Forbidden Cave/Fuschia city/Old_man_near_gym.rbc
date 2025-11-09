@@ -1,0 +1,11 @@
+'---------------
+#dynamic 0x8005E0
+#org @start
+lock
+faceplayer
+msgbox @talk1 0x6
+release
+end
+
+#org @talk1
+= Wow, they put wild POK\h1BMON in cage\ngardens in this city\lI wonder how come PETA didn't take\lany actions yet.

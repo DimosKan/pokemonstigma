@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 057 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Graaaaaaah!
+
+#org @defeat 
+= The infected trainer fell on his\nknees and he is unable to move
+
+#org @beaten 
+= bah...

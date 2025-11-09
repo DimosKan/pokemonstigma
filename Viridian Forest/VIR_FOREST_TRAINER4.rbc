@@ -1,0 +1,16 @@
+#dynamic 0x8017DB
+#org @start 
+faceplayer 
+trainerbattle 0x0 0x034 0x0 @begin @defeat
+msgbox @talk 0x6
+release 
+end 
+
+#org @begin 
+= BURGLAR: Feel the rage of my\nRATICATE!
+
+#org @defeat 
+= You won't get\nout of here alive!
+
+#org @talk 
+= BURGLAR: You won't get\nout of here alive!

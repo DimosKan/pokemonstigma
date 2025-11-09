@@ -1,0 +1,282 @@
+#dynamic 0x800000
+#org @start 
+lock 
+textcolor 0x0
+applymovement 0xFF @gotoparadox
+waitmovement 0xFF
+msgbox @hero1 0x6
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para1 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox1 0x6  
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero2 0x6
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para2 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox2 0x6  
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero3 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox4 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para4 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox5 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero5 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para5 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox6 0x6
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para6 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox7 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero6 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para7 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox8 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para8 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox9 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para9 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox10 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para10 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox11 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para11 0x6
+trainerbattle 0x1 0xF8 0x0 @dox12 @defeat @later
+
+#org @later 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para12 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox13 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero7 0x6 
+applymovement 1 @discussdown 
+waitmovement 1
+msgbox @para13 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox14 0x6 
+applymovement 1 @discussdown 
+waitmovement 1
+msgbox @para14 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox15 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero8 0x6 
+applymovement 1 @discussdown 
+waitmovement 1
+msgbox @para15 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox16 0x6 
+applymovement 1 @discussdown 
+waitmovement 1
+msgbox @para16 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox17 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero9 0x6
+setflag 0xF1
+setvar 0x40DD 0x1 
+release
+end 
+
+#org @gotoparadox
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE 
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE 
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE 
+
+#org @begin
+= [Player] : . . .
+
+#org @paraspecial 
+= PARA: ... This is awkward\nindeed...
+
+#org @doxspecial
+= DOX: ... Let's get over with\nthat thing...
+
+#org @defeat
+= Oh well... Spaghetti...
+
+#org @hero1
+= [Player]: . . .
+
+#org @para1
+= PARA: . . .
+
+#org @dox1 
+= DOX: . . .
+
+#org @hero2
+= [Player]: Fuck my life...
+
+#org @para2
+= PARA: Don't fuck anything,\nespecially your life.
+
+#org @dox2
+= DOX: Where did you put the knife?!
+
+#org @hero3
+= [Player]: You have no knife...
+
+#org @dox3
+= DOX: That's what came straight\nto my mind!
+
+#org @para3
+= PARA: After all the events that\ntook place in that coffin	
+
+#org @dox4
+= DOX: We didn't have time even to\ngo out for a coffee!
+
+#org @hero4
+= [Player]: That didn't rhyme at all...
+
+#org @para4
+= PARA: Rhymes don't even matter\nanymore!
+
+#org @dox5
+= DOX: Because TEAM NIHILUS is\nabout to bring some gore!
+
+#org @hero5
+= [Player]: Why are you even here?\nWhy are you everywhere I go?
+
+#org @para5
+= PARA: That is for you to decide
+
+#org @dox6
+= DOX: And for us to know!
+
+#org @para6
+= PARA: But since you came all this\nway
+
+#org @dox7
+= DOX: The day has come, the\njudgment day!
+
+#org @hero6
+= [Player]: What?
+
+#org @para7
+= PARA: I say what what in the...
+
+#org @dox8
+= DOX: PARA!
+
+#org @para8
+= PARA: Carbonara!
+
+#org @dox9
+= DOX: Now we are members of the\nElite Four!
+
+#org @para9
+= PARA: So we can't let you pass\nthrough that door!
+
+#org @dox10
+= DOX: The final challenge now\nbegins
+
+#org @para10
+= PARA: And for the last time,\nyou shall face\lthe malicious twins!
+
+#org @dox11
+= DOX: Mashed potatoes
+
+#org @para11
+= PARA: And whiskey on the rocks.
+
+#org @dox12
+= PARA, DOX: You face the brothers\nPARADOX!
+
+#org @para12
+= PARA: Oh no, not once more!
+
+#org @dox13
+= DOX: You know what?\nYour mama is a whore!
+
+#org @hero7
+= [Player]: Will you let me get to\nthe champion now?
+
+#org @para13
+= PARA: And so he proceeds...
+
+#org @dox14
+= DOX: I don't care,\nwe are done with the evil deeds!
+
+#org @para14
+= PARA: It's about time we retire
+
+#org @dox15
+= DOX: Be careful son,\nyour milk will expire!
+
+#org @hero8
+= [Player]: ...Um nope.\nI'm done with this conversation...
+
+#org @para15
+= PARA: Goodbyes are not forever
+
+#org @dox16
+= DOX: Goodbyes are not the end
+
+#org @para16
+= PARA: Now go to get the criminals,
+
+#org @dox17
+= DOX: While we fuck your life\nagain!
+
+#org @hero9
+= [Player]: ...

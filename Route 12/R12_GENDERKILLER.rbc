@@ -1,0 +1,22 @@
+#dynamic 0x80B555
+#org @start 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+clearflag 0x25D
+hidesprite 1
+showsprite 2 
+release 
+end 
+
+#org @girl
+clearflag 0x25E
+hidesprite 2
+showsprite 1 
+release 
+end 

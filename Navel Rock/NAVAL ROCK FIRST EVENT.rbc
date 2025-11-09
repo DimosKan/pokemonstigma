@@ -1,0 +1,326 @@
+#dynamic 0x80A4AA 
+#org @start 
+lock 
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @rival 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero1 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @rival1 0x6  
+applymovement 2 @goheroes 
+applymovement 0xFF @goheroes 
+waitmovement 0x0 
+fadesong 0x157 
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @nih1 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nih2 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero2 0x6 
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @nih3 0x6 
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival2 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nih4 0x6 
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @nih5 0x6 
+applymovement 2 @discussup 
+waitmovement 2
+msgbox @rival3 0x6 
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @nih6 0x6 
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @nih7 0x6 
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @nih8 0x6 
+applymovement 0xFF @facedown 
+applymovement 2 @faceup 
+clearflag 0x25D
+showsprite 5 
+showsprite 6 
+applymovement 5 @comeothers 
+applymovement 6 @comeothers 
+waitmovement 0x0
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero3 0x6 
+applymovement 2 @discussdown
+waitmovement 2 
+msgbox @rival4 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+applymovement 2 @discussdown
+waitmovement 2 
+msgbox @rival5 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero5 0x6 
+applymovement 2 @discussdown
+waitmovement 2 
+msgbox @rival6 0x6 
+applymovement 2 @paramerisis
+waitmovement 2 
+applymovement 0xFF @leave
+waitmovement 0xFF 
+setflag 0x25D
+setvar 0x40A6 0x1
+setflag 0x2FC
+setflag 0x25D
+setflag 0x2FE
+warp 2 36 0x1 0x8 0x17 
+
+#org @girl
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @rival7 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @herom1 0x6 
+applymovement 1 @discussdown 
+waitmovement 1
+msgbox @rival8 0x6 
+applymovement 1 @goheroes 
+applymovement 0xFF @goheroes 
+fadesong 0x157
+waitmovement 0x0 
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @nih1 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nih2 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero2 0x6 
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @nih3 0x6 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival9 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nih4 0x6 
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @nih5 0x6 
+applymovement 1 @discussup 
+waitmovement 1
+msgbox @rival10 0x6 
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @nih6 0x6 
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @nih7 0x6 
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @nih8 0x6 
+applymovement 0xFF @facedown 
+applymovement 1 @faceup 
+clearflag 0x25D
+showsprite 5 
+showsprite 6 
+applymovement 5 @comeothers 
+applymovement 6 @comeothers 
+waitmovement 0x0
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @herom3 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @rival11 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @rival12 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero5 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @rival13 0x6 
+applymovement 1 @paramerisis
+waitmovement 1 
+applymovement 0xFF @leave
+waitmovement 0xFF 
+setflag 0x25D
+setflag 0x2FD
+setflag 0x2FE
+setvar 0x40A6 0x1
+warp 2 36 0x1 0x8 0x17 
+
+
+#org @leave 
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0xFE
+
+#org @paramerisis 
+#raw 0x12
+#raw 0x1
+#raw 0xFE
+
+#org @goheroes 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @comeothers 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @movevillains 
+#raw 0x10
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @rival
+= SELENA: Here we are,\ndon't let your guard down.\lIf SECTUM really obtained MOLTRES,\lthe battle will be tough!
+
+#org @hero1 
+= [Player]: I am aware of it.\nListen SELENA,\lif they managed to capture the\lLegendary HO-OH and LUGIA...\lwe will be in huge trouble...
+
+#org @rival1 
+= SELENA: You don't say?\nLet's hurry!
+
+#org @nih1 
+= [red_fr]ELITE: Well, our little mice\nhave already arrived
+
+#org @nih2 
+= [red_fr]ELITE: It seems that our plan\nwas leaked somehow.
+
+#org @hero2 
+= [Player]: Just let us pass! 
+
+#org @nih3 
+= [red_fr]ELITE : How about no?
+
+#org @rival2 
+= SELENA: How about yes?
+
+#org @nih4 
+= [red_fr]ELITE: How about shutting your\nmouth and battle us?\lOur Executives gave us some pretty\lsweet presents!
+
+#org @nih5
+= [red_fr]ELITE: Oh, just to let you know,\nsince you have left VERMILLION\lCITY it stands without defenses.\lThat means VERMILLION CITY is ours\lfor the taking!
+
+#org @rival3
+= SELENA: No, you wouldn't.
+
+#org @nih6
+= [red_fr]ELITE: Oh yes, we did!\nSo, what are you going to do?\lStaying here trying to stop\lSECTUM and IMPERIO or return to\lVERMILION CITY and save it?
+
+#org @nih7
+= [red_fr]ELITE: So many choices, so little\ntime...
+
+#org @nih8 
+= [red_fr]ELITE: Ooops, looks like\nyou've got company...
+
+#org @hero3 
+= [Player]: SELENA, we don't have time to\nwaste!\lYou stay here to face these\lguys, I'm going in the cave!
+
+#org @rival4 
+= SELENA: But... that means that you\nwill be in huge trouble in there!
+
+#org @hero4 
+= [Player]: I don't care!\nI just need to stop\lthe destruction!
+
+#org @rival5 
+= SELENA: But...
+
+#org @hero5 
+= [Player]: Shut up!
+
+#org @rival6 
+= SELENA: Ju...just take care, okay?
+
+#org @rival7
+= RYAN: Here we are,\ndon't let your guard down.\lIf SECTUM really caught MOLTRES,\lthe battle will be tough!
+
+#org @rival8 
+= RYAN: You don't say?\nLet's hurry!
+
+#org @rival9 
+= RYAN: How about yes?
+
+#org @rival10
+= RYAN: No, you wouldn't.
+
+#org @rival11
+= RYAN: But... that means that you\nwill be in huge trouble in there!
+
+#org @rival12 
+= RYAN: But...
+
+#org @rival13
+= RYAN: Ju...just take care, okay?
+
+#org @herom3 
+= [Player]: RYAN, we don't have time to\nwaste!\lYou stay here to face these\lguys, I'm going in the cave!
+
+#org @herom1 
+= [Player]: I am aware of it.\nListen RYAN,\lif they managed to capture the\lLegendary HO-OH and LUGIA...\lwe will be in huge trouble...

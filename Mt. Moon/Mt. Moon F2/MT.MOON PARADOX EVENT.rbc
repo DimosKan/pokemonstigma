@@ -1,0 +1,219 @@
+#dynamic 0x802B8E 
+#org @start 
+lock
+textcolor 0x0
+applymovement 0xFF @faceup 
+waitmovement 0xFF 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para1 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox1 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para2 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox2 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para3 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox3 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para4 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox4 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para5 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox5 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para6 0x6 
+applymovement 2 @discussdown 
+waitmovement 2
+countpokemon
+compare 0x800D 0x1
+if 0x1 goto @ekso 
+trainerbattle 0x1 0x60 0x0 @begin @defeat @later 
+
+#org @later 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para7 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox7 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para8 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox8 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para9 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox9 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para10 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox10 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para11 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox11 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para12 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @dox12 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @para13 0x6 
+setvar 0x404E 0x1
+release 
+end  
+
+#org @ekso
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @parano 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @doxno 0x6 
+applymovement 0xFF @stepdown 
+waitmovement 0xFF 
+release 
+end 
+
+#org @stepdown 
+#raw 0x10
+#raw 0xFE
+
+#org @faceup
+#raw 0x1
+#raw 0xFE
+
+#org @paramove 
+#raw 0x10
+#raw 0x12
+#raw 0x1
+#raw 0xFE
+
+#org @doxmove 
+#raw 0x10
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @parano 
+= PARA: "Oh, you dont have\ntwo or more POK\h1BMON ,\lwe are sorry..."
+
+#org @doxno 
+= DOX: We will be here waiting\nfor you, don't worry!
+
+#org @para1 
+= PARA: "You have entered a sacred\nground,
+
+#org @dox1 
+= DOX: where only trainers can be\nfound."
+
+#org @para2 
+= PARA: "Before you pass across\nthis route,
+
+#org @dox2
+= DOX: You must agree to strike out."
+
+#org @para3
+= PARA: "So let the contest now begin."
+
+#org @dox3
+= DOX: "Notify of your next kin."
+
+#org @para4
+= PARA: "Against us, one mere\nPOK\h1BMON we would cream."
+
+#org @dox4 
+= DOX: "So your POK\h1BMON must\nbattle us as a tag-team!"
+
+#org @para5 
+= PARA: "We have you sealed in...
+
+#org @dox5
+= DOX: "With heavy stone locks..."
+
+#org @para6
+= PARA: "...You face the brothers, 
+
+#org @begin  
+= DOX: PARADOX!"
+
+#org @defeat 
+= PARA: "The battle you may have\nwon,\pDOX: But the challenge\nis still on"
+
+#org @hero 
+= [Player]: Are you imported from the\nYu-Gi-Oh! anime, or what?
+
+#org @para7
+= PARA: "By some fluke, you managed\nto win..."
+
+#org @dox7
+= DOX: "So, a puzzling new test\nshall begin."
+
+#org @para8
+= PARA: "For over my shoulder, you\nsee a door."
+
+#org @dox8
+= DOX: "And over mine you will see\none door more."
+
+#org @para9
+= PARA: "The test is a choice..."
+
+#org @dox9  
+= DOX: "Which you must make"
+
+#org @para10
+= PARA: "Which of these doors will\nyou take?"
+
+#org @dox10 
+= DOX: "One door leads to a\nblinding maze,
+
+#org @para11
+= PARA: In which you will wander in\nfor days."
+
+#org @dox11 
+= DOX: "The other path is the one\nyou need.
+
+#org @para12
+= PARA: Choose correctly and be\nfreed."
+
+#org @dox12  
+= DOX: "But which door leads out,\nand which leads to woe?"
+
+#org @para13
+= PARA: "That's for you to guess,\nand for us to know!"

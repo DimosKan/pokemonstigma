@@ -1,0 +1,47 @@
+#dynamic 0x804F4A
+#org @start 
+lock 
+applymovement 3 @discussdown
+waitmovement 3 
+msgbox @npc1 0x6 
+closeonkeypress 
+applymovement 3 @discussup
+waitmovement 3 
+msgbox @monk1 0x6 
+closeonkeypress
+applymovement 2 @discussdown
+waitmovement 2 
+msgbox @npc2 0x6 
+closeonkeypress 
+applymovement 3 @discussup
+waitmovement 3 
+msgbox @monk2 0x6 
+closeonkeypress
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+closeonkeypress
+setvar 0x1770 0x0 
+release 
+end 
+
+#org @discussup 
+#raw 0x22
+
+#org @discussdown 
+#raw 0x21
+
+#org @npc1 
+= What are we going to do?!\nTheghouls have surrounded our\lholy city!\lCan the clergy even do\lanything right now?!
+
+#org @monk1 
+= [grey_fr]MONK: What's wrong?\n Are you starting to\llose faith to the Order of God?\lIf you have changed your mind\labout our holy duty, you are free\lto leave.
+
+#org @npc2
+= But... Mister, with all due\nrespect their numbers have\lincreased dramatically!\lThe 2/3 of the total population of\lKanto have already been infected\lby this strange curse!\lI have lost my family and my\lchildren and my wife has gone to\lget fucked in Johto along with my\lbrother!
+
+#org @monk2 
+= [grey_fr]MONK: Have faith, brother.\nGod will take care of your\lconcerns.
+
+#org @hero1 
+= [Player]: So...in this city is located\nClergy's Building...\lI guess it's time to get rid of\lStephano and his stupid monks once\land for all!

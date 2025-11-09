@@ -1,0 +1,38 @@
+'---------------
+#dynamic 0x80BA81
+#org @start
+checkflag 0x405
+if 0x1 goto @done
+applymovement 1 @move
+waitmovement 1
+msgbox @talk1 0x6
+closeonkeypress
+applymovement 1 @leave
+applymovement 2 @leave 
+waitmovement 1
+hidesprite 1
+hidesprite 2
+setflag 0x405
+setvar 0x401B 0x1
+release 
+end 
+
+#org @done 
+release 
+end
+
+#org @talk1
+= NEWS REPORTER: JEFFREY, quick!\nTurn on your camera!\lSomething sweet is happening in\lthe city!
+
+#org @move
+#raw 0x23
+#raw 0xFE
+
+#org @leave 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE

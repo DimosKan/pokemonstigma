@@ -1,0 +1,17 @@
+#dynamic 0x803407
+#org @start 
+hidesprite 3
+hidesprite 4 
+hidesprite 5 
+hidesprite 6
+hidesprite 7 
+hidesprite 8 
+hidesprite 9 
+setflag 0x12C 
+setflag 0x12D 
+setflag 0x12F
+setflag 0x130 
+setflag 0x131 
+setflag 0x132 
+setflag 0x133
+setvar 0x6043 0x1 

@@ -1,0 +1,12 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xA4 0x0 @begin @defeat
+setvar 0x4096 0x1
+release 
+end 
+
+#org @begin 
+= You shall be blasted into\noblivion!
+
+#org @defeat 
+= You have no power here, human!

@@ -1,0 +1,189 @@
+#dynamic 0x801717 
+#org @start 
+lock
+textcolor 0x0 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @inf1 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @nih1 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @inf2 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @nih2 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF
+msgbox @hero1 0x6 
+applymovement 1 @faceplayer 
+waitmovement 1 
+msgbox @nih3 0x6
+applymovement 2 @goinfectedright
+applymovement 0xFF @facedown
+waitmovement 0x0 
+trainerbattle 0x1 0xB1 0x0 @begin @defeat @later1 
+
+#org @later1 
+msgbox @inf3 0x6
+applymovement 2 @faceright  
+waitmovement 2 
+msgbox @inf4 0x6 
+applymovement 1 @discussleft
+waitmovement 1 
+msgbox @nih4 0x6
+applymovement 2 @discussright
+waitmovement 2  
+msgbox @inf5 0x6
+applymovement 2 @gotonihright 
+applymovement 1 @facedown 
+waitmovement 0x0 
+applymovement 1 @leavenihright 
+applymovement 2 @leaveinfright
+applymovement 0xFF @faceup
+waitmovement 0x0  
+fadescreen 0x1 
+hidesprite 1 
+hidesprite 2
+setflag 0x2E8
+fadescreen 0x0
+release 
+end 
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @goinfectedright
+#raw 0x1D
+#raw 0x1F
+#raw 0x1F
+#raw 0x1
+#raw 0xFE
+
+#org @goinfectedup 
+#raw 0x1E
+#raw 0x2
+#raw 0xFE
+
+#org @goinfecteddown 
+#raw 0x1D
+#raw 0x2
+#raw 0xFE
+
+#org @gotonihright 
+#raw 0x20
+#raw 0x1
+#raw 0xFE
+
+#org @gotonihup 
+#raw 0x1E
+#raw 0x2
+#raw 0xFE
+
+#org @leavenihright 
+#raw 0x4C
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0xFE
+
+#org @leavenihdown  
+#raw 0x4C
+#raw 0x1F
+#raw 0x1F
+#raw 0x1F
+#raw 0x1F
+#raw 0xFE
+
+#org @leavenihup
+#raw 0x4C
+#raw 0x1F
+#raw 0x1F
+#raw 0x1F
+#raw 0x1F
+#raw 0xFE
+
+#org @leaveinfup
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0xFE
+
+#org @leaveinfright 
+#raw 0x1F
+#raw 0x1F
+#raw 0x1F
+#raw 0x1F
+#raw 0xFE
+
+#org @faceplayer 
+#raw 0x4A
+#raw 0xFE
+
+#org @inf1 
+= INFECTED: N..No...I shall\nresist...\lYOU WILL NEVER GET ME ON YOUR SIDE\lPSYCHOS!
+
+#org @nih1 
+= [red_fr]GRUNT: On our side?\nHehe, pal, we don't need a\lmindless ghoul on\lour side...\lyou are just nothing but an\lexperiment!
+
+#org @inf2 
+= [black_fr]No! Graaah, n...NO!\nY..you MONST-GRAAAAAAAH!
+
+#org @nih2 
+= [red_fr]GRUNT: Yes...\nlet the virus consume you...
+
+#org @hero1 
+= [Player]: Leave him alone!
+
+#org @nih3 
+= [red_fr]GRUNT: Hm? Take him my new minion!
+
+#org @begin 
+= [black_fr]INFECTED: P...Please\ndon't make me do this!
+
+#org @inf3 
+= [black_fr]INFECTED: If I'm going to die,\nat...AT LEAST...
+
+#org @inf4 
+= [black_fr]I'M TAKING YOU WITH ME!
+
+#org @nih4 
+= What? No, keep away you filthy\ncreature!
+
+#org @inf5 
+= [black_fr]INFECTED: GRAAAAAAH!!!!
+
+#org @defeat 
+= GROAAHHHHH... I don't want to live\nto this planet anymore!

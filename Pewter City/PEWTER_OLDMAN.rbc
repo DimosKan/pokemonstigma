@@ -1,0 +1,11 @@
+#dynamic 0x80284E 
+#org @start 
+lock 
+faceplayer 
+msgbox @geros 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @geros 
+= If you are heading to the museum,\nyou are going the right way!

@@ -1,0 +1,77 @@
+#dynamic 0x800000
+#org @start 
+checkflag 0x22F
+if 0x1 goto @done
+sound 0x15
+applymovement 1 @surpface
+waitmovement 1
+msgbox @1 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @2 0x6
+applymovement 1 @discussup 
+waitmovement 1 
+trainerbattle 0x1 0xF1 0x0 @3 @defeat @later
+
+#org @later
+pause 0x16 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @4 0x6 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @5 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @6 0x6
+setvar 0x40C5 0x1 
+setflag 0x22F
+release
+end  
+
+
+#org @done
+faceplayer 
+msgbox @special 0x6
+release
+end
+
+#org @1
+= [red_fr]GRUNT: Wait...\nyour face reminds me of someone!\lOh wait...
+
+#org @2
+= [Player]: Yeah yeah yeah,\nI'm that filthy brat that screwed\lup your plans some hours ago...
+
+#org @3
+= [red_fr]GRUNT: Oh...\nI was about to say that you\llooked exactly like my dog but\lnow that you mention it...\lYou filthy brat!\lTEAM NIHILUS was nearly disbanded\lbecause of you! But our Leader\lsaid there is still some hope...\lTEAM NIHILUS is back bitches!
+
+#org @4
+= [Player]: What do you mean you\nare back?\lYou can't summon MISSINGNO\lanymore...
+
+#org @5
+= [red_fr]GRUNT: Is that so?\nHehehehehe
+
+#org @6
+= [Player]: This can't be good!
+
+#org @defeat
+= Oh well, seems like I lost...\nIt would be a shame if...
+
+#org @special 
+= [red_fr]heheheHAHAHAHA...
+
+#org @specialal
+= [red_fr]GRUNT: heheheHAHAHAHA...
+
+#org @surpface
+#raw 0x62
+#raw 0x4A
+#raw 0xFE
+
+#org @discussdown
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE

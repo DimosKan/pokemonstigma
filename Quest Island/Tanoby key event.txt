@@ -1,0 +1,110 @@
+#dynamic 0x800000
+#org @start 
+lock 
+fadescreen 0x3
+showsprite 0x2 
+pause 0x20 
+fadescreen 0x2
+applymovement 0x2 @discussright
+waitmovement 0x2 
+msgbox @talk1 0x6
+applymovement 0xFF @discussleft
+waitmovement 0xFF
+msgbox @talk2 0x6
+applymovement 0x2 @discussright
+waitmovement 0x2 
+msgbox @talk3 0x6
+applymovement 0xFF @discussleft
+waitmovement 0xFF
+msgbox @talk4 0x6
+applymovement 0x2 @discussright
+waitmovement 0x2 
+msgbox @talk5 0x6
+applymovement 0xFF @discussleft
+waitmovement 0xFF
+msgbox @talk6 0x6
+applymovement 0x2 @discussright
+waitmovement 0x2 
+msgbox @talk7 0x6
+applymovement 0xFF @discussleft
+waitmovement 0xFF
+msgbox @talk8 0x6
+fadescreen 0x3
+showsprite 0x3 
+pause 0x20
+fadescreen 0x2 
+applymovement 0x2 @faceup 
+waitmovement 0x2 
+applymovement 0x2 @discussup
+waitmovement 0x2 
+msgbox @talk9 0x6
+fadescreen 0x3
+hidesprite 0x2
+pause 0x20 
+fadescreen 0x2
+pause 0x20
+applymovement 0x3 @gotohero
+waitmovement 0x3 
+msgbox @talk10 0x6
+fadescreen 0x3 
+hidesprite 0x3
+pause 0x20 
+fadescreen 0x2 
+setvar 0x4008 0x8 
+release
+end 
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussright
+#raw 0x24
+#raw 0xFE
+
+#org @faceup
+#raw 0x1
+#raw 0xFE
+
+#org @gotohero
+#raw 0x31
+#raw 0x3
+#raw 0xFE
+
+#org @talk1
+= ???: You managed to solve the\nancient riddle that grants access\lto the Ruins.\lYou are a clever one, aren't you?
+
+#org @talk2
+= [player]: Just leave me alone!\nStop messing with my mind?
+
+#org @talk3
+= ???: But what if I don't?\nWhat if I'm trying to show you\lthe path that you truly deserve?
+
+#org @talk4
+= [player]: The only path\nyou can show me is\lthe path of destruction!
+
+#org @talk5
+= ???: Indeed...\n
+Before any creation\lcomes destruction!\lThat's why I've chosen you to help\lme in my quest.\lDon't you want to join me\land become a Living God?!
+
+#org @talk6
+= [player]: NO!
+
+#org @talk7
+= ???: You definitely are a\nstubborn one.\lBut I know that deep in your heart\lyou seek the power of the Scar...\lLet me handle it to you...
+
+#org @talk8
+= [player]: I said... NO!
+
+#org @talk9
+= ???: NO, NOT AGAIN!\nAAAARRGGG!
+
+#org @talk10
+= ???: You have to hurry,\nThe ceremony has already begun...
+
+
+

@@ -1,0 +1,16 @@
+'---------------
+#dynamic 0x8117ED
+#org @start
+trainerbattle 0x0 0x00C 0x0 @begin @defeat 
+msgbox @after 0x6 
+release 
+end 
+
+#org @begin 
+= Graaaaah!
+
+#org @defeat 
+= The infected trainer fell on his\nknees and he is unable to move.
+
+#org @after 
+= Groan....

@@ -1,0 +1,13 @@
+#dynamic 0x800000
+
+#org @start
+lock
+faceplayer
+textcolor 0x2
+msgbox @1 0x6
+release
+end
+
+
+#org @1
+= ERIC'S MOM: ERIC has left to take\ncare of some things.\lHe will be back later.

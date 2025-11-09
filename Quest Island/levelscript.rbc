@@ -1,0 +1,22 @@
+#dynamic 0x800000
+#org @start 
+checkflag 0x849
+if 0x1 goto @done 
+release
+end
+
+
+#org @done 
+lock 
+fadesong 0x118
+fadescreen 0x3
+pause 0x20 
+fadescreen 0x2 
+msgbox @ba1 0x6 
+setvar 0x40AC 0x1 
+warp 3 56 0x0 0xFF 0xFF 
+release 
+end
+
+#org @ba1
+= [black_fr]???: NO ONE SHALL ESCAPE\nTHE WRATH OF THE LIVING DEAD.

@@ -1,0 +1,16 @@
+#dynamic 0x800681
+#org @start 
+lock
+faceplayer
+checkflag 0x273
+if 0x1 goto @talk2 
+msgbox @talk1 0x6
+release 
+end 
+
+
+#org @talk1 
+= Hello, potentially future champ!\nThis is the FUCHSIA GYM,\la place which will test your\lskills under difficult\lcircumstances.\lThis GYM's LEADER is ETHAN from\lJOHTO.\lStep inside the arena to start the\lbattle!
+
+#org @talk2 
+= Oh, you won already!\nGood job, The next gyms shall be\la lot harder so be prepared!

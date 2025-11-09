@@ -1,0 +1,23 @@
+#dynamic 0x800000
+
+#org @start
+lock
+sethealingplace 0x1
+textcolor 0x02
+msgbox @1 0x6
+setvar 0x6000 0x1
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+setflag 0x256
+setvar 0x6008 0x0
+release
+end
+
+#org @boy
+setflag 0x255
+release
+end
+
+#org @1
+= [player]: Finally, it's morning!\nIt's finally the day!\lThe day to become...\la POK\h1BMON Masta!

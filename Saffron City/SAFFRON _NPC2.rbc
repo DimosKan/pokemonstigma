@@ -1,0 +1,10 @@
+#dynamic 0x808017
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= SAFFRON used to be a city of\nmystery on many years ago, now\lit's just a happy religious town.

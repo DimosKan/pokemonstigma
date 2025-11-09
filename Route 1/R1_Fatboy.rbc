@@ -1,0 +1,11 @@
+#dynamic 0x81597C
+#org @start
+lock 
+faceplayer 
+msgbox @xontros 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @xontros 
+= I miss PALLET TOWN so much!\nI used to have a garden right on\lwhere I stand right now. That\lbrings back memories...sniff

@@ -1,0 +1,209 @@
+#dynamic 0x802AF0 
+#org @start  
+lock
+textcolor 0x0
+applymovement 0xFF @facedown 
+applymovement 1 @appear 
+applymovement 2 @appear 
+waitmovement 0x0 
+showsprite 1 
+showsprite 2 
+clearflag 0x2DB 
+applymovement 1 @discussright 
+waitmovement 1
+msgbox @g1 0x6 
+
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @g2 0x6
+
+applymovement 1 @faceup 
+applymovement 2 @faceup  
+waitmovement 0x0 
+msgbox @g3 0x6 
+
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+
+applymovement 2 @discussup
+waitmovement 2
+msgbox @g4 0x6
+
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+
+applymovement 1 @discussright 
+waitmovement 1
+msgbox @g5 0x6 
+
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @g6 0x6
+
+applymovement 1 @faceup 
+applymovement 2 @faceup 
+waitmovement 0x0 
+
+trainerbattle 0x1 0xAA 0x0 @begin1 @defeat1 @later1 
+
+#org @later1
+applymovement 1 @discussright 
+waitmovement 1
+msgbox @g7 0x6 
+
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @g8 0x6
+
+applymovement 1 @faceup 
+applymovement 2 @faceup 
+applymovement 0xFF @discussdown 
+waitmovement 0x0 
+msgbox @hero3 0x6 
+
+trainerbattle 0x1 0xAB 0x0 @begin2 @defeat2 @later2
+
+#org @later2 
+applymovement 1 @discussright 
+waitmovement 1
+msgbox @g9 0x6 
+
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @g10 0x6
+
+fadescreen 0x1
+setflag 0x2DB
+hidesprite 1 
+hidesprite 2 
+pause 0x30 
+fadescreen 0x0 
+pause 0x50
+applymovement 0xFF @faceright 
+waitmovement 0x0 
+pause 0x40 
+applymovement 0xFF @faceleft 
+pause 0x40 
+applymovement 0xFF @facedown 
+msgbox @hero4 0x6 
+setvar 0x409C 0x1
+release 
+end 
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @appear 
+#raw 0x61
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0xFE
+
+#org @disappear
+#raw 0x60
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0xFE
+
+#org @g1
+= ???: Hm? How was this pathetic\nhuman able to defeat our mighty\ldemon army, SABNOCK?
+
+#org @g2 
+= [black_fr]SABNOK: Calm your tits down,\nSAMAEL!\lHe has probably been sent here by\lthis Stephano guy,\lbut he won't get past the Hell\lGate to the Over World!
+
+#org @g3 
+= [black_fr]SAMAEL: What brings you here,\nhuman?
+
+#org @hero1 
+= [Player]: Just shut the fuck up\nalready!\lOur world is being destroyed at\lthe moment!
+
+#org @g4 
+= [black_fr]SABNOK: Well, this kid has quite\nan imagination.\lYes! The world shall be destroyed\lby us,\lthe Mighty Evil Overlord Demons of\lDeath and Chaos!
+
+#org @hero2 
+= [Player]: Sigh... I don't have time for\nthis stuff. Just battle me\lalready!
+
+#org @g5 
+= [black_fr]SAMAEL: Looks like he is in a\nhurry.
+
+#org @g6 
+= [black_fr]SABNOK: Yeap, what disgrace that\ndemons don't cause fear\lanymore...
+
+#org @begin1 
+= [black_fr]SAMAEL: Don't be pessimistic!\pThe humans shall feel the Wrath of\nthe Mighty Evil Overlord Demons of\lDeath and Chaos\lonce we have returned!\lAnd we shall start with you, kid!
+
+#org @defeat1
+= Our Master will chase you down,\nand eventually he will find you!\lBe ready!
+
+#org @g7 
+= [black_fr]SAMAEL: Nooo! How can this be?!\nHow could I, an immortal being,\lhave been defeated by such a\lpitiful cockroach?!
+
+#org @g8 
+= [black_fr]SABNOK: Told ya! Humans are not\nafraid of us anymore...
+
+#org @hero3 
+= [Player]: You have already wasted ten\nminutes of my time.\lYou, second demon guy, won't you\lbattle me?
+
+#org @begin2 
+= [black_fr]SABNOK: Whatever...
+
+#org @defeat2 
+= Sniff, sniff.
+
+#org @g9 
+= [black_fr]SAMAEL: Don't let it get down to\nyou, SABNOK.We will have another\lchance to utterly conquer the\lhuman world
+
+#org @g10 
+= [black_fr]SABNOK: Pfff... honestly\nI am indifferent...
+
+#org @hero4 
+= [Player]: Sigh...
+
+
+
+

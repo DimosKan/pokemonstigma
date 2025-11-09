@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xBD 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release
+end
+
+#org @begin 
+= [red_fr]Feeling rushy? I think we should\nhave a really slow fight!
+
+#org @defeat 
+= Oh, that was fast,\nI hope you are not that fast on...\lother things too.
+
+#org @beaten 
+= [red_fr]Oh, that was fast,\nI hope you are not that fast on...\lother things too.

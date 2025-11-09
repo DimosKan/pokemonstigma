@@ -1,0 +1,27 @@
+#dynamic 0x800000
+#org @start 
+faceplayer
+textcolor 0x0 
+msgbox @1 0x5
+compare LASTRESULT 0x1
+if 0x1 goto @take
+msgbox @2 0x6
+release
+end
+
+#org @take 
+msgbox @talk 0x6 
+setvar 0x8006 0x1
+setvar 0x8004 0x0
+special 0x17B
+release 
+end
+
+#org @1
+= Hey [Player]!\nAre you ready to go to\lONE ISLAND?
+
+#org @2
+= Fine! Tell me whenever you and\nyour friend are ready to set sail.
+
+#org @talk
+= Destination: ONE ISLAND!!

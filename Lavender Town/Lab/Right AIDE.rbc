@@ -1,0 +1,23 @@
+#dynamic 0x800000
+
+#org @start
+lock
+textcolor 0x2
+countpokemon
+compare 0x800D 0x0
+if 0x1 goto @no_pokemon
+msgbox @1 0x6 
+release
+end
+
+#org @no_pokemon
+msgbox @2 0x6
+release
+end
+
+#org @1
+= Hi, \v\h01. I bet you've become\ngood friends with your POK\h1BMON.\pBy the way, did you know about\nDAISY?\pIf you show DAISY your POK\h1BMON,\nshe can tell how much it likes you.\pOccasionally, she will even groom\na POK\h1BMON for you.\pThis is a secret, so please don't\ntell anyone.
+
+
+#org @2
+= I study POK\h1BMON as PROF. ROSE's\nAIDE.

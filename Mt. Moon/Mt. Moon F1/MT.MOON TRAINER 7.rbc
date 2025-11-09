@@ -1,0 +1,16 @@
+#dynamic 0x802B5E 
+#org @start 
+trainerbattle 0x0 0x5A 0x0 @begin @defeat 
+msgbox @meta 0x6 
+release 
+end 
+
+#org @begin 
+= Welcome to our cave! Would you\nlike a death here, in the middle\lof nowhere, or you would like to\ljoin us?
+
+#org @defeat 
+= The infected trainer fell on his\nknees and he is unable to move.
+
+#org @meta 
+= Hehehe. You won't survive\nanyway... Graaaaah!
+

@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x0C8 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= [red_fr]What an amazing place to die,\nright?
+
+#org @defeat 
+= Please die...
+
+#org @beaten 
+= [red_fr]Please die...

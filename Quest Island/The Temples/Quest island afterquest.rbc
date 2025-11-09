@@ -1,0 +1,130 @@
+#dynamic 0x800000
+#org @start 
+textcolor 0x0
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+applymovement 3 @faceup 
+applymovement 2 @faceup
+waitmovement 0x0 
+msgbox @lum1 0x6 
+applymovement 0xFF @discussdown
+waitmovement 0xFF
+msgbox @hero1 0x6
+applymovement 3 @faceright 
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival1 0x6 
+applymovement 3 @faceup
+applymovement 2 @faceup
+applymovement 0xFF @discussdown
+waitmovement 0xFF
+msgbox @hero2 0x6 
+applymovement 3 @discussup 
+applymovement 2 @faceleft
+waitmovement 3 
+msgbox @lumos2 0x6 
+fadescreen 0x1 
+pause 0x30
+setflag 0x214 
+setflag 0x213 
+hidesprite 3
+hidesprite 2 
+fadescreen 0x0
+clearflag 0x213
+clearflag 0x218 
+setvar 0x40B1 0x0 
+setvar 0x40AF 0x1 
+release
+end
+
+#org @girl
+applymovement 3 @faceup 
+applymovement 1 @faceup
+waitmovement 0x0 
+msgbox @lum1 0x6 
+applymovement 0xFF @discussdown
+waitmovement 0xFF
+msgbox @hero1 0x6
+applymovement 3 @faceright 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rivalm1 0x6 
+applymovement 3 @faceup
+applymovement 1 @faceup
+applymovement 0xFF @discussdown
+waitmovement 0xFF
+msgbox @hero2 0x6 
+applymovement 3 @discussup 
+applymovement 1 @faceleft
+waitmovement 3 
+msgbox @lumos2 0x6 
+fadescreen 0x1 
+pause 0x30
+setflag 0x214 
+setflag 0x212 
+hidesprite 3
+hidesprite 1 
+fadescreen 0x0
+clearflag 0x215
+clearflag 0x218 
+setvar 0x40B1 0x0 
+setvar 0x40AF 0x1 
+release
+end
+
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @lumos1 
+= LUMOS: [Player]!\nI just got an important call\lfrom HILDA!\lIt seems that the glitch in\lVERMILION CITY is still active!
+
+#org @hero1 
+= [Player]: This can't be good...\ndidn't we stop the ceremony?
+
+#org @rival1
+= SELENA: Seems like there is still\nsomething left from MISSINGNO...
+
+#org @rivalm1
+= RYAN: Seems like there is still\nsomething left from MISSINGNO...
+
+#org @hero2
+= [Player]: Can it be...\nThat man STEPHANO was talking\labout?
+
+#org @lumos2
+= LUMOS: Quick! Let's get to\nVERMILION CITY and see\lwhat is happening ourselves!

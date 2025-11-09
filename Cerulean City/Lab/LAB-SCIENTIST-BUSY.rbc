@@ -1,0 +1,9 @@
+#dynamic 0x801737
+#org @start 
+lock 
+msgbox @guy 0x6 
+release 
+end 
+
+#org @guy 
+= This scientist seem busy.\nI should not disturb him...

@@ -1,0 +1,10 @@
+#dynamic 0x803262 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= [red_fr]GRUNT: Hehe, still wanting to face\nthe Gym while your world is\lbeing destroyed?\lHow pathetic...\lYour GYM LEADER should be on the\lport meddling with Our Leader!

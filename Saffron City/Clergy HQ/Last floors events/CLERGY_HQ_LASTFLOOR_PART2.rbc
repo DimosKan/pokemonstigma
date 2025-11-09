@@ -1,0 +1,275 @@
+#dynamic 0x801E2F 
+#org @start 
+lock 
+textcolor 0x0 
+applymovement 0xFF @faceright 
+waitmovement 0xFF 
+pause 0x30
+applymovement 0xFF @faceleft 
+pause 0x30 
+msgbox @hero1 0x6 
+clearflag 0x25E
+showsprite 1 
+applymovement 1 @appear
+applymovement 0xFF @faceup 
+waitmovement 0x0 
+msgbox @ba1 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @ba2 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero3 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @ba3 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @ba4 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero5 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @ba5 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero6 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @ba6 0x6 
+applymovement 0xFF @stepup 
+msgbox @ba7 0x6
+applymovement 0xFF @surprise 
+waitmovement 0xFF
+msgbox @hero7 0x6 
+pause 0x30 
+applymovement 1 @disappear 
+waitmovement 1 
+setflag 0x25E
+hidesprite 1 
+applymovement 2 @appear 
+waitmovement 2 
+clearflag 0x25D
+showsprite 2
+msgbox @girl 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+clearflag 0x25F 
+msgbox @herospecial1 0x6 
+applymovement 2 @disappear 
+applymovement 3 @comestephano 
+waitmovement 3 
+setflag 0x25D
+hidesprite 2
+applymovement 0xFF @faceleft 
+waitmovement 0xFF 
+msgbox @step 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero8 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @step2 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @herospecial2 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @step3 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero9 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @step4 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero10 0x6 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @step5 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF
+msgbox @hero11 0x6 
+applymovement 0xFF @faceup 
+waitmovement 0xFF 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @step6 0x6 
+pause 0x30 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @hero12 0x6
+setflag 0x25F
+setvar 0x4090 0x1 
+warp 3 55 0x2 0xFF 0xFF
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup
+#raw 0x1
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @stepup 
+#raw 0x9
+#raw 0xFE
+
+#org @appear 
+#raw 0x61
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0xFE
+
+#org @disappear
+#raw 0x60
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0xFE
+
+#org @comestephano 
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @surprise 
+#raw 0x65
+#raw 0xFE
+
+#org @hero1 
+= [Player]: Am... I... seeing things\nagain?
+
+#org @ba1 
+= ???: What's the matter... [Player]?\nFeeling weird?
+
+#org @hero2 
+= [Player]: Who... Who are you?
+
+#org @ba2 
+= ???: Don't you recognize me,\n[Player]?...\lCan't you feel it?
+
+#org @hero3 
+= [Player]: Feel what?
+
+#org @ba3 
+= ???: Well... It doesn't matter now\nthat the time has come...
+
+#org @hero4 
+= [Player]: T-Time for what?
+
+#org @ba4
+= ???: I can see it in your eyes...\nI can feel it in your breath...\lThe power...\l
+
+#org @hero5 
+= [Player]: Wha... Whaaa?
+
+#org @ba5 
+= ???: It shall return to you...\nto us...
+
+#org @hero6 
+= [Player]: What are you talking about?\nWho are you?
+
+#org @ba6
+= ???: Come with me...\nThe destiny awaits...
+
+#org @ba7 
+= ???: Yes... Come...\nFeel the power of the scar...
+
+#org @hero7
+= Aaaaargggg! No!\nWhat is... happening to me?!
+
+#org @girl 
+= GIRL: Never believe him,\nnever hear a single word\lfrom his mouth...
+
+#org @herospecial1
+= [Player]: Wait!\nWho are you?!\lWhy doyou help me?!\lWho is he?!\l...W-wait, why am I so close to\lthe mirror?\lDid this thing control me or\lsomething? What is going on?!
+
+#org @step
+= [black_fr]STEPHANO: So...I see that you\nhave discovered the secret of the\lOblivion Mirror...
+
+#org @hero8 
+= [Player]: O...Oblivion Mirror?
+
+#org @step2 
+= [black_fr]STEPHANO: Yes, the Oblivion\nMirror...\la mirror that can read the hidden\ldesires of the person who looks at\lIt and talk to his soul...
+
+#org @herospecial2 
+= [Player]: What? No...\nI don't believe you!\lSuch a thing can't be real!
+
+#org @step3 
+= [black_fr]STEPHANO: Maybe...\nmaybe you are true...\lmaybe it is just a\lhallucination...\lbut tell me, son, how do you\lexplain that the mirror shows no\lreflection of us right now?
+
+#org @hero9 
+= [Player]: It...\nit is just because...\lthere is no light around here...\lthat's it!\lIt's all about physics!
+
+#org @step4 
+= [black_fr]STEPHANO: Hehe... you definitely\nare stubborn, aren't you?\lWell, then I will consider as a\lcause of your screams that made me\lcome here the lack of light...
+
+#org @hero10 
+= [Player]: I was feeling dizzy you know,\nit happens a lot lately with all\lthese infected monsters and the\lcrazy monks around here!
+
+#org @step5 
+= [black_fr]STEPHANO: Of course...\nthen, it won't hurt looking one\lmore time at the mirror, would it?\lAs you said...there is no such a\lthing as magic...
+
+#org @hero11 
+= [Player]:... o..ok....
+
+#org @step6 
+= [black_fr]STEPHANO: What do you see?
+
+#org @hero12 
+= [Player]: I...\nI see...\lwait... this...\lThis can't be real? Mom? Dad?\l....K-KIRLIA?\lP-please,come and save me...\lSAVE ME FROM THIS MADNESS!
+
+

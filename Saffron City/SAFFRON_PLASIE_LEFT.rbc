@@ -1,0 +1,16 @@
+#dynamic 0x804F4A
+#org @start 
+lock 
+applymovement 20 @discussright 
+waitmovement 20 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @talk 
+= Hello, young lady.\nAre you interested in our new Fart\lProducing Machine?\lIt will vanish all the zombies in\ljust one try.

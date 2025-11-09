@@ -1,0 +1,144 @@
+#dynamic 0x8035E3 
+#org @start
+lock
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+fadesong 0x0133
+applymovement 0xFF @herocome 
+waitmovement 0xFF
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @eric1 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @ste1 0x6 
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival1 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @ste2 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @eric2 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @ste3 0x6 
+clearflag 0x293
+showsprite 5 
+applymovement 2 @facedownd
+applymovement 0xFF @facedownd
+applymovement 3 @facedownd 
+applymovement 5 @comelumos
+waitmovement 5
+msgbox @lumos1 0x6
+setflag 0x2CF  
+setvar 0x406E 0x1 
+warp 0xA 0x4 0x4 0xFF 0xFF 
+release 
+end
+
+
+#org @girl 
+fadesong 0x0133
+applymovement 0xFF @herocome 
+waitmovement 0xFF
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @eric1 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @ste1 0x6 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rivalm1 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @ste2 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @eric2 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @ste3 0x6 
+clearflag 0x293
+showsprite 5 
+applymovement 1 @facedownd
+applymovement 0xFF @facedownd
+applymovement 3 @facedownd 
+applymovement 5 @comelumos
+waitmovement 5
+msgbox @lumos1 0x6
+setflag 0x2CF 
+setvar 0x406E 0x1 
+warp 0xA 0x4 0x4 0xFF 0xFF 
+release 
+end
+
+#org @facedownd
+#raw 0x1C
+#raw 0x1C
+#raw 0x0
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @herocome 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x12
+#raw 0x11
+#raw 0xFE
+
+#org @comelumos 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+
+#org @eric1 
+= ERIC: Back off, you crazy monks!
+
+#org @ste1 
+= [black_fr]STEPHANO: You are interfering\nwith the job of the clergy!\lLeave this place now or else the\lGod will punish you!
+
+#org @rival1 
+= SELENA: You monsters keep killing\ninnocent people!\lYou are not trying to find a cure\lfor their infection.
+
+#org @rivalm1 
+= RYAN: You monsters keep killing\ninnocent people!\lYou are not trying to find a cure\lfor their infection.
+
+#org @ste2
+= [black_fr]STEPHANO: The only cure is to\nguide them to heaven.\lThey need to talk to God so they\lcan beg for mercy!
+
+#org @eric2
+= ERIC: This is madness!
+
+#org @ste3
+= [black_fr]STEPHANO: Madness?\nTHIS\lIS\lJUSTICE!
+
+#org @Lumos1 
+= LUMOS: What the hell are you\ndoing?!\lQuick, come to my lab!

@@ -1,0 +1,15 @@
+#dynamic 0x800000
+#org @start
+trainerbattle 0x1 0x16F 0x0 @1 @2 @later 
+
+#org @later
+setvar 0x40CD 0x1 
+release
+end
+
+
+#org @1
+= [black_fr]Graaaah!
+
+#org @2 
+= The Demon fled in the shadows!

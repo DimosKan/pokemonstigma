@@ -1,0 +1,26 @@
+#dynamic 0x801717
+#org @start 
+lock
+textcolor 0x0 
+sound 0x15
+applymovement 0xFF @ekpliksi 
+waitmovement 0xFF 
+msgbox @talk 0x6
+setvar 0x409E 0x1 
+release 
+end 
+
+#org @ekpliksi
+#raw 0x62
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @talk 
+= [Player]: Oh no, this can't be\nhappening!\lThe virus has started affecting\lthe land too?!\lI have to hurry and see what\lhappened!
+

@@ -1,0 +1,132 @@
+#dynamic 0x802AF0 
+#org @start
+textcolor 0x0   
+faceplayer 
+trainerbattle 0x1 0xBE 0x0 @nih1 @defeat @later 
+
+#org @later 
+playsong 0x157 0x0 
+msgbox @nih2 0x6 
+fadescreen 0x1 
+hidesprite 3
+setflag 0x2FB
+fadesong 0x14B
+pause 0x20 
+fadescreen 0x0 
+pause 0x30
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy  
+sound 0x9
+clearflag 0x25D
+showsprite 2
+applymovement 2 @stepup 
+applymovement 0xFF @facedown 
+applymovement 2 @discussup 
+waitmovement 0x0 
+msgbox @rival1 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero1 0x6 
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival2 0x6
+applymovement 2 @stepdown 
+waitmovement 2
+hidesprite 2
+setflag 0x25D
+sound 0x9 
+release 
+end 
+
+#org @girl
+sound 0x9 
+clearflag 0x25E
+showsprite 1
+applymovement 1 @stepup 
+applymovement 0xFF @facedown 
+applymovement 1 @discussup 
+waitmovement 0x0 
+msgbox @rival3 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @hero1 0x6 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rival4 0x6
+applymovement 1 @stepdown 
+waitmovement 1
+hidesprite 1
+sound 0x9
+setflag 0x25E 
+release 
+end 
+
+#org @stepup 
+#raw 0x11
+#raw 0xFE
+
+#org @stepdown 
+#raw 0x10
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @nih1
+= [red_fr]So you came to prevent SECTUM\nfrom capturing the Legendary\lMoltres?\lExcept you won't! Because he\lalready left! HAHAHAHHAHAHHAHA!
+
+#org @nih2 
+= [red_fr]ELITE: My loss is of no importance\nright now!\lWe have already captured the\lLegend!\lNow... Let's see what\lgoodies we are getting on\lNAVEL ROCK...
+
+#org @rival1
+= SELENA: Sorry I'm late but I got\nan emergency call from LUMOS!\lThe next Island on their way is\lNAVEL ROCK!
+
+#org @hero1 
+= [Player]: Yup...that Grunt shouted it\nseconds ago...\lHow do they know that HO-OH and\lLUGIA are hiding in NAVEL ROCK?!
+
+#org @rival2 
+= SELENA: I have no idea...\nwe will have to find out...\lLet's Get on the boat!
+
+#org @defeat 
+= Our evil plan is going perfect!
+
+#org @rival3
+= RYAN: Sorry I'm late but I got\nan emergency call from LUMOS!\lThe next Island on their way is\lNAVEL ROCK!
+
+#org @rival4
+= RYAN: I have no idea...\nwe will have to find out...\lLet's Get on the boat!
+
+

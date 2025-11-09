@@ -1,0 +1,11 @@
+#dynamic 0x801737
+#org @start 
+lock 
+faceplayer 
+msgbox @guy 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @guy 
+= "We hope to see you again!"\nThat bitch nurse is just hoping\lfor the wrong thing...

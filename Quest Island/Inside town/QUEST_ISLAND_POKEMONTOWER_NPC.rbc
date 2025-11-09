@@ -1,0 +1,10 @@
+#dynamic 0x842C62 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= [red_fr]ELITE: : TEAM NIHILUS is taking\nover this Tower.\lYou have the right not to speak!

@@ -1,0 +1,553 @@
+#dynamic 0x80E9DB
+#org @start 
+lock
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+applymovement 0xFF @movehero 
+waitmovement 0xFF
+applymovement 9 @movesec 
+waitmovement 9
+playsong 0x157 0x0 
+msgbox @talksec 0x6 
+applymovement 15 @movethan
+waitmovement 15 
+msgbox @talkethan 0x6 
+applymovement 9 @movesec
+waitmovement 9 
+msgbox @talksec2 0x6
+clearflag 0x25D
+showsprite 25 
+applymovement 25 @comerival 
+waitmovement 25 
+msgbox @talkrival 0x6 
+pause 0x30 
+applymovement 12 @lookrival
+applymovement 6 @lookrivalexception 
+applymovement 3 @lookrivalexception 
+applymovement 8 @lookrivalexception 
+applymovement 9 @lookrival
+applymovement 14 @lookrival
+applymovement 13 @lookrival
+applymovement 15 @lookrival
+applymovement 5 @lookrival
+applymovement 0xFF @starerival
+waitmovement 0xFF
+applymovement 9 @movesec2
+waitmovement 9
+msgbox @talksec3 0x6 
+applymovement 0xFF @moverival 
+waitmovement 0xFF
+msgbox @talkhero 0x6 
+applymovement 9 @movesec2 
+waitmovement 9 
+msgbox @talksec4 0x6 
+applymovement 3 @moveguard1 
+applymovement 8 @moveguard2 
+waitmovement 3 
+trainerbattle 0x1 0x02D 0x0 @begin @defeat @later 
+
+#org @later 
+playsong 0x157 0x0 
+applymovement 9 @movesec2 
+waitmovement 9 
+msgbox @talksec5 0x6 
+applymovement 9 @movesectobattle 
+waitmovement 9
+msgbox @sectalk5 0x6
+sound 0x0007
+applymovement 3 @pushtis 
+waitmovement 3 
+applymovement 9 @stepdown 
+waitmovement 9 
+trainerbattle 0x1 0x12 0x0 @begin2 @defeat2 @later2 
+
+#org @later2
+playsong 0x157 0x0 
+applymovement 9 @movesec2 
+waitmovement 9 
+msgbox @talksec6 0x6 
+fadescreen 0x1
+setflag 0x26A
+setflag 0x26B
+hidesprite 3
+hidesprite 8
+hidesprite 9  
+fadescreen 0x0
+fadesong 0x134 
+pause 0x30  
+applymovement 15 @movethan2 
+waitmovement 15 
+msgbox @talkethan2 0x6
+applymovement 25 @moverival 
+waitmovement 25 
+msgbox @talkrival0 0x6 
+applymovement 15 @movethan3
+waitmovement 15 
+msgbox @talkethan3 0x6 
+applymovement 0xFF @moverival  
+waitmovement 0xFF 
+msgbox @talkhero2 0x6 
+applymovement 15 @movethan3
+waitmovement 15 
+msgbox @talkethan4 0x6 
+applymovement 13 @moverep
+applymovement 14 @moverep  
+waitmovement 13 
+msgbox @talkrep 0x6 
+applymovement 15 @movethan3 
+waitmovement 15 
+msgbox @talkethan5 0x6 
+applymovement 25 @moverival 
+waitmovement 25 
+msgbox @talkrival2 0x6 
+applymovement 15 @movethan3 
+waitmovement 15 
+msgbox @talkethan6 0x6 
+applymovement 0xFF @moveherotalk 
+waitmovement 0xFF 
+msgbox @talkhero3 0x6 
+applymovement 15 @movethan3 
+waitmovement 15 
+msgbox @talkethan7 0x6 
+applymovement 15 @leavethan
+waitmovement 15
+setflag 0x26C
+hidesprite 15 
+applymovement 0xFF @movehero2
+applymovement 25 @faceSELENA 
+waitmovement 25 
+msgbox @talkrival3 0x6 
+applymovement 25 @leaverival 
+waitmovement 25
+setflag 0x25D
+hidesprite 25 
+fadescreen 0x1
+setflag 0x268
+setflag 0x26D
+hidesprite 13 
+hidesprite 14 
+hidesprite 12
+hidesprite 6  
+fadescreen 0x0
+setflag 0x269
+setvar 0x401D 0x1
+release
+end 
+
+#org @girl 
+applymovement 0xFF @movehero 
+waitmovement 0xFF
+applymovement 9 @movesec 
+waitmovement 9
+playsong 0x157 0x0 
+msgbox @talksec 0x6 
+applymovement 15 @movethan
+waitmovement 15 
+msgbox @talkethan 0x6 
+applymovement 9 @movesec
+waitmovement 9 
+msgbox @talksec2 0x6
+clearflag 0x25E
+showsprite 24
+applymovement 24 @comerival 
+waitmovement 24 
+msgbox @talkrival4 0x6 
+pause 0x30 
+applymovement 12 @lookrival
+applymovement 6 @lookrivalexception
+applymovement 3 @lookrival
+applymovement 8 @lookrival
+applymovement 9 @lookrival
+applymovement 14 @lookrival
+applymovement 13 @lookrival
+applymovement 15 @lookrival
+applymovement 0xFF @starerival
+waitmovement 0xFF
+applymovement 9 @movesec2
+waitmovement 9
+msgbox @talksec3 0x6 
+applymovement 0xFF @moverival 
+waitmovement 0xFF
+msgbox @talkhero 0x6 
+applymovement 9 @movesec2 
+waitmovement 9 
+msgbox @talksec4 0x6 
+applymovement 3 @moveguard1 
+applymovement 8 @moveguard2 
+waitmovement 3 
+trainerbattle 0x1 0x02D 0x0 @begin @defeat @later3
+
+#org @later3
+playsong 0x157 0x0 
+applymovement 9 @movesec2 
+waitmovement 9 
+msgbox @talksec5 0x6 
+applymovement 9 @movesectobattle 
+waitmovement 9
+msgbox @sectalk5 0x6
+sound 0x0007
+applymovement 3 @pushtis 
+waitmovement 3 
+applymovement 9 @stepdown 
+waitmovement 9 
+trainerbattle 0x1 0x12 0x0 @begin2 @defeat2 @later4
+
+#org @later4
+playsong 0x157 0x0 
+applymovement 9 @movesec2 
+waitmovement 9 
+msgbox @talksec6 0x6 
+fadescreen 0x1
+setflag 0x26A
+setflag 0x26B
+hidesprite 3
+hidesprite 8
+hidesprite 9  
+fadescreen 0x0
+fadesong 0x134
+pause 0x30 
+applymovement 15 @movethan2 
+waitmovement 15 
+msgbox @talkethan2 0x6 
+applymovement 24 @moverival 
+waitmovement 24 
+msgbox @talkrival01 0x6 
+applymovement 15 @movethan3
+waitmovement 15 
+msgbox @talkethan3 0x6 
+applymovement 0xFF @moverival  
+waitmovement 0xFF 
+msgbox @talkhero2 0x6 
+applymovement 15 @movethan3
+waitmovement 15 
+msgbox @talkethan4 0x6 
+applymovement 13 @moverep
+applymovement 14 @moverep  
+waitmovement 13 
+msgbox @talkrep 0x6 
+applymovement 15 @movethan3 
+waitmovement 15 
+msgbox @talkethan5 0x6 
+applymovement 0xFF @moverival 
+waitmovement 0xFF 
+msgbox @talkrival5 0x6 
+applymovement 15 @movethan3 
+waitmovement 15 
+msgbox @talkethan6 0x6 
+applymovement 0xFF @moverival
+waitmovement 0xFF 
+msgbox @talkhero3 0x6 
+applymovement 15 @movethan3 
+waitmovement 15 
+msgbox @talkethan7 0x6  
+applymovement 15 @leavethan
+waitmovement 15
+setflag 0x26C
+hidesprite 15 
+applymovement 0xFF @movehero2
+applymovement 24 @faceSELENA 
+waitmovement 24 
+msgbox @talkrival6 0x6 
+applymovement 24 @leaverival 
+waitmovement 24
+setflag 0x25E
+hidesprite 24
+fadescreen 0x1
+setflag 0x268
+setflag 0x26D
+hidesprite 13 
+hidesprite 14 
+hidesprite 12
+hidesprite 6  
+fadescreen 0x0
+setflag 0x269
+setvar 0x401D 0x1 
+release
+end 
+
+#org @stepdown 
+#raw 0x10
+#raw 0xFE 
+
+#org @movehero
+#raw 0x11
+#raw 0x12
+#raw 0x12
+#raw 0x11
+#raw 0xFE 
+
+#org @movesec 
+#raw 0x23
+#raw 0xFE 
+
+#org @movethan 
+#raw 0x24
+#raw 0xFE 
+
+#org @comerival
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE 
+
+#org @lookrival
+#raw 0x4A 
+#raw 0x62
+#raw 0xFE 
+
+#org @lookrivalexception
+#raw 0x0
+#raw 0x62
+#raw 0xFE
+
+#org @starerival
+#raw 0x3 
+#raw 0xFE 
+
+#org @movesec2 
+#raw 0x21
+#raw 0xFE
+
+#org @moverival 
+#raw 0x22 
+#raw 0xFE
+
+#org @moveguard1
+#raw 0x12 
+#raw 0x12 
+#raw 0x0
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @moveguard2 
+#raw 0x12 
+#raw 0x0 
+#raw 0xFE
+
+#org @leavegrunt
+#raw 0x1
+#raw 0x11 
+#raw 0x11 
+#raw 0x0 
+#raw 0xFE
+
+#org @movesectobattle 
+#raw 0x2
+#raw 0x12
+#raw 0x0
+#raw 0xFE
+
+#org @movethan2
+#raw 0x3
+#raw 0x13
+#raw 0x13
+#raw 0x0
+#raw 0xFE
+
+#org @movethan3 
+#raw 0x21
+#raw 0xFE
+
+#org @moverep
+#raw 0x1
+#raw 0x22 
+#raw 0xFE
+
+#org @moveherotalk 
+#raw 0x22
+#raw 0xFE
+
+#org @faceSELENA 
+#raw 0x2
+#raw 0xFE
+
+#org @movehero2
+#raw 0x3
+#raw 0xFE
+
+#org @leaverival 
+#raw 0x0
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @leavethan 
+#raw 0x2 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @leavenpc 
+#raw 0x1
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x0
+#raw 0xFE
+
+#org @leavenpc2 
+#raw 0x1
+#raw 0x11
+#raw 0x11
+#raw 0x3
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0x1
+#raw 0x0
+#raw 0xFE
+
+#org @leaverep
+#raw 0x2
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @pushtis
+#raw 0x3
+#raw 0x4C
+#raw 0x1F
+#raw 0xFE
+
+#org @sectalk5
+= [red_fr]SECTUM: Out of my sight you worm!
+
+#org @talksec
+= [red_fr]???: WHERE ARE THEY?!
+
+#org @talksec2
+= [red_fr]SECTUM: WHAT DO YOU MEAN\nYOU DON'T KNOW?!\lYOU ARE THE LAST PERSON\lWHO EVER SAW THEM!
+
+#org @talksec3
+= [red_fr]SECTUM: Mind your own business,\nkid!
+
+#org @talksec4
+= [red_fr]SECTUM: I'm running out of\npatience! Guards, get them!
+
+#org @talksec5
+= [red_fr]SECTUM: What the hell?!\nNinety-Eight,Seventy-Seven,\lhow could you have\llost against those beginners?\lFine, I'll have to crush them\lmyself!
+
+#org @talksec6
+= [red_fr]SECTUM: Grrrr, We'll meet\nagain someday... Mark my words!
+
+#org @talkethan
+= [red_fr]???: I TOLD YOU, I DON'T KNOW,\nSECTUM!
+
+#org @talkethan2
+= [red_fr]???: Oh, thank you. I wouldn't\nbe able to beat them all by\lmyself. My name is ETHAN, by the\lway.
+
+#org @talkethan3
+= ETHAN: If you put it that way,\nI guess I am...
+
+#org @talkethan4
+= ETHAN: I don't know much about\nthem. The only thing I know,\lis that they are from an\lorganization called TEAM NIHILUS.
+
+#org @talkethan5
+= ETHAN: I really have no idea...
+
+#org @talkethan6
+= ETHAN: They wanted to learn\nabout the legendary POK\h1BMON,\lHO-OH and LUGIA.\lThey went to track them down in\lJOHTO,\lbut they weren't neither on\lWHIRL ISLAND nor on BELL TOWER\land they thought I knew where they\lmoved to...
+
+#org @talkethan7
+= ETHAN: I have no clue.\nI haven't seen them since the\levents in JOHTO took place...\lAnyways, it seems that you are\lPOK\h1BMON TRAINERS, aren't you?\lI happen to be the GYM LEADER of\lthis city,\lso you may come and challenge me\lat the GYM.
+
+#org @talkhero
+= [Player]: We can't just ignore the fact\nthat you are threatening someone!
+
+#org @talkhero2
+= [Player]: Who were those guys?
+
+#org @talkhero3
+= [Player]: So, do you know where they\nare?
+
+#org @talkrep 
+= NEWS REPORTER: Do you think they\nhave any relation to the strange\lcreatures of ROUTE 12?
+
+#org @talkrival
+= SELENA: Hey, what's happening\nhere?
+
+#org @talkrival0
+= SELENA: Are you ETHAN?!\n The CHAMPION of JOHTO who defeated\lTEAM ROCKET?
+
+#org @talkrival01
+= RYAN: Are you ETHAN?! The\nCHAMPION of JOHTO who defeated\lTEAM ROCKET?
+
+#org @talkrival2
+= SELENA: What did this...\n TEAM NIHILUS want from you?
+
+#org @talkrival3
+= SELENA: That's so convenient.\nWe've both got information about\lthe strange people out there and\lmet the first GYM LEADER. It's\ltime to obtain the first BADGE!\lSee you later, [Player]!
+
+#org @talkrival4
+= RYAN: Hey, what's happening\nhere?
+
+#org @talkrival5
+= RYAN: What did this...\nTEAM NIHILUS want from you?
+
+#org @talkrival6
+= RYAN: That's so convenient.\nWe've both got information about\lthe strange people out there and\lmet the first GYM LEADER. It's\ltime to obtain the first BADGE!\lSee you later, [Player]!
+
+#org @begin
+= [red_fr]GRUNT: I will not accept defeat!
+
+#org @begin2
+= [red_fr]SECTUM: Let the game begin!
+
+#org @defeat
+= GRUNT: Master! I lost!
+
+#org @defeat2
+= SECTUM: Impossible! My perfect\nplan got ruined!

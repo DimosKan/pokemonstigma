@@ -1,0 +1,10 @@
+#dynamic 0x800000 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6 
+release 
+end
+
+#org @talk 
+= Hm? What do you mean I am not\nallowed to stand on top of the\ltable?\lI am meditating!

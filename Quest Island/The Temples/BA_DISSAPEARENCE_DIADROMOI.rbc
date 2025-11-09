@@ -1,0 +1,16 @@
+#dynamic 0x80A4AA 
+#org @start
+lock 
+applymovement 1 @hidesprite
+waitmovement 1 
+end 
+
+#org @hidesprite 
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x60
+#raw 0xFE

@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x0C4 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release
+end
+
+#org @begin 
+= [red_fr]ELITE: Hey, this bridge is\nTEAM NIHILUS' Property!
+
+#org @defeat 
+= ELITE: Well, you can keep it,\nyou gonna die anyway.
+
+#org @beaten 
+= [red_fr]ELITE: Well, you can keep it,\nyou gonna die anyway.

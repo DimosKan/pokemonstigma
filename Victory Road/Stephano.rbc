@@ -1,0 +1,74 @@
+#dynamic 0x800000
+#org @start
+lock 
+checkflag 0x233 
+if 0x1 goto @done 
+msgbox @1 0x6 
+faceplayer 
+msgbox @2 0x6 
+pause 0x16 
+msgbox @3 0x6 
+applymovement 17 @discussdown
+applymovement LASTTALKED @faceup  
+waitmovement 17 
+msgbox @4 0x6 
+applymovement 16 @discussdown  
+waitmovement 16 
+msgbox @5 0x6
+faceplayer 
+msgbox @6 0x6
+pause 0x20 
+msgbox @7 0x6
+pause 0x20 
+msgbox @8 0x6
+pause 0x20 
+setflag 0x233
+release
+end
+
+#org @done 
+faceplayer 
+msgbox @lol 0x6 
+applymovement LASTTALKED @faceup 
+waitmovement LASTTALKED 
+release
+end 
+
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @1
+= [Player]: STEPHANO?
+
+#org @2
+= STEPHANO: [Player]!\nYou finally made it!
+
+#org @3
+= [Player]: What is happening here?\nWhy is TEAM NIHILUS onto the\lPOK\h1BMON LEAGUE?
+
+#org @4
+= GRUNT: That's none of your\nbusiness, kid!
+
+#org @5
+= GRUNT: The only thing you need\nto know is that...\lwell...\lYou are all going to suffer a\lhorrible death!\lMwahahahaha!
+
+#org @6
+= STEPHANO: Listen, [Player]!\nWe are fine here,\lwe can hold them back!\lBut you have to hurry!\lYou have to find the CHAMPION and\lask their assistance\lbefore they do!
+
+#org @7
+= [Player]: But...
+
+#org @8
+= STEPHANO: There is no time\nto waste.\lPlease go!
+
+#org @9
+= [Player]: Ok,\nI'm on my way!
+
+#org @lol 
+= STEPHANO: Go forth, [Player]\nGo and fulfill your destiny!\lTEAM NIHILUS must be annihilated!

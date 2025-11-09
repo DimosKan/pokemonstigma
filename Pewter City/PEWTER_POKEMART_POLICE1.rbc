@@ -1,0 +1,10 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= You dare talking to me? You are\nunder arrest!

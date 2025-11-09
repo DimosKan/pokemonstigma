@@ -1,0 +1,9 @@
+#dynamic 0x808017
+#org @start
+lock
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= I once heard STEPHANO, the monks'\nleader was able to wipe a whole\lbunch of them without even break a\lsweat!

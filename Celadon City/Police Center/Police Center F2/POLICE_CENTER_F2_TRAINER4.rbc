@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x7E 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= [blue_fr]Where are my donuts?!
+
+#org @defeat 
+= Please give them to me!
+
+#org @beaten 
+= [blue_fr]My Donuts...

@@ -1,0 +1,11 @@
+#dynamic 0x800000
+
+#org @start
+lock
+textcolor 0x2
+msgbox @1 0x6
+release
+end
+
+#org @1
+= KIRLIA's grave is on the next\nfloor.\pIt is the second grave on\nthe left...

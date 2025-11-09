@@ -1,0 +1,9 @@
+#dynamic 0x80593C
+#org @start
+faceplayer
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk
+= Yo mama's so fat\nWhen she died she broke the\lstairway to heaven.

@@ -1,0 +1,270 @@
+#dynamic 0x800000
+#org @start 
+lock 
+textcolor 0x0 
+applymovement 1 @enterinfected 
+applymovement 2 @enterinfected 
+waitmovement 2
+fadesong 0x0155 
+trainerbattle 0x1 0x5D 0x0 @begin @defeat @later 
+
+#org @later
+playsong 0x0155 0x0 
+trainerbattle 0x1 0x5E 0x0 @begin2 @defeat2 @later2 
+
+#org @later2
+playsong 0x0155 0x0 
+pause 0x30
+applymovement 0xFF @facedown 
+applymovement 3 @goinfected
+applymovement 4 @goinfected
+waitmovement 4 
+msgbox @infected1 0x6
+fadesong 0x133 
+clearflag 0x2B0
+showsprite 5 
+showsprite 6 
+showsprite 7
+applymovement 5 @movestephano 
+applymovement 6 @movemonk1 
+applymovement 7 @movemonk2
+waitmovement 7
+applymovement 0xFF @faceup  
+msgbox @stephano1 0x6
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2 
+msgbox @infected2 0x6
+applymovement 1 @death 
+applymovement 2 @death 
+applymovement 3 @death 
+applymovement 4 @death 
+waitmovement 4
+setflag 0x2A8 
+setflag 0x2A9
+hidesprite 1 
+hidesprite 2 
+hidesprite 3 
+hidesprite 4 
+pause 0x60 
+applymovement 5 @Stepdown
+applymovement 6 @Stepdown 
+applymovement 7 @Stepdown
+waitmovement 7 
+msgbox @stephano2 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero 0x6
+applymovement 5 @discussdown 
+waitmovement 5 
+trainerbattle 0x1 0x05F 0x0 @begin3 @defeat3 @later3 
+
+#org @later3
+playsong 0x133 0x0   
+pause 0x40 
+applymovement 5 @discussdown 
+waitmovement 5 
+msgbox @stephano3 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 5 @discussdown 
+waitmovement 5 
+msgbox @stephano4 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF  
+msgbox @hero3 0x6 
+applymovement 5 @discussdown 
+waitmovement 5 
+msgbox @stephano5 0x6 
+applymovement 5 @leavestephano1 
+applymovement 6 @leavemonk1
+applymovement 7 @leavemonk2
+waitmovement 5 
+applymovement 5 @leavemonks 
+applymovement 6 @leavemonks 
+applymovement 7 @leavemonks
+waitmovement 6
+setflag 0x2B0
+hidesprite 5
+hidesprite 6 
+hidesprite 7 
+fadesong 0x120
+pause 0x60 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+setvar 0x404C 0x1 
+release 
+end 
+
+
+#org @leavemonks 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @leavestephano1 
+#raw 0x11
+#raw 0x2
+#raw 0xFE
+
+#org @leavemonk1
+#raw 0x2
+#raw 0xFE
+
+#org @leavemonk2
+#raw 0x2
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1 
+#raw 0xFE
+
+#org @discussup
+#raw 0x22
+#raw 0xFE
+
+#org @discussdown
+#raw 0x21
+#raw 0xFE
+
+#org @stepdown 
+#raw 0x10
+#raw 0xFE
+
+#org @movestephano 
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x10
+#raw 0xFE
+
+#org @movemonk1 
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x11
+#raw 0x0
+#raw 0xFE
+
+#org @movemonk2 
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x10
+#raw 0xFE
+
+#org @death
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x60
+#raw 0x1A
+#raw 0x61
+#raw 0x1A
+#raw 0x60
+#raw 0xFE
+
+#org @enterinfected 
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @goinfected 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @infected2 
+= [black_fr]INFECTED: Graaaaaaaaah!
+
+#org @begin 
+= [black_fr]You all going to die tonight...
+
+#org @defeat 
+= Graaaaaaah!
+
+#org @begin2 
+= [black_fr]You... You seem to be healthy. I\nneed... fresh... blood...
+
+#org @defeat2 
+= No! Go away!
+
+#org @infected1 
+= Aaaaaaargh!\pYou... die... soon... Grrrrrrrr!\n
+
+#org @stephano1 
+= [black_fr]STEPHANO: Leave this kid alone,\nevil creatures!\lThe power of the God compels you!
+
+#org @stephano2 
+= So, it was our destiny\nto meet again!
+
+#org @hero 
+= [Player]: Are you following me, or what?
+
+#org @begin3 
+= [black_fr]STEPHANO: It seems it's God's\nwill... Let's see if His power is\lstill on your side...
+
+#org @defeat3 
+= You've beaten me...\nMaybe, I am getting old...
+
+#org @stephano3 
+= [black_fr]STEPHANO: It is obvious\nthat you have skills,\lbut you are using them\lthe wrong way.\lIt may sound selfish,\lbut only the clergy knows the\ltruth.\lJoin the God's order and\lyou shall know the difference\lbetween good and evil,\lthe difference between\ljustice and injustice,\lthe difference between\ltruth and lies!
+
+#org @hero2 
+= [Player]: The truth that you are\ncalling as the true truth is not\ltruly true!
+
+#org @stephano4
+= [black_fr]STEPHANO: You may not agree that\nour truth is truly true,\lbut we have true feelings about\lyou knowing the truth!
+
+#org @hero3 
+= [Player]: Is that true?
+
+#org @stephano5
+= [black_fr]STEPHANO: Truly! The only way\nthat strong team,\llike TEAM NIHILUS, can be beaten\lis by another strong team.\lNot by random trainers.\lAnyway, the truly true truth is\lwaiting for you.\lFarewell. 
+
+#org @hero4 
+= [Player]: This whole truth\nthing...\lis truly driving me nuts.\lI better get to CERULEAN CITY...\lfast...

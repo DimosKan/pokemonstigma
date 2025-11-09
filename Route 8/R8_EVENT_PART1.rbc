@@ -1,0 +1,21 @@
+#dynamic 0x84ACFF 
+#org @start 
+lock 
+fadescreen 0x1 
+pause 0x30 
+fadescreen 0x0 
+msgbox @talk 0x6 
+pause 0x20
+msgbox @talk2 0x6 
+pause 0x30 
+warp 2 56 0x3 0xFF 0xFF 
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @talk 
+= [Player]: Oh no, the headache again!\nArgggggh!
+
+#org @talk2 
+= BURIED ALIVE: Yes...\nso you finally decided to come...\lYou see, I have gained nearly\lenough power to be resurrected...\lBut I need you in\lorder to accomplish that...

@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x113 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= Don't peek at me!\nI'm naked!
+
+#org @defeat 
+= I'm also 4!
+
+#org @beaten 
+= I'm also 4!

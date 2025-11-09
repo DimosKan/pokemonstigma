@@ -1,0 +1,29 @@
+#dynamic 0x80595C
+#org @start
+lock 
+trainerbattle 0x0 0x046 0x0 @begin @defeat
+checkflag 0x451
+if 0x1 goto @aftermeta 
+msgbox @after 0x6 
+giveitem 018 0x1 MSG_OBTAIN 
+closeonkeypress 
+setflag 0x451 
+release 
+end 
+
+#org @begin 
+= What do you mean we are all going\nto die?
+
+#org @defeat 
+= Are we really all going to die?
+
+#org @after2 
+= I don't want to die!
+
+#org @aftermeta
+msgbox @after2 0x6 
+release 
+end 
+
+#org @after 
+= Then I won't need these...

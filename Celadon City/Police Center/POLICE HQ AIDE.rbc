@@ -1,0 +1,79 @@
+#dynamic 0x800000
+#org @start 
+lock
+textcolor 0x0 
+faceplayer
+call @count
+checkflag 0x248
+if 0x1 goto @done
+msgbox @1 MSG_YESNO
+compare LASTRESULT 0x0
+if 0x1 goto @2
+setvar 0x8005 0x0
+special2 LASTRESULT 0xD4
+buffernumber 0x2 0x8006
+call @count
+compare 0x8006 0x1E
+if 0x0 goto @decline
+msgbox @yes MSG_KEEPOPEN
+checkitemroom 0xBD 0x1
+compare LASTRESULT 0x0
+if 0x1 goto @decline1
+additem 0xBD 0x1
+loadpointer 0x0 @obtain
+giveitem2 0xBD 0x1 0x101
+setflag 0x248
+msgbox @explain MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @count
+buffernumber 0x0 0x1E
+bufferitem 0x1 0xBD
+return
+
+'---------------
+#org @done
+msgbox @explain MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @2
+msgbox @optiono MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @decline
+msgbox @notenough MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @decline1
+msgbox @noroom MSG_KEEPOPEN
+release
+end
+
+#org @1
+= AIDE: What the hell?!\nI came in here to get you out but\lit seems you were doing fine all\lby yourself.\lI'm PROF. ROSE's AIDE\land I broke in here,\lrisking my career,\lto evaluate your POKÈDEX!\lSo, Mr. [Player], have you\lregistered 30 POKÈMON to your\lPOKÈDEX?
+
+#org @yes
+= Great! You have caught or owned\n[buffer3] kinds of POKÈMON!\pCongratulations!\nHere you go!
+
+#org @obtain
+= [Player] received AMULET COIN\nfrom the AIDE.
+
+#org @explain
+= AMULET COIN An item to be held\nby a PokÈmon.\lIt doubles a battle's prize money\lif the holding PokÈmon joins in.
+
+#org @optiono
+= [.]Oh. I see.\pWhen you get [buffer1] kinds of POKÈMON,\ncome back for the [buffer2].
+
+#org @notenough
+= Let's see[.]\nUh-oh! You have caught only\l[buffer3] kinds of POKÈMON!\pYou need [buffer1] kinds\nif you want the [buffer2].
+
+#org @noroom
+= Oh! I see you don't have any\nroom for the [buffer2].

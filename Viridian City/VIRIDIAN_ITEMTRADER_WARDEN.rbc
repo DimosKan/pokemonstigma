@@ -1,0 +1,76 @@
+#dynamic 0x81BDFA 
+#org @start 
+lock 
+faceplayer 
+checkflag 0x272 
+if 0x1 goto @done
+msgbox @akyro 0x6 
+release 
+end 
+
+#org @done
+checkflag 0x28D 
+if 0x1 goto @done2 
+checkitem 0x161 0x1 
+compare 0x800D 0x1 
+if 0x4 goto @got 
+msgbox @nope 0x6 
+release 
+end 
+
+#org @got
+applymovement 2 @surp 
+waitmovement 2 
+msgbox @talk 0x6 
+compare LASTRESULT 0x1
+if 0x1 goto @yes
+msgbox @no 0x6
+
+#org @yes
+applymovement 2 @antiface 
+msgbox @action 0x6 
+pause 0xA 
+msgbox @love 0x6 
+removeitem 0x161 0x1 
+giveitem 0x118 0x1 MSG_OBTAIN
+msgbox @aftergive 0x6 
+setflag 0x28D 
+release 
+end
+
+#org @done2
+msgbox @ty 0x6 
+release 
+end 
+
+#org @ty 
+= Thanks lot young man!\nI was so desparate without\lmy teeth!\lNow I can talk normally again!
+
+#org @nope  
+= I neef ai ORDAN HEETH!\nai aiff hol ni ha iou haf em!
+
+#org @no
+= awww! ham aaan!\niou wan me kou huffer lik thih?
+
+#org @akyro  
+= I niff ai aiff\nthee has ai ORDAN HEETH!
+
+#org @talk 
+= aaah! hose a ma heeth!\nI eeth em haou!\lhih giff em kou me!
+
+#org @love
+= Oh, God bless your kind soul!\nI guess I forgot to wear my tooth\lagain.\lI came here to buy three\lcheeseburgers and some\ltasty ramen,\lbut this man won't even\ltry to take my order!\lAnyway, thanks for your help,\lyoung one.\lYou can have this as a token of\lmy graditude.
+
+#org @action 
+= WARDEN puts the GOLDEN TEETH\nback to his mouth.
+
+#org @aftergive 
+= I found this piece of rock inside\nan old coat, but it doesn't seem\lto be of any use.
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @antiface 
+#raw 0x4B
+#raw 0xFE

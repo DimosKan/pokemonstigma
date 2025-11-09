@@ -1,0 +1,11 @@
+#dynamic 0x8035E3 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk
+= I agreed with my new monk friend\nhere, that he will teach me the\lways of the Monk if I teach him\lthe ways of the gun! He is doing\lwell by now!

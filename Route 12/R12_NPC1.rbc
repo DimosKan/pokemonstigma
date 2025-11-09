@@ -1,0 +1,23 @@
+'---------------
+#dynamic 0x8116D1
+#org @start 
+lock 
+faceplayer
+checkflag 333
+if 0x1 goto @done  
+msgbox @talk 0x6
+giveitem 0x00D 0x1 MSG_OBTAIN 
+release 
+end 
+
+#org @done
+msgbox @donedone 0x6 
+release 
+end 
+
+
+#org @donedone
+= What is going on?!
+
+#org @talk 
+= Hey you! You there! You seem like\na POK\h1BEMON Trainer. Please help\lme they are everywhere!

@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x89 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release 
+end
+
+#org @begin 
+= Are you an intruder,\nor are you sent here by the will\lof God?
+
+#org @defeat 
+= So let it be.\nOhmmmmmmmmmm.
+
+#org @beaten 
+= Ohmmmmmmmmmm.

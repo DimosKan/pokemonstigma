@@ -1,0 +1,20 @@
+#dynamic 0x816385 
+#org @start 
+lock
+faceplayer 
+checkflag 0x269 
+if 0x1 goto @done 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @done 
+msgbox @talk2 0x6 
+release 
+end 
+
+#org @talk 
+= Hey! What are you looking at?
+
+#org @talk2
+= Hey mate! Have a nice day!

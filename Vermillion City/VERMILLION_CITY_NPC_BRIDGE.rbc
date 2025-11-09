@@ -1,0 +1,22 @@
+#dynamic 0x80458A 
+#org @start 
+lock 
+faceplayer 
+checkflag 0x2E5
+if 0x1 goto @done 
+msgbox @talk 0x6 
+release 
+end 
+
+
+#org @done 
+msgbox @aftertalk 0x6
+release 
+end 
+
+
+#org @talk 
+= [red_fr]GRUNT: Here you are, go cross the\nbridge if you dare!
+
+#org @aftertalk 
+= [red_fr]GRUNT: You are free to pass, pest.\nOur Leader will be more than happy\lto cut you in slices!

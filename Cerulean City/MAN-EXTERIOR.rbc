@@ -1,0 +1,11 @@
+#dynamic 0x801717
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= Hey there! The Scripter of this\nROM couldn't think of anything\lto make me say so he\ldecided to make me break the\lfourth wall

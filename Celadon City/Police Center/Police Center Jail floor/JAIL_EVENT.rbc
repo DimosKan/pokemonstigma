@@ -1,0 +1,206 @@
+#dynamic 0x80216F 
+#org @start 
+lock 
+applymovement 0xFF @facedown 
+waitmovement 0xFF 
+special 0x113
+applymovement 0x7F @move
+textcolor 0x0 
+clearflag 0x293 
+showsprite 3 
+showsprite 2 
+applymovement 3 @comepolice
+applymovement 2 @comelumos
+waitmovement 2
+msgbox @pol1 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 3 @discussup
+waitmovement 3
+msgbox @pol2 0x6 
+applymovement 3 @movepolice
+applymovement 2 @movelumos 
+waitmovement 3 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 2 @discussup
+waitmovement 2
+msgbox @lumos1 0x6 
+msgbox @bible 0x6 
+applymovement 2 @discussup
+waitmovement 2
+msgbox @lumos2 0x6 
+applymovement 2 @faceleft
+waitmovement 2
+msgbox @lumos3 0x6 
+applymovement 2 @faceright
+waitmovement 2
+msgbox @pol3 0x6 
+applymovement 3 @leavepolice1 
+applymovement 2 @facedown 
+waitmovement 3 
+applymovement 2 @leavealllumos 
+applymovement 3 @leaveallpolice
+msgbox @pol4 0x6 
+applymovement 0x7F @moveback 
+applymovement 2 @leaveall2 
+applymovement 3 @leaveall2 
+waitmovement 2
+special 0x114
+setflag 0x293 
+hidesprite 2
+hidesprite 3
+msgbox @opens 0x6 
+giveitem 0x163 0x1 MSG_OBTAIN
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+setvar 0x406D 0x1
+release 
+end 
+
+#org @move
+#raw 0x8
+#raw 0x8
+#raw 0xFE
+
+#org @moveback 
+#raw 0x9
+#raw 0x9
+#raw 0xFE
+
+#org @leavealllumos 
+#raw 0x10
+#raw 0x10
+#raw 0x13
+#raw 0xFE
+
+#org @leaveallpolice 
+#raw 0x10
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @leaveall2
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @leavepolice1 
+#raw 0x11
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @movepolice 
+#raw 0x12
+#raw 0x12
+#raw 0x0
+#raw 0xFE
+
+#org @movelumos
+#raw 0x1C
+#raw 0x1C 
+#raw 0x11
+#raw 0xFE
+
+#org @comepolice  
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @comelumos 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @pol1 
+= OFFICER: You have a visitor,\nyoung murderer.
+
+#org @hero1 
+= [Player]: I told you. I am not a...
+
+#org @pol2 
+= OFFICER: Yeah, yeah.\nWhatever. Make it quick.
+
+#org @hero2
+= [Player]: Huh? Who are you?
+
+#org @lumos1
+= STRANGER: No time for chatting,\ntake this Holy bible and study the\lwise words of our god and savior\lARCEUS, carefully.
+
+#org @bible
+= [black_fr]STRANGER gives the Holy Bible to\n[Player]
+
+#org @lumos2
+= STRANGER: Inside you will find\nall the truth, my child.\lBlessed be thy name...
+
+#org @lumos3 
+= STRANGER: Hey, Police guy,\nI am done.
+
+#org @pol3 
+= OFFICER: Hm? That was fast.\nOK, let's get out of here now.
+
+#org @pol4 
+= OFFICER: Ahhh, they do not pay\nme enough for this...
+
+#org @opens
+= [black_fr][Player] opens the bible.
+
+#org @hero4 
+= [Player]: What the...\nIs this the cell's key?
+
+

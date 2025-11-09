@@ -1,0 +1,575 @@
+#dynamic 0x800000
+#org @start
+lock 
+textcolor 0x0 
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step1 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step2 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step3 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero3 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step4 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step5 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero5 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step6 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero6 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step7 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero7 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step8 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero8 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step9 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero9 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step10 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero10 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step11 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero11 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step12 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero12 0x6 
+
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @step13 0x6
+
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero13 0x6 
+
+trainerbattle 0x1 0xA1 0x0 @begin @defeat @later 
+
+
+#org @later 
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @stephanospecial1 0x6 
+fanfare 0x13E
+setflag 0x826
+msgbox @dadadan 0x6
+waitfanfare  
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @stephanospecial2 0x6
+fanfare 0x13E
+giveitem 0x13D 0x1 MSG_OBTAIN
+waitfanfare 
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @stephanodesc 0x6
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @stepstory 0x6
+applymovement 1 @gostephano 
+applymovement 0xff @gohero 
+waitmovement 0x0
+
+applymovement 1 @discussup
+waitmovement 1 
+msgbox @step15 0x6
+
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero15 0x6 
+
+applymovement 1 @discussup
+waitmovement 1 
+msgbox @step16 0x6
+
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero16 0x6 
+
+applymovement 1 @discussup
+waitmovement 1 
+msgbox @step17 0x6
+
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero17 0x6 
+
+applymovement 1 @discussup
+waitmovement 1 
+msgbox @step18 0x6
+
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero18 0x6 
+
+applymovement 1 @discussup
+waitmovement 1 
+msgbox @step19 0x6
+
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero19 0x6 
+
+applymovement 1 @discussup
+waitmovement 1 
+msgbox @step20 0x6
+
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero20 0x6 
+
+applymovement 1 @discussup
+waitmovement 1 
+msgbox @step21 0x6
+
+sound 0009 
+clearflag 0x25D
+showsprite 2 
+
+applymovement 1 @discussup
+waitmovement 1 
+msgbox @step22 0x6
+
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero21 0x6 
+
+applymovement 2 @comelumos 
+waitmovement 2
+msgbox @lumos1 0x6 
+
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero22 0x6 
+
+applymovement 2 @discussright 
+waitmovement 2
+msgbox @lumos2 0x6 
+
+applymovement 0xFF @facedown 
+applymovement 1 @discussup 
+waitmovement 0x0 
+msgbox @step23 0x6 
+
+applymovement 0xff @discussdown 
+waitmovement 0xFF 
+msgbox @hero23 0x6 
+
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @step24 0x6
+
+applymovement 2 @discussright 
+applymovement 0xFF @faceleft 
+waitmovement 0x0 
+msgbox @lumos3 0x6 
+
+sound 0x004 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @step25 0x6 
+applymovement 1 @stepdown 
+waitmovement 1
+applymovement 0xFF @facedown 
+applymovement 2 @facedown 
+waitmovement 0x0 
+msgbox @step26 0x6
+applymovement 1 @faceup
+waitmovement 0x0 
+msgbox @stepkati 0x6 
+pause 0x20 
+sound 0003 
+pause 0x20
+sound 0003
+pause 0x20
+applymovement 1 @faceup 
+waitmovement 1 
+msgbox @step27 0x6 
+
+applymovement 0xff @discussdown 
+waitmovement 0xFF 
+msgbox @hero24 0x6 
+
+applymovement 0xFF @faceleft 
+applymovement 2 @discussright 
+waitmovement 0x0 
+msgbox @lumos4 0x6 
+
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero25 0x6 
+setflag 0x25D
+hidesprite 2 
+applymovement 2 @discussright 
+waitmovement 2
+msgbox @lumos5 0x6
+applymovement 2 @leavelumos 
+waitmovement 2 
+setflag 0x25D
+hidesprite 2 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero26 0x6 
+pause 0x20
+applymovement 0xFF @facedownslow 
+waitmovement 0x0
+msgbox @stephanoend 0x6 
+applymovement 1 @leavestephano
+waitmovement 1 
+setflag 0x2DB
+hidesprite 1 
+pause 0x60 
+applymovement 0xFF @faceleft 
+msgbox @porta 0x6 
+applymovement 0xFF @discussleft 
+msgbox @hero 0x6
+setvar 0x4092 0x1  
+release 
+end 
+  
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussleft
+#raw 0x23
+#raw 0xFE
+
+#org @discussright
+#raw 0x24
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @stepdown
+#raw 0x10
+#raw 0xFE
+
+#org @facedownslow 
+#raw 0x2D
+#raw 0xFE
+
+#org @gostephano 
+#raw 0x13
+#raw 0x10
+#raw 0x2
+#raw 0xFE
+
+#org @gohero 
+#raw 0x13
+#raw 0x13
+#raw 0x0
+#raw 0xFE
+
+#org @comelumos 
+#raw 0x10
+#raw 0x10
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @leavelumos 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x11
+#raw 0x11
+#raw 0x2
+#raw 0xFE
+
+#org @leavestephano 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @stephanodesc
+= PSYCHIC is a powerful psychic\nattack that may lower\lthe enemy's Sp. Def.
+
+#org @step1 
+= [black_fr]STEPHANO: I'm sorry to put you\nthrough this nightmare...\lbut I had to know...\lfor the shake of our world...
+
+#org @hero1
+= [Player]: Are you really expecting me\nto believe that\lyou are kind to me\lall of a sudden?
+
+#org @step2
+= [black_fr]STEPHANO: No, I just want you to\ntell me what you saw in that\lmirror.
+
+#org @hero2
+= [Player]: I...\nI saw my family...\land my hometown,\land then it was that...\lTHAT CREATURE!
+
+#org @step3
+= [black_fr]STEPHANO: So...\nhe was really trying to\lcontact you...
+
+#org @hero3
+= [Player]: Who...\nwho wanted to contact me?
+
+#org @step4
+= [black_fr]STEPHANO: Tell me, [Player],\ndid you see another person in the\lmirror?
+
+#org @hero4 
+= [Player]: Yes...\nit was a little girl...\lI have seen her plenty of\ltimes since all this started...\lAt first I thought it was my\lenemy...\lbut now that I think of it,\ltries to protect me...
+
+#org @step5
+= [black_fr]STEPHANO: That's what I thought...
+
+#org @hero5
+= [Player]: D-do you know her?!
+
+#org @step6
+= [black_fr]STEPHANO: No, no I don't,\nbut you do...
+
+#org @hero6
+= [Player]: What do you mean?!\nWho the hell is she?!
+
+#org @step7
+= [black_fr]STEPHANO: Well, as you may know,\naccording to religion,\leveryone has a guardian angel,\la being that stands by them and\lprotects them in their most\lterrifying moments...\lThis being is usually\lsomeone beloved we've met in our\llife...\lthat has passed away...
+
+#org @hero7
+= [Player]: How do you know it?\nHow do you know that she is my\lprotector?
+
+#org @step8
+= [black_fr]STEPHANO: Because this mirror has\ntwo powers.\lThe first one is seeing someone's\lmost desired wishes...\lThe second one is showing the form\lof someone's Guardian Angel...\lI know it because\lI can see it too...
+
+#org @hero8
+= [Player]: Do you see someone you've\nmissed too?
+
+#org @step9
+= [black_fr]STEPHANO: Yes...\nmy precious child...\lmy son...\lhe died in a mysterious way after\lbeating the KANTO POK\h1BMON LEAGUE...
+
+#org @hero9
+= [Player]: I'm sorry...
+
+#org @step10
+= [black_fr]STEPHANO: You shouldn't...\nI should be the one\lwho must apologize...\lI wasn't quite the father that he\lwas expecting...\labandoning him and my wife so I\lcan be head of KANTO's Clergy...\lBut still...\lwhen I look in this mirror\lI see his beautiful face...\lHe is smiling...\lHe tells me what to do in order to\lsave this world from misery and\ldestruction...\lwith the power of God... and now\lwe need His power more than ever...\lbecause this which is about to\lhappen will be the end of our\lworld as we know it...
+
+#org @hero10
+= [Player]: What do you mean?\nWhat is about to happen?\lDoes it have any relation with\lthat guy who spoke to me?\lPlease tell me!
+
+#org @step11
+= [black_fr]STEPHANO: Battle me!
+
+#org @hero11
+= [Player]: What?
+
+#org @step12
+= [black_fr]STEPHANO: I said battle me!\nI need to test your skills\lone more time to see if you are\lstrong enough for the Armageddon\lthat is about to happen.\lThat's the reason\lyou came here in first place,\lisn't it?\lI am SAFFRON CITY's \lGYM LEADER after all...
+
+#org @hero12
+= [Player]: Seriously?\nAll this time you were also\la GYM LEADER?!
+
+#org @step13
+= [black_fr]STEPHANO: Stop blubbering and\nbattle me with all your strength!
+
+#org @hero13
+= [Player]: Then have it your way!
+
+#org @begin
+= [black_fr]STEPHANO: Now, for the first time,\nit's time to fight you seriously!
+ 
+#org @defeat 
+= This is it! I can't believe how\neasily you broke my defenses!\lYou truly worth that badge
+
+#org @stephanospecial1
+= [black_fr]STEPHANO: Splendid,\nabsolutely splendid!\lThat's definitely the power of the\lchild who is chosen to save our\lworld!
+
+#org @stephanospecial2
+= Also, you can have this TM.\nI give this to every\lClergy recruit when they join \lbut no one was able to use it\lproperly...
+
+#org @stepstory 
+= Now, it's story time...
+
+#org @step15 
+= Have you ever wondered what\nexisted before our world, our\luniverse, everything?
+
+#org @hero15
+= [Player]: Errr, haven't really thought\nabout it...
+
+#org @step16
+= [black_fr]STEPHANO: Then let me explain:\nNothing but a single POK\h1BMON...\lARCEUS.\lThe creator of our world\las we know it...\lARCEUS wanted to create\la perfect world,\lwhere all the species would\llive in harmony and with equality.\lThat's why it created his wise\lconstructors, commonly known as:\lUNOWN. The UNOWN created the first\lPOK\h1BMON to create matter:\lDIALGA, who created time,\lPALKIA who created space\land GIRATINA, the master of\lthe Distortion World.\lThen they gave birth to GROUDON\land KYOGRE who created land and\lseas, MEW who is the ancestor of\lall known POK\h1BMON and all the\lother legendaries that brought\lbalance in the newborn world...
+
+#org @hero16
+= [Player]: So...\nthe UNOWN stone that\lI have obtained was\lone of the creators of life?
+
+#org @step17
+= [black_fr]STEPHANO: Absolutely! UNOWN are\nwise and contain all the\linformation about every POK\h1BMON\lever discovered...\lbut there is said to be a little\lalternative beginning in our\ltale...
+
+#org @hero17
+= [Player]: Oh... fuck...
+
+#org @step18
+= [black_fr]STEPHANO: Here comes the creepy\npart that only a few people know\labout...\lThere is a legend stating that\lDIALGA, PALKIA and GIRATINA\lweren't the first POK\h1BMON to be\lcreated... There was another\lPOK\h1BMON, a prototype POK\h1BMON, a\lcreature that has immense powers,\lequal to ARCEUS.
+
+#org @hero18
+= [Player]: You mean...\nthis first POK\h1BMON also had the\lpower to create the universe
+
+#org @step19
+= [black_fr]STEPHANO: You learn fast.\nYes, this creature had the\lPower of it's creator. But as I\lsaid it was a Prototype of a\lPOK\h1BMON, it didn't have a form...\lit was pure devastating energy...\lSo the UNOWN, knowing that such a\lpower would only bring chaos to\lthe world,\lthey banished the POK\h1BMON to an\lalternative dimension where it\lwould never escape...\lor that's what they thought...
+
+#org @hero19
+= [Player]: Y-you mean all this\ndestruction is caused by a\lmysterious prehistoric POK\h1BMON\lthat we don't even know its name?
+
+#org @step20
+= [black_fr]STEPHANO: Well, the scriptures\nrefer to it as Missing Number,\lthe unknown POK\h1BMON,\lthe 000 entry on the POK\h1BDEX...\lAnd the answer to your question is\lboth negative and positive...\lNegative because if MISSINGNO had\lescaped, the world would have\lalready been destroyed and\lrecreated with it's standards...\lPositive because It is obvious\lthat someone has been able to\lcontact It and gain a little bit\lof It's power...\lThat's why he is spreading a\lvirus, an unknown virus that\laffects POK\h1BMON and it's trainer,\la testing of MISSINGNO's\ltrue power!
+
+#org @hero20
+= [Player]: Y-you mean that\nTEAM NIHILUS is making people\lsuffer because they simple want\lto test their power?!
+
+#org @step21
+= [black_fr]STEPHANO: Why do you ask\nwhen you already know the answer?\lSo... why don't you tell us your\lthoughts about it...
+
+#org @step22
+= LUMOS: Have I now confirmed your\nthoughts about the menace being\lout of this world...
+
+#org @hero21
+= [Player]: LUMOS?!\nYou were here all this time?
+
+#org @lumos1 
+= LUMOS: If your story is true,\nnow we know what he is trying to\lsummon through the Gate...
+
+#org @hero22
+= [Player]: What Gate?\nWho is he?\lIs he the one that appeared in the\lmirror?
+
+#org @lumos2
+= LUMOS: No, the head of\nTEAM NIHILUS wouldn't\lbe able to do such a supernatural\ldid...
+
+#org @step23
+= [black_fr]STEPHANO: So... It seems\nTEAM NIHILUS 
+has some kind of\lcooperation with this man...
+
+#org @hero23
+= [Player]: He told me to come...\nhe said something about a scar...
+
+#org @step24
+= [black_fr]STEPHANO: Scar?! Does he mean the\nscar that every member\lof TEAM NIHILUS has?
+
+#org @lumos3 
+= LUMOS: It seems that he is trying\nto make him one of them...\lBut as far as I know the scar\lprotects TEAM NIHILUS Grunts from\lbeing affected by the disease...\lWhy would they want it on [Player]?
+
+#org @step25 
+= [black_fr]STEPHANO: Excuse me for a\nsecond...
+
+#org @step26 
+= [black_fr]STEPHANO: What is it?\nWhat?!\lThey have broken though the walls?\lunderstood, I'm coming.
+
+#org @stepkati
+= [black_fr]STEPHANO: The ghouls have\nbroken into our holy city!\lAnd not only that, but something\lterrifying is going on\lVERMILLION CITY!
+
+#org @step27 
+= [black_fr]Please, our methods may differ,\nbut we are fighting the same\lenemy!\lYou have to trust me!\lI go to protect our citizens, you\lbetter go and see what's going on\lVERMILLION CITY.\lThis passage leads directly to the\lcity, although it is haunted by\ldemons...\lThere is no time to spare,\ljust save our world!
+
+#org @hero24 
+= [Player]: That's a disaster!\nWe better go to VERMILLION fast!
+
+#org @lumos4 
+= LUMOS: You will take care of\nthat.\lI have to leave immediately!
+
+#org @hero25 
+= [Player]: this\nwhole-summon thing?
+
+#org @lumos5 
+= LUMOS: Just go to VERMILLION CITY!\nRemember to face HILDA,\lthe GYM LEADER, so you can earn\lyour last gym badge!
+
+#org @hero26
+= [Player]: Oh, just fuck off with this\nsilly League!\lIt won't matter if our world get's\ldestroyed my a crazy gothic Team\lof creepy ass masked men!
+
+#org @porta 
+= Groaaaah!
+
+#org @stephanoend 
+= Ok, I am going to VERMILLION CITY.\nAs I am a servant of God\lThe demons shall not dare to\ltouch me.\lI wish you not to meet any demon\lin your journey through that\lunholy place.
+
+#org @hero
+= [Player]: Oh, I better hurry...
+
+#org @dadadan
+= \v\h01 received\nGRADITUDE BADGE.

@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x0D1 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end
+
+#org @begin 
+= [red_fr]My lord has already started the\nCeremony...\lIt's too late kid!
+
+#org @defeat 
+= Feel free to find him!
+
+#org @beaten 
+= [red_fr]gah...

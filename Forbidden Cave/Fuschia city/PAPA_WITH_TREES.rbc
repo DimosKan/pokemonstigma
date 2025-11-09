@@ -1,0 +1,16 @@
+#dynamic 0x815A23 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+applymovement 1 @faceup 
+waitmovement 1 
+release 
+end 
+
+#org @talk 
+= Hey! Can't you see I am busy\nlooking on trees?\lLeave me alone!
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE 

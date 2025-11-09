@@ -1,0 +1,23 @@
+#dynamic 0x801967 
+#org @start 
+lock 
+faceplayer
+checkflag 0x272 
+if 0x1 goto @done 
+msgbox @talk1 0x6 
+giveitem 0x161 0x1 MSG_OBTAIN
+setflag 0x272 
+release 
+end 
+
+#org @done 
+msgbox @talk2 0x6 
+release 
+end 
+
+#org @talk2 
+= Don't forget to take your jacket.
+
+
+#org @talk1 
+= That old man...\nThis is the third time this week\lhe leaves without\ltaking his teeth...\lHow the hell is he going to ask\lfor brocolli at the\lgrocery's shop now?

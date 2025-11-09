@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x132 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= When I grow up,\nI want to be a potato!
+
+#org @defeat 
+= Can I still be a potato?
+
+#org @beaten 
+= Can I still be a potato?

@@ -1,0 +1,11 @@
+#dynamic 0x801717
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= Cerulean City is especially blue\ntoday.

@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x74 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= So, you are the guy who was\nbattling two meters next to me?
+
+#org @defeat 
+= Ouch! I hurt my leg!
+
+#org @beaten 
+= Ouch! I hurt my leg!

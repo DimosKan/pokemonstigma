@@ -1,0 +1,12 @@
+#dynamic 0x800000
+
+#org @start
+lock
+textcolor 0x2
+faceplayer
+msgbox @1 0x6
+release
+end
+
+#org @1
+= ...\pLeave me alone.

@@ -1,0 +1,12 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xA8 0x0 @begin @defeat
+setvar 0x409A 0x1
+release 
+end 
+
+#org @begin 
+= ???: We are surprised\nyou have made it this far...
+
+#org @defeat 
+= But you won't get past through\nour elite guards!

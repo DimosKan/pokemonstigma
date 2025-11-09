@@ -1,0 +1,36 @@
+#dynamic 0x80DD25 
+#org @start 
+lock 
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+clearflag 0x25D 
+showsprite 3
+hidesprite 4
+msgbox @talk1 0x6 
+setvar 0x4015 0x1 
+release
+end 
+
+#org @girl 
+clearflag 0x25E
+showsprite 4
+hidesprite 5
+msgbox @talk2 0x6 
+setvar 0x4015 0x1 
+release
+end 
+
+
+#org @talk1 
+= SELENA: Oh my dear ARCEUS!\nI can't handle it anymore!
+
+#org @talk2
+= RYAN: Oh my dear ARCEUS!\nI can't handle it anymore!
+

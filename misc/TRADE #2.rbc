@@ -1,0 +1,94 @@
+#dynamic 0x800000
+#org @start
+lock
+faceplayer
+setvar 0x8008 0x1
+call @noidea
+checkflag 0xCA
+if 0x1 goto @done
+msgbox @1 MSG_YESNO '"Hello, there! Do you happen to\nha..."
+compare LASTRESULT 0x0
+if 0x1 goto @nope
+call @trade
+compare 0x8004 0x6
+if 0x4 goto @nope
+call @nay
+comparevars LASTRESULT 0x8009
+if 0x5 goto @kidding
+call @wut
+msgbox @2 MSG_KEEPOPEN '"Thanks!"
+setflag 0xCA
+release
+end
+
+'---------------
+#org @noidea
+copyvar 0x8004 0x8008
+special2 LASTRESULT 0xFC
+copyvar 0x8009 LASTRESULT
+return
+
+'---------------
+#org @done
+msgbox @3 MSG_KEEPOPEN '"The [buffer2] that I traded you,\n..."
+release
+end
+
+'---------------
+#org @nope
+msgbox @4 MSG_KEEPOPEN '"Well, if you don't want to[.]"
+release
+end
+
+'---------------
+#org @trade
+special 0x9F
+waitstate
+lock
+faceplayer
+copyvar 0x800A 0x8004
+return
+
+'---------------
+#org @nay
+copyvar 0x8005 0x800A
+special2 LASTRESULT 0xFF
+copyvar 0x800B LASTRESULT
+return
+
+'---------------
+#org @kidding
+bufferpokemon 0x0 0x8009
+msgbox @5 MSG_KEEPOPEN '"Hmmm?\nThis isn't a [buffer1].\pTh..."
+release
+end
+
+'---------------
+#org @wut
+copyvar 0x8004 0x8008
+copyvar 0x8005 0x800A
+special 0xFD
+special 0xFE
+waitstate
+lock
+faceplayer
+return
+
+
+'---------
+' Strings
+'---------
+#org @1
+= Do you maybe have a SCRAGGY?\nI will give you a SAWK\lbecause, you SAWK...\lheh...\lheh...\lheh...
+
+#org @2
+= ty!
+
+#org @3
+= I hope you still SAWK!
+
+#org @4
+= Ffs!
+
+#org @5
+= Are you kidding me...?

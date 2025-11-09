@@ -1,0 +1,9 @@
+#dynamic 0x808017
+#org @start 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= But monks were always treating as\nwell, why should we turn our back\lto them now?

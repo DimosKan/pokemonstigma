@@ -1,0 +1,15 @@
+#dynamic 0x80A4AA 
+#org @start 
+lock 
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2
+msgbox @ba1 0x6 
+pause 0x20 
+warp 3 53 0x2 0xFF 0xFF 
+release
+end
+
+
+#org @ba1 
+= BURIED ALIVE: So...\nYou think I'm insane, huh?\lWell...what would you do if you\lwere to be buried alive\lfor all eternity?

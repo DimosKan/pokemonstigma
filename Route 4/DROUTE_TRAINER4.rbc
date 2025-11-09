@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x2E3 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= Where is your bicycle?
+
+#org @defeat 
+= Do you ever roll?
+
+#org @beaten 
+= Keep Rolling...\nRolling...\lRolling...

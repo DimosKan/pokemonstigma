@@ -1,0 +1,309 @@
+#dynamic 0x80006C
+#org @start
+lock
+textcolor 0x0
+setvar 0x6001 0x1
+sound 0x15 
+applymovement 0x1 @em_mom
+applymovement 0x2 @em_eric
+waitmovement 0x0
+pause 0x30
+applymovement 0x1 @mom_approaches
+applymovement 0x2 @eric_approaches
+waitmovement 0x0
+msgbox @1 0x6
+applymovement 0xFF @FaceDown
+applymovement 0x2 @FaceDown
+applymovement 0x1 @StepTalkUp
+msgbox @2 0x6
+applymovement 0x2 @FaceRight
+applymovement 0xFF @StepTalkDown
+waitmovement 0x0
+msgbox @3 0x6
+playsong 0x012E 0x0
+checkgender
+compare 0x800D 0x1
+if 0x1 goto @girl
+sound 0x9
+showsprite 0x3
+applymovement 0x3 @move3
+waitmovement 0x0
+applymovement 0x2 @FaceDown
+msgbox @4 0x6
+applymovement 0xFF @StepTalkDown
+applymovement 0x2 @FaceRight
+msgbox @5 0x6
+applymovement 0x2 @StepTalkDown 
+msgbox @6 0x6
+applymovement 0x3 @StepTalkUp
+msgbox @7 0x6
+applymovement 0x2 @StepTalkDown 
+msgbox @8 0x6
+applymovement 0x3 @StepTalkUp
+msgbox @9 0x6
+applymovement 0x3 @SelenaLeaves
+applymovement 0xFF @PlayerFollows
+waitmovement 0x0
+sound 0x9 
+hidesprite 0x3
+hidesprite 0x4
+applymovement 0x1 @StepTalkLeft
+applymovement 0xFF @FaceRight
+msgbox @10 0x6
+applymovement 0xFF @StepTalkRight
+msgbox @11 0x6
+applymovement 0x1 @StepTalkLeft
+msgbox @12 0x6
+setflag 0x82F
+fanfare 0x13E
+msgbox @13 0x4
+waitfanfare
+closeonkeypress
+applymovement 0x1 @StepTalkLeft
+msgbox @14 0x6
+giveitem 0x169 0x1 MSG_OBTAIN
+applymovement 0x2 @StepTalkDown
+applymovement 0x1 @FaceUp
+applymovement 0xFF @FaceUp
+msgbox @15 0x6
+applymovement 0x2 @EricLeaves
+waitmovement 0x0
+sound 0x9 
+hidesprite 0x2
+fadesong 0x12C
+setflag 0x250
+setflag 0x251
+setflag 0x257
+setvar 0x6001 0x1 
+release
+end
+
+
+#org @girl
+sound 0x9
+showsprite 0x4
+applymovement 0x4 @move3
+waitmovement 0x0
+applymovement 0x2 @FaceDown
+msgbox @4_girl 0x6
+applymovement 0xFF @StepTalkDown
+applymovement 0x2 @FaceRight
+msgbox @5 0x6
+applymovement 0x2 @StepTalkDown 
+msgbox @6_girl 0x6
+applymovement 0x4 @StepTalkUp
+msgbox @7_girl 0x6
+applymovement 0x2 @StepTalkDown 
+msgbox @8 0x6
+applymovement 0x4 @StepTalkUp
+msgbox @9_girl 0x6
+applymovement 0x4 @SelenaLeaves 'idio me Selena
+applymovement 0xFF @PlayerFollows
+waitmovement 0x0
+sound 0x9 
+hidesprite 0x3
+hidesprite 0x4
+applymovement 0x1 @StepTalkLeft
+applymovement 0xFF @FaceRight
+msgbox @10 0x6
+applymovement 0xFF @StepTalkRight
+msgbox @11 0x6
+applymovement 0x1 @StepTalkLeft
+msgbox @12 0x6
+setflag 0x82F
+fanfare 0x13E
+msgbox @13 0x4
+waitfanfare
+closeonkeypress
+msgbox @14 0x6
+giveitem 0x169 0x1 MSG_OBTAIN
+applymovement 0x2 @StepTalkDown
+applymovement 0x1 @FaceUp
+applymovement 0xFF @FaceUp
+msgbox @15 0x6
+applymovement 0x2 @EricLeaves
+waitmovement 0x0
+sound 0x9 
+hidesprite 0x2
+fadesong 0x12C
+setflag 0x250
+setflag 0x251
+setflag 0x257
+setvar 0x6001 0x1 
+movesprite 0x2 0x8 0x6
+spritebehave 0x2 0x07
+movesprite 0x3 0x9 0x5
+spritebehave 0x3 0x09
+release
+end
+
+#org @em_mom
+#raw 0x62
+#raw 0x3
+#raw 0xFE
+
+#org @em_eric
+#raw 0x62
+#raw 0xFE
+
+#org @mom_approaches
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @eric_approaches
+#raw 0x1
+#raw 0x11
+#raw 0x3
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0x11
+#raw 0x3
+#raw 0x24
+#raw 0xFE
+
+#org @1
+= ERIC: Good morning, [Player].\nGod, it took you ages to wake up!\pSeems we couldn't sleep for\na moment, could we?
+
+#org @FaceDown
+#raw 0x0
+#raw 0xFE
+
+#org @StepTalkUp
+#raw 0x22
+#raw 0xFE
+
+#org @2
+= MOM: Happy birthday, honey!\nI hope this is the beginning of\lyour greatest, most\lwonderful year of your life!
+
+#org @FaceRight
+#raw 0x3
+#raw 0xFE
+
+#org @FaceUp
+#raw 0x1
+#raw 0xFE
+
+#org @StepTalkDown
+#raw 0x21
+#raw 0xFE
+
+#org @3
+= [Player]: It will definitely be,\nbecause it's finally time to get\lmy first POK\h1BMON!
+
+#org @move3
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x3
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0x11
+#raw 0x11
+#raw 0x22
+#raw 0xFE
+
+#org @4
+= SELENA: So you want to be a\nmaster, huh?\lBut do you have the\lskills to be number one?
+
+#org @4_girl
+= RYAN: So you want to be a\nmaster, huh?\lBut do you have the\lskills to be number one?
+
+#org @5
+= [Player]: You bet!
+
+#org @6
+= ERIC: SELENA! Long time, no see!
+
+#org @6_girl
+= ERIC: RYAN! Long time, no see!
+
+#org @7
+= SELENA: That's amazing, because\nI'm getting my first POK\h1BMON too\las a gift for my high school\lgrades!
+
+#org @7_girl
+= RYAN: That's amazing, because\ni'm getting my first POK\h1BMON too\las a gift for my high school\lgrades!
+
+#org @8
+= ERIC: So, what are\nyou waiting for?\pYou'd better go find\nPROF. ROSE at her lab.
+
+#org @9
+= SELENA: Let's go! I can't wait!
+
+#org @9_girl
+= RYAN: Let's go! I can't wait!
+
+#org @SelenaLeaves
+#raw 0x00
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x02
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x00
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @PlayerFollows
+#raw 0x10
+#raw 0x12
+#raw 0x10
+#raw 0xFE
+
+#org @StepTalkLeft
+#raw 0x23
+#raw 0xFE
+
+#org @10
+= MOM: Wait, honey! When you have\nsome time, please visit KIRLIA's\lgrave at the POK\h1BMON TOWER.\lIt's been three years since it\lpassed away.
+
+#org @StepTalkRight
+#raw 0x24
+#raw 0xFE
+
+#org @11
+= [Player]: OK, mom.\nI will. Don't worry.\pBut first, have you\nseen my running shoes?
+
+#org @12
+= MOM: Oh, right, here they are.\nI just washed them!
+
+#org @13
+= [black_fr][Player] received the\nRUNNING SHOES from MOM.
+
+#org @14
+= MOM: Also, here is a TOWN MAP of\nKANTO, it will be useful.
+
+#org @15
+= ERIC: OK, pal. I have some stuff\nto take care of. I'll catch ya\llater!
+
+#org @EricLeaves
+#raw 0x00
+#raw 0x10
+#raw 0x02
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x00
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+

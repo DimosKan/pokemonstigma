@@ -1,0 +1,10 @@
+#dynamic 0x803262 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= [red_fr]GRUNT: Meh...being evil is sure\nexsausting!\l What can I say?

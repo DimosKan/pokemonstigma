@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x125 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= God, a man can't even have a good\nnight's sleep!
+
+#org @defeat 
+= And it isn't even night!
+
+#org @beaten 
+= And it isn't even night!

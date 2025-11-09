@@ -1,0 +1,5 @@
+#dynamic 0x74045A
+#org @start
+giveitem 0x23 0x1 MSG_FIND
+hidesprite 0xC
+end

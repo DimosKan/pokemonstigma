@@ -1,0 +1,14 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x97 0x0 @begin @defeat
+msgbox @beaten 0x6 
+
+
+#org @begin 
+= You have beautiful face, kid.
+
+#org @defeat 
+= Wanna marry me?
+
+#org @beaten 
+= Wanna marry me?

@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x9A 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release 
+end 
+
+#org @begin 
+= [black_fr]You will never reach that item\nover there!
+
+#org @defeat 
+= I wouldn't advise you to do so.\nIt may be a holy voltrob.
+
+#org @beaten 
+= [black_fr]Those Pokeballs are mysterious\nthings indeed, they have to be\ldevil's invention!

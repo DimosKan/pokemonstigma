@@ -1,0 +1,231 @@
+#dynamic 0x81597C 
+#org @start 
+lock 
+checkflag 0x822
+if 0x1 goto @done
+msgbox @dogym 0x6 
+release 
+end 
+
+#org @done
+checkflag 0x288 
+if 0x1 goto @done2 
+textcolor 0x0 
+msgbox @geros1 0x6 
+giveitem 0x15D 0x1 MSG_OBTAIN 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @player1 0x6 
+msgbox @geros2 0x6 
+pause 0x30
+clearflag 0x285 
+setflag 0x287 
+hidesprite 1
+showsprite 2 
+msgbox @geros3 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @player2 0x6 
+applymovement 2 @happy
+waitmovement 2 
+msgbox @geros4 0x6 
+pause 0x30 
+applymovement 0xFF @facedown
+clearflag 0x286
+fadesong 0x155  
+showsprite 3 
+showsprite 4  
+applymovement 3 @nihiluscome 
+applymovement 4 @nihiluscome 
+waitmovement 4 
+applymovement 0xFF @faceleft 
+applymovement 3 @discussright 
+waitmovement 0xFF 
+msgbox @nih1 0x6 
+applymovement 0xFF @faceright  
+applymovement 4 @discussleft
+waitmovement 0xFF 
+msgbox @nih2 0x6 
+applymovement 0xFF @faceleft 
+applymovement 3 @discussright 
+waitmovement 0xFF 
+msgbox @nih3 0x6 
+trainerbattle 0x1 0x028 0x0 @begin @defeat @later 
+
+#org @later
+playsong 0x155 0x0 
+applymovement 0xFF @faceleft 
+applymovement 3 @discussright 
+waitmovement 0xFF 
+msgbox @nih4 0x6  
+applymovement 0xFF @faceright  
+applymovement 4 @discussleft
+waitmovement 0xFF 
+trainerbattle 0x1 0x02D 0x0 @begin2 @defeat2 @later2 
+
+#org @later2
+playsong 0x155 0x0 
+applymovement 0xFF @faceright  
+applymovement 4 @discussleft
+waitmovement 0xFF 
+msgbox @nih6 0x6 
+applymovement 0xFF @faceleft 
+applymovement 3 @discussright 
+waitmovement 0xFF 
+msgbox @nih7 0x6 
+applymovement 0xFF @faceright  
+applymovement 4 @discussleft
+waitmovement 0xFF 
+msgbox @nih8 0x6  
+applymovement 3 @nihilusleave 
+applymovement 4 @nihiluscome 
+pause 0x30 
+applymovement 0xFF @faceup
+waitmovement 4
+fadesong 0x13A 
+setflag 0x286
+hidesprite 3 
+hidesprite 4  
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @player4 0x6   
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @geros5 0x6
+clearflag 0x285 
+setflag 0x287 
+hidesprite 2 
+showsprite 1 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @player5 0x6
+setflag 0x288   
+setvar 0x4035 0x1
+release 
+end 
+
+#org @faceup 
+#raw 0x1 
+#raw 0xFE
+
+#org @faceleft
+#raw 0x2 
+#raw 0xFE
+
+#org @faceright
+#raw 0x3 
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x62
+#raw 0x21
+#raw 0xFE
+
+#org @discussleft
+#raw 0x23
+#raw 0xFE
+
+#org @discussright
+#raw 0x24
+#raw 0xFE
+
+#org @facedown
+#raw 0x0
+#raw 0xFE
+
+#org @happy 
+#raw 0x66
+#raw 0xFE
+
+#org @nihiluscome
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x4A
+#raw 0xFE
+
+#org @nihilusleave 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @geros1 
+= OLD MAN: Hohohoh.\nHey, I just met you\land this is crazy.\lI would say here is my number,\lbut I don't have a cell phone.\lAnywayz,\ldid you know I am a Rom Creator?\lI made a Rom called\lPOK\h1BMON Zero.\lYou seem like a very strong\ltrainer,\lso, please take this item that\lwill definitely not have an\limpact in the plot later!
+
+#org @player1 
+= [Player]: What is this trash?\nDoes it have anything to do with\lthis whole virus thing?
+
+#org @geros2 
+= OLD MAN: This "Trash" you are\ntalking about has secret powers\linside it.\lNow...
+
+#org @geros3 
+= OLD MAN: let's get serious. Don't\ngive this plate to anyone, even to\lyour closest friends.\pKeep that in mind and you will\nthank me later.
+
+#org @player2
+= [Player]: What do you mean? What's so\nspecial about it?
+
+#org @geros4 
+= OLD MAN: This is for me to know,\nand you to find out
+
+#org @nih1 
+= [red_fr]GRUNT: Hey, you! I remember you!\nYou are the one that beat us\lat FUCHSIA CITY!
+
+#org @nih2 
+= = [red_fr]GRUNT: He definitely is!\nBut we can't waste time!\lWe are instructed to go to\lPEWTER CITY!
+
+#org @nih3 
+= [red_fr]GRUNT: Oh come on Seventy-Seven, a\nsimple battle won't hurt...
+
+#org @begin
+= [Player]: Well well well...\nTEAM NIHILUS...\lI will be happy to take care\lof you once more!
+
+#org @defeat 
+= GRUNT: No... This can't be!\nNot again!!!
+
+#org @nih4 
+= [red_fr]GRUNT: How could I,\na TEAM NIHILUS lose to a\lmere child?\lImpossibru!
+
+#org @begin2
+= [red_fr]GRUNT: You are worthless,\nlet me handle this!
+
+#org @defeat2 
+= GRUNT: Tsk...\nI've gone and made a mess too...
+
+#org @nih6
+= [red_fr]GRUNT: Nahh, I only lost\nbecause we were in a hurry...
+
+#org @nih7
+= [red_fr]GRUNT: Tsk...Stop blubbering,\nwe have a mission!\lWe better move to pewter city as\lfast as possibru or the boss will\lbe mad!
+
+#org @nih8 
+= [red_fr]GRUNT: Oh, I guess you\nare right...\lSee you later, brat!
+
+#org @player4 
+= [Player]: Hmm, PEWTER CITY.\nI guess this will be my next\ldestination.\lMy next GYM BADGE is waiting\lfor me there, too
+
+#org @geros5 
+= OLD MAN: Hohoh, indeed.\nNow, if you would excuse me,\lI have to take a nap...\lCould you please leave me alone\lin my lonely loneliness?
+
+#org @player5 
+= [Player]: Fair enough...
+
+#org @gerosflag 
+= OLD MAN: Do you mind?
+
+#org @done2 
+msgbox @gerosflag 0x6 
+release 
+end 
+
+#org @dogym 
+= Hey you! Go away!\nCan't you see I am trying\lto rest in peace?\ldon't get anywhere near me!

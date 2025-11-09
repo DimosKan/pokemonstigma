@@ -1,0 +1,12 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xA9 0x0 @begin @defeat
+setvar 0x409B 0x1
+release 
+end 
+
+#org @begin 
+= ???: Have you ever studied\ndemonology?
+
+#org @defeat 
+= You should definitely visit our\nDemon University of Hell!

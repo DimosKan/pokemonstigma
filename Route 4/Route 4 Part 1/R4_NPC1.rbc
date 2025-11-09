@@ -1,0 +1,10 @@
+#dynamic 0x8059AC 
+#org @start 
+lock 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= Ohhh this grass is so nice to wipe\nmy ass with! By the way, watch\lyour step!

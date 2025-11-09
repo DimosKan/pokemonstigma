@@ -1,0 +1,10 @@
+#dynamic 0x802BE6
+#org @start 
+lock
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= There there, good NIDORAN!\pAHH!THAT LITTLE SHIT BIT BY\nFINGER!

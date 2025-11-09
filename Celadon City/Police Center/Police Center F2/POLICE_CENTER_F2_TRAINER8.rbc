@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x82 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= [blue_fr]Guards!!... Oh, Right...
+
+#org @defeat 
+= Whatever...
+
+#org @beaten 
+= [blue_fr]Whatever...

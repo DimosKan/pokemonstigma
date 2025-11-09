@@ -1,0 +1,145 @@
+#dynamic 0x8031DC 
+#org @start 
+lock 
+checkflag 0x2E1 
+if 0x1 goto @procced1
+applymovement 3 @discussup
+waitmovement 3 
+msgbox @talk 0x6
+applymovement 0xFF @stepup
+applymovement 3 @facedown
+waitmovement 0x0 
+release 
+end 
+
+#org @procced1 
+checkflag 0x2E8 
+if 0x1 goto @procced 
+applymovement 3 @discussright 
+msgbox @talk 0x6
+applymovement 0xFF @stepup
+applymovement 3 @facedown 
+release 
+end 
+
+#org @procced 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @nih1 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @ma1 0x6
+fadescreen 0x3 
+hidesprite 6
+setflag 0x2E6
+clearflag 0x2E7
+showsprite 7
+pause 0x10 
+fadescreen 0x2  
+applymovement 12 @discussright 
+waitmovement 12
+msgbox @dau1 0x6
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nih2 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero2 0x6
+applymovement 3 @faceplayer 
+applymovement 4 @faceplayer 
+waitmovement 0x0 
+applymovement 4 @discussright 
+msgbox @nih3 0x6 
+trainerbattle 0x1 0xB2 0x0 @begin @defeat @later
+ 
+#org @later 
+applymovement 3 @discussright 
+waitmovement 3 
+msgbox @nih1 0x6 
+pause 0x30 
+fadescreen 0x1
+setflag 0x2E3 
+hidesprite 3 
+hidesprite 4 
+pause 0x30
+fadescreen 0x0
+setvar 0x40A1
+release 
+end
+  
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @faceplayer 
+#raw 0x4A
+#raw 0xFE
+
+#org @stepup 
+#raw 0x11
+#raw 0xFE
+
+#org @defeat 
+= Heh, we lost alright, our defeat\nMEANS NOTHING!
+
+#org @talk 
+= [red_fr]GRUNT: Hey! You are messing with\nTEAM NIHILUS stuff!\lGo away or mercy is the last thing\lI will show to you!
+
+#org @hero1 
+= [Player]: The humanity...\nthis can't be happening!
+
+#org @nih1 
+= [red_fr]GRUNT: EMBRACE THE DARKNESS,\nHUMANS!
+
+#org @ma1 
+= OLD LADY: NO, AT LEAST\nLEAVE MY GRAND DAUGHTER ALONE!
+
+#org @dau1 
+= GIRL: GRAAAAAAH!
+
+#org @nih2 
+= [red_fr]GRUNT: That lasted longer than\nI thought... with every new ghoul,\lthe Scar is getting stronger!
+
+#org @hero2 
+= [Player]: Ju...Just STOP IT ALREADY!\nTHEY HAVE'T DONE ANYTHING TO YOU!
+
+#org @nih3 
+= [red_fr]GRUNT: Wat? Why isn't this guy\ninfected.
+
+#org @begin
+= [red_fr]GRUNT: Well, It doesn't\nmatter...\lHe will be when we are done with\lhim!
+
+#org @nih4 
+= hehehehh...\nHAHAHHAHAHAHA\l you've got some nerve...\lYeah go on, stop the Recreation.\lI DARE YOU!

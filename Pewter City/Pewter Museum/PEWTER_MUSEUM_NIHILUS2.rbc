@@ -1,0 +1,14 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x39 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+
+#org @begin 
+= [red_fr]TEAM NIHILUS reign suprepe!
+
+#org @defeat 
+= [red_fr]I am but a pawn to their\nmassive power!
+
+#org @beaten 
+= [red_fr]I am but a pawn to their\nmassive power!

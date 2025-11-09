@@ -1,0 +1,74 @@
+'---------------
+#dynamic 0x800000
+#org @start 
+lock
+faceplayer
+checkflag 0x2C5
+if 0x1 goto 0x81C4A14
+msgbox 0x8183B74 MSG_YESNO '"A kick of brutal ferocity!\pPacked..."
+compare LASTRESULT 0x0
+if 0x1 goto 0x81C4A0A
+call 0x81C4F37
+compare LASTRESULT 0x0
+if 0x1 goto 0x81C4A0A
+msgbox 0x8183C68 MSG_KEEPOPEN '"All right!\nWhich POKÈMON wants to..."
+setvar 0x8005 0x2
+call 0x81C4F30
+compare LASTRESULT 0x0
+if 0x1 goto 0x81C4A0A
+setflag 0x2C5
+goto 0x81C4A14
+
+'---------------
+#org 0x1C4A14
+msgbox 0x8183C94 MSG_KEEPOPEN '"Now, we are soul mates in the way\..."
+release
+end
+
+'---------------
+#org 0x1C4A0A
+msgbox 0x8183C25 MSG_KEEPOPEN '"You'll come crawling back when you..."
+release
+end
+
+'---------------
+#org 0x1C4F37
+textcolor 0x3
+special 0x171
+signmsg
+msgbox 0x81A644F MSG_YESNO '"This move can be learned only\nonc..."
+normalmsg
+call 0x81A6675
+return
+
+'---------------
+#org 0x1C4F30
+special 0x18D
+waitstate
+lock
+faceplayer
+return
+
+'---------------
+#org 0x1A6675
+copyvar 0x8012 0x8013
+return
+
+
+'---------
+' Strings
+'---------
+#org 0x183B74
+= If you like,\nI can teach one of your POK\h1BMON\lthe move BRICK BREAK.\lThis way you can brick\ltheir breaks!\lOr.. break their bricks,\lwhatever!
+
+#org 0x183C68
+= All right!\nWhich POKÈMON wants to learn it?
+
+#org 0x183C94
+= Now leave before I close you\nin jail!
+
+#org 0x183C25
+= Seems like you know you are not\ncool enough to learn that move\lto your POK\h1BMON.
+
+#org 0x1A644F
+= You are not cool enough to let me\nteach your POK\h1BMON this move\lmore than once, what say you?

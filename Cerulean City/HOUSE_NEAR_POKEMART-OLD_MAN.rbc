@@ -1,0 +1,11 @@
+#dynamic 0x801717
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= Please! You have to help me!\n My wife has\la furniture fetish!

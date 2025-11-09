@@ -1,0 +1,12 @@
+#dynamic 0x801967 
+#org @start 
+lock
+faceplayer
+msgbox @talk 0x6 
+release 
+end
+
+
+
+#org @talk 
+Hey, I am a POK\h1BEMON CONNOISSEUR. Taking care of POK\h1BEMON is great!

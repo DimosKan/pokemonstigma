@@ -1,0 +1,13 @@
+#dynamic 0x813ED0 
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+
+
+
+#org @talk 
+= Always chase your dreams until\nyou finally find them.\lThe road to become a\lPOK\h1BMON CHAMPION sure is\la vast and rough one.\lBut don't falter at all!\lWith grand dreams comes\la grand freedom!

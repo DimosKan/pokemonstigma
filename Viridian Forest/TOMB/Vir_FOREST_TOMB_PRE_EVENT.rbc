@@ -1,0 +1,20 @@
+#dynamic 0x8058A2
+#org @start 
+lock
+pause 0x40 
+applymovement 0xFF @ekpliksi 
+waitmovement 0xFF 
+msgbox @talk1 0x6 
+closeonkeypress 
+setvar 0x6045 0x0 
+release 
+end 
+
+#org @ekpliksi 
+#raw 0x63
+#raw 0x6
+#raw 0x7
+#raw 0x5
+
+#org @talk1 
+= [Player]: Wh...What the hell?\nWhere am I?

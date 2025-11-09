@@ -1,0 +1,16 @@
+#dynamic 0x8175F3 
+#org @start
+trainerbattle 0x0 0x031 0x0 @begin @defeat
+faceplayer 
+msgbox @talk 0x6
+release 
+end
+
+#org @begin 
+= BURGLAR: This is a robbery!
+
+#org @defeat 
+= That was a robbery!
+
+#org @talk
+= BURGLAR: That was a robbery!

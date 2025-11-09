@@ -1,0 +1,22 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+faceplayer
+checkflag 0x271
+if 0x1 goto @done 
+msgbox @talk1 0x6
+giveitem 0x130 0x1 MSG_OBTAIN 
+setflag 0x271
+release 
+end 
+
+#org @done 
+msgbox @talk2 0x6 
+release 
+end 
+
+#org @talk1 
+= Hello, fellow TRAINER!\nI am the world's most famous psychic!\lLet me read your inner thoughts...\p...\nOhmmmm...\l...\lI see a light...\l...\lI see a screen...\l...\lI see a LIGHT SCREEN!\l...\lWho the hell left the TV on?!
+
+#org @talk2
+= What do you mean\nI don't have a TV?

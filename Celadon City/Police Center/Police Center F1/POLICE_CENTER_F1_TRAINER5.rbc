@@ -1,0 +1,15 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+trainerbattle 0x0 0x7A 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= [blue_rs]Do not disrespect the law!
+
+#org @defeat 
+= Justice will prevail!
+
+#org @beaten 
+= [blue_rs]Justice will prevail!

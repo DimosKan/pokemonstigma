@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x72 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= This is our way of surviving the\nupcoming destruction.\lYou shall not pass through!
+
+#org @defeat 
+= Yeah yeah. You defeated me. Blah\nblah blah.
+
+#org @beaten 
+= Yeah yeah. You defeated me. Blah\nblah blah.

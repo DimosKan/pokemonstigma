@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x5C 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Hey, I remember you! You are\nthat young kid that battled Mr.\lStephano in Cinnabar Island!
+
+#org @defeat 
+= Why do you go against our holy\nreasons?
+
+#org @beaten 
+= You are definitely an atheist,\nright?

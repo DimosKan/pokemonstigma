@@ -1,0 +1,26 @@
+#dynamic 0x802B5E
+#org @start 
+lock
+textcolor 0x0 
+checkflag 0x2B1 
+if 0x1 goto @para 
+msgbox @talk2 0x6
+setflag 0x2B1 
+setvar 0x404F 0x1 
+release 
+end 
+
+#org @para
+msgbox @talk1 0x6
+setvar 0x404F 0x1 
+release 
+end 
+
+
+#org @talk1 
+= PARA: "Your selection is\nvery wrong!"\pDOX: "It was my\ndoorway all along!"\pHahahaha!
+
+#org @talk2
+= DOX: "Your selection is\nvery wrong!"\pPARA: "It was my\ndoorway all along!"\pHahahaha!
+
+

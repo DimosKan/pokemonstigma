@@ -1,0 +1,13 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xA5 0x0 @begin @defeat
+setvar 0x4097 0x1
+release 
+end 
+
+#org @begin 
+= ???: Hmmm. A new body appeared!
+
+#org @defeat 
+= Give it to me!
+

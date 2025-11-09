@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x73 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Do you carry any jewels, I mean\nballs?
+
+#org @defeat 
+= I guess not...
+
+#org @beaten 
+= It's not easy being a creepo...

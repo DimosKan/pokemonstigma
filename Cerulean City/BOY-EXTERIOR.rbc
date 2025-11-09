@@ -1,0 +1,10 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+faceplayer 
+msgbox @guy 0x6 
+release 
+end 
+
+#org @guy 
+= Bros before hoes Nigga!

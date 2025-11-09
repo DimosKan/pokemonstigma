@@ -1,0 +1,11 @@
+#dynamic 0x800000
+#org @start
+lock 
+setflag 0x286 
+setflag 0x287 
+hidesprite 2
+hidesprite 4
+hidesprite 3 
+setvar 0x4034 0x1 
+release 
+end 

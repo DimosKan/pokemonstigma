@@ -1,0 +1,48 @@
+#dynamic 0x800000
+#org @start 
+checkflag 0x2F4
+if 0x1 goto @eventdone 
+goto @p2
+
+#org @p2
+setflag 0x2F7 
+setflag 0x2F5
+hidesprite 7 
+hidesprite 6
+checkflag 0x2F6
+if 0x1 goto @done
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+setflag 0x2F1
+hidesprite 1
+release 
+end
+
+#org @girl 
+setflag 0x2F2
+hidesprite 2
+release 
+end
+
+#org @done 
+setflag 0x2F1 
+setflag 0x2F2
+setflag 0x2F7 
+hidesprite 7
+hidesprite 1
+hidesprite 2 
+clearflag 0x2F5 
+showsprite 0x6 
+release 
+end 
+
+#org @eventdone 
+clearflag 0x2F7
+hidesprite 7 
+goto @p2 

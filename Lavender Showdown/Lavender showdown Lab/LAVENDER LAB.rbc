@@ -1,0 +1,309 @@
+#dynamic 0x80A4AA
+#org @start
+lock  
+textcolor 0x0 
+checkflag 0x827 
+if 0x0 goto @part1
+applymovement 0xFF @herogo
+waitmovement 0xFF
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @mom1 0x6 
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @prof1 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @mom2 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero3 0x6
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @prof2 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @mom3 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero4 0x6
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @prof3 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero5 0x6
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @prof4 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero6 0x6
+pause 0x16 
+applymovement 0xFF @leaveready 
+waitmovement 0xFF 
+applymovement 4 @discussdown 
+applymovement 0xFF @specialsurp 
+waitmovement 0x0
+msgbox @prof5 0x6
+applymovement 4 @gotohero 
+waitmovement 4 
+msgbox @prof6 0x6 
+giveitem 0x015 0x5 MSG_OBTAIN
+giveitem 0x018 0x1 MSG_OBTAIN
+applymovement 2 @discussdown 
+waitmovement 2
+msgbox @mom4 0x6
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy2
+compare 0x800D 0x1
+if 0x1 goto @girl2
+end
+
+#org @boy2
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero7 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @mom5 0x6
+applymovement 4 @gotoplace 
+setvar 0x6003 0x1
+release 
+end 
+
+#org @girl2
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero8 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @mom5 0x6
+applymovement 4 @gotoplace 
+setvar 0x6003 0x1
+release 
+end 
+
+#org @part1
+setvar 0x6003 0x1
+textcolor 0x0
+applymovement 0xFF @PlayerApproaches
+waitmovement 0x0
+checkgender
+compare 0x800D 0x1
+if 0x1 goto @girl
+applymovement 0x8 @StepTalkRight
+applymovement 0xFF @FaceLeft
+msgbox @1 0x6
+applymovement 0x4 @StepTalkDown
+applymovement 0x8 @FaceUp
+applymovement 0xFF @FaceUp
+msgbox @2 0x6
+applymovement 0xFF @StepTalkUp
+applymovement 0x8 @FaceRight
+msgbox @3 0x6
+applymovement 0x4 @StepTalkDown
+applymovement 0x8 @FaceUp
+msgbox @4 0x6
+applymovement 0x4 @FaceRight
+applymovement 0x8 @Alma
+applymovement 0xFF @FaceLeft
+msgbox @5 0x6
+release
+end
+
+#org @girl
+applymovement 0xB @StepTalkRight
+applymovement 0xFF @FaceLeft
+msgbox @1_girl 0x6
+applymovement 0x4 @StepTalkDown
+applymovement 0xB @FaceUp
+applymovement 0xFF @FaceUp
+msgbox @2 0x6
+applymovement 0xFF @StepTalkUp
+applymovement 0xB @FaceRight
+msgbox @3 0x6
+applymovement 0x4 @StepTalkDown
+applymovement 0xB @FaceUp
+msgbox @4 0x6
+applymovement 0x4 @FaceRight
+applymovement 0xB @Alma
+applymovement 0xFF @FaceLeft
+msgbox @5_girl 0x6
+release
+end
+
+#org @herogo 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @PlayerApproaches
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @StepTalkRight
+#raw 0x24
+#raw 0xFE
+
+#org @FaceLeft
+#raw 0x2
+#raw 0xFE
+
+#org @FaceUp
+#raw 0x1
+#raw 0xFE
+
+#org @1
+= SELENA: Finally!\nWhat took you so long?
+
+#org @1_girl
+= RYAN: Finally!\nWhat took you so long?
+
+#org @StepTalkDown
+#raw 0x21
+#raw 0xFE
+
+#org @2
+= PROF. ROSE: Happy birthday,\n[Player].\pOh my God look at\nyourself!\pI almost didn't recognize you!\pSeems like yesterday when I was\nhelping your mother change \lyour diapers!
+
+#org @StepTalkUp
+#raw 0x22
+#raw 0xFE
+
+#org @3
+= [Player]: ...
+
+#org @4
+= PROF. ROSE: Your mom told me you\ncan't wait to become a Trainer!\pBut first, you need\na POK\h1BMON.\pLuckily, I have three left.\nSo, go on and pick one.\lThey are on that table.
+
+#org @FaceRight
+#raw 0x3
+#raw 0xFE
+
+#org @Alma
+#raw 0x55
+#raw 0xFE
+
+#org @5
+= SELENA: Choose fast!
+
+#org @5_girl
+= RYAN: Choose fast!
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @gotohero 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @gotoplace 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @leaveready
+#raw 0x10
+#raw 0x1
+#raw 0xFE
+
+#org @specialsurp 
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x62
+#raw 0xFE
+
+
+#org @hero1
+= [Player]: MOM! PROFESSOR ROSE!
+
+#org @mom1
+= MOM: [Player], Oh god,\nI was worried so much about you!
+
+#org @prof1 
+= PROF.ROSE: We knew you would make\nit, [Player]!
+
+#org @hero2
+= [Player]: You have to get out of\nLAVENDER TOWN Immediately!\lThe root of the Infection is\llocated on POK\h1BMON TOWER itself!
+
+#org @mom2
+= MOM: But... how can it be?\nWhy POK\h1BMON TOWER?
+
+#org @hero3
+= [Player]: Because the one we are\nchallenging is not alive!\lHe is a spirit hiding\lin one of the graves!
+
+#org @prof2
+= PROF.ROSE: I knew it...\nI knew that something like that\lcouldn't be from this world!
+
+#org @mom3
+= MOM: This means that you will be\nin great danger, [Player]!\lWe have to call all the Gym\lLeaders in order to stop it!
+
+#org @hero4
+= [Player]: No MOM, I have to defeat it\nall by myself.\lI am the only one that can do it!
+
+#org @prof3
+= PROF.ROSE: Why is that?
+
+#org @hero5
+= [Player]: I don't know, but\nI'm somehow connected with him.\lI have no time to explain, but you\lmust leave right now!\lI can't guarantee your safety\lwhile the final battle\ltakes place...
+
+#org @prof4
+= PROF.ROSE: Don't worry about us\n[Player],\lthe lab is protected by a\lmystical veil created by the\lmonks.\lWe are safe here since the\lghouls can't cross it
+
+#org @hero6
+= [Player]: Then let it be,\nI have to go. I must end this!
+
+#org @prof5
+= PROF.ROSE: Wait, [Player],\nbefore you leave\lplease take these.
+
+#org @prof6
+= PROF.ROSE: I hope you won't need\nthem.\lBut as far as I can say,\lthe battle will be tough.
+
+#org @mom4
+= MOM: [Player], please take care!
+
+#org @hero7
+= [Player]: Don't worry about me,\njust stay inside the lab\luntil this whole thing ends....\lSELENA and LUMOS are arriving\lat any moment now...
+
+#org @mom5
+= MOM: If you need to heal your\nPOK\h1BMON,\lI will be here for you.
+
+#org @hero8
+= [Player]: Don't worry about me,\njust stay inside the lab\luntil this whole thing ends....\lRYAN and LUMOS are arriving\lat any moment now...

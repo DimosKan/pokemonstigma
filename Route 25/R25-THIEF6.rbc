@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x06D 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Hmmm. I see you still have your\nballs on.\lSo, you know what time it is!
+
+#org @defeat 
+= Why don't you just go fuck\nyourself with your balls?
+
+#org @beaten 
+= Why don't you just go fuck\nyourself with your balls?

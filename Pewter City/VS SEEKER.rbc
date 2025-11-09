@@ -1,0 +1,90 @@
+#dynamic 0x800000 
+#org @start 
+lock 
+faceplayer 
+checkflag 0x29C 
+if 0x1 goto @done
+msgbox @starto 0x6 
+compare PLAYERFACING 0x3
+if 0x1 goto @left
+compare PLAYERFACING 0x2
+if 0x1 goto @down 
+compare PLAYERFACING 0x1 
+if 0x1 goto @up 
+compare PLAYERFACING 0x4
+if 0x1 goto @right 
+
+
+#org @done 
+msgbox @donedone 0x6 
+release 
+end 
+
+#org @left 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @periergia 0x6
+pause 0x15 
+msgbox @talk 0x6 
+giveitem 0x16A 0x1 MSG_OBTAIN 
+setflag 0x29C 
+goto @done 
+
+#org @down 
+applymovement 2 @discussdown 
+waitmovement 2
+msgbox @periergia 0x6
+pause 0x15  
+msgbox @talk 0x6 
+giveitem 0x16A 0x1 MSG_OBTAIN 
+setflag 0x29C 
+goto @done 
+
+#org @up 
+applymovement 2 @discussup 
+waitmovement 2
+msgbox @periergia 0x6
+pause 0x15  
+msgbox @talk 0x6 
+giveitem 0x16A 0x1 MSG_OBTAIN 
+setflag 0x29C 
+goto @done 
+
+#org @right 
+applymovement 2 @discussleft
+waitmovement 2
+msgbox @periergia 0x6
+pause 0x15 
+msgbox @talk 0x6 
+giveitem 0x16A 0x1 MSG_OBTAIN 
+setflag 0x29C 
+goto @done 
+
+
+#org @talk 
+= Hmm, you seem clear,\nbut I'll be watching you.\lAnd I want you to be watching me.
+
+#org @donedone 
+= Now you shall know when\nI'm up for a battle!
+
+#org @starto 
+= You there, stay still!
+
+#org @periergia 
+= (Policeman searches you)
+
+#org @discussdown
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussright  
+#raw 0x24
+#raw 0xFE

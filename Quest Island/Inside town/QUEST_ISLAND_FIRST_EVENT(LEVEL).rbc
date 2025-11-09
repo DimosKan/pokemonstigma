@@ -1,0 +1,140 @@
+#dynamic 0x80A4AA 
+#org @start
+lock
+textcolor 0x0 
+playsong 0x155 0x0
+applymovement 3 @attack 
+waitmovement 3 
+trainerbattle 0x1 0x0C1 0x0 @begin @end @later 
+
+#org @later 
+pause 0x20 
+fadescreen 0x1
+setflag 0x208 
+hidesprite 3 
+pause 0x16 
+fadescreen 0x0 
+pause 0x25
+msgbox @death 0x6 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+applymovement 2 @faceright 
+waitmovement 2 
+msgbox @rival1 0x6
+applymovement 0xFF @faceleft 
+waitmovement 0xFF
+msgbox @hero1 0x6 
+applymovement 2 @discussright  
+waitmovement 2 
+msgbox @wrong 0x6
+applymovement 0xFF @faceup 
+applymovement 2 @leaverival 
+waitmovement 0x0
+hidesprite 2 
+setflag 0x207
+setvar 0x40AB 0x1 
+release 
+end
+
+#org @girl 
+applymovement 1 @faceright 
+waitmovement 1 
+msgbox @rival3 0x6
+applymovement 0xFF @faceleft 
+waitmovement 0xFF
+msgbox @hero1 0x6 
+applymovement 1 @discussright  
+waitmovement 1 
+msgbox @rival4 0x6
+applymovement 0xFF @faceup 
+applymovement 1 @leaverival 
+waitmovement 0x0
+setflag 0x206
+hidesprite 1 
+setvar 0x40AB 0x1 
+release 
+end  
+
+#org @attack 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @leaverival 
+#raw 0x11
+#raw 0x11
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @rival1 
+= SELENA: The virus is killing them\none by one...
+
+#org @hero1 
+= [Player]: We better find\nthe third Commander fast...
+
+#org @rival2
+= SELENA: True,\nI'm going to the South!
+
+#org @begin 
+= [black_fr]INFECTED: Graaaaaaaaaaahhhh!
+
+#org @end 
+= GAAAARH!
+
+#org @death
+= [black_fr]The Ghoul couldn't take the\npressure and collapsed into dust.
+
+#org @rival3
+= RYAN: The virus is killing them\none by one...
+
+#org @rival4
+= RYAN: True,\nI'm going to the South!
+
+#org @wrong
+= SELENA: True,\nI'm going to the South!

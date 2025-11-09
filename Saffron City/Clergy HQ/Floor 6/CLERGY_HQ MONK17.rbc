@@ -1,0 +1,17 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x99 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release 
+end 
+
+
+#org @begin 
+= [black_fr]Good morning, sir.\nWould you mind stop defeating our\lfellow monks?
+
+#org @defeat 
+= plz & thnx.
+
+#org @beaten 
+= [black_fr]k Thanks.

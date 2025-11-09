@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x1F1 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release 
+end
+
+#org @begin 
+= Damn, this place is full of\nuseless junk..\lOh well, at least\lI will have your balls!
+
+#org @defeat 
+= Yeah, whatever, you can have your\nballs...\ljust don't tell LUMOS!!!
+
+#org @beaten 
+= Yeah, whatever, you can have your\nballs...\ljust don't tell LUMOS!!!

@@ -1,0 +1,22 @@
+#dynamic 0x800000
+#org @start 
+lock 
+applymovement 1 @come 
+waitmovement 1 
+msgbox @girl 0x6 
+closeonkeypress
+setvar 0x4030 0x1
+release 
+end 
+
+#org @girl 
+= ???: I have been waiting for you... 
+
+#org @come 
+#raw 0x31
+#raw 0x31
+#raw 0x31
+#raw 0x31
+#raw 0x31
+#raw 0xFE 
+

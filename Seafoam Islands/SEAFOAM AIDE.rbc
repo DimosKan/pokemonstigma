@@ -1,0 +1,87 @@
+#dynamic 0x800000
+#org @start 
+lock
+faceplayer
+msgbox @aide1 0x6 
+pause 0x30 
+msgbox @hero1 0x6 
+call @count
+checkflag 0x24A
+if 0x1 goto @done
+msgbox @1 MSG_YESNO
+compare LASTRESULT 0x0
+if 0x1 goto @2
+setvar 0x8008 0x0
+special2 LASTRESULT 0xD4
+buffernumber 0x2 0x8006
+call @count
+compare 0x8006 0x32
+if 0x0 goto @decline
+msgbox @yes MSG_KEEPOPEN
+checkitemroom 0xB6 0x1
+compare LASTRESULT 0x0
+if 0x1 goto @decline1
+additem 0xB6 0x1
+loadpointer 0x0 @obtain
+giveitem2 0xB6 0x1 0x101
+setflag 0x24A
+msgbox 0x819D7C1 MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @count
+buffernumber 0x0 0x32
+bufferitem 0x1 0xB6
+return
+
+'---------------
+#org @done
+msgbox @explain MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @2
+msgbox @optiono MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @decline
+msgbox @notenough MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @decline1
+msgbox @noroom MSG_KEEPOPEN
+release
+end
+
+#org @aide1 
+= Frrrr, damn, [Player],\nwhh... what too..oo..ook you\lsssss..oo looo..oong?!
+
+#org @hero1
+= [Player]: PROF ROSE's Aide? What\nare you even doing here?
+
+#org @1
+= I was sure you would get\nhh..hhere eee..ventually, so I've\lw..www..aited in thhhis cavern\lfor two weeks! I HATE YOU! S-so...\lDd-do you ha-ha-have 50 or more\lPOKEMON re...registered in\lyour POKEDEX?
+
+#org @yes
+= Great! You have caught or owned\n[buffer3] kinds of POKÈMON!\pCongratulations!\nHere you go!
+
+#org @obtain
+= [Player] received AMULET COIN\nfrom the AIDE.
+
+#org @explain
+= AM... AMULET COIN is a... An item\nt...to be held by a\lP...POKÈMON It doubles the battle\lm... money if the holding PokÈmon\lt... takes part.
+
+#org @optiono
+= [.]Oh. I see.\pW... When you get [buffer1] kinds of POKÈMON,\ncome back for the [buffer2].\lb...better catch them q...quick...\nI am... Dying....
+
+#org @notenough
+= Let's see[.]\nSh... it! You have caught only\l[buffer3] kinds of POKÈMON!\pYou need [buffer1] kinds\nif y...you want th... the [buffer2].
+
+#org @noroom
+= S...Shit...!\n I see you don't have any\lr...room for the [buffer2].Make room q... quick man!\nI am f... fr... freezing here!

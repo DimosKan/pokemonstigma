@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x12A 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= I am just a simple,\nopen minded thief,\lminding my own business in my\lroom.\lWhy the fuck are you here?
+
+#org @defeat 
+= Please get out.
+
+#org @beaten 
+= Please get out.

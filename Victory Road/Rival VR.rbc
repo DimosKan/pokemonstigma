@@ -1,0 +1,84 @@
+#dynamic 0x800000
+#org @start
+lock
+checkflag 0x232 
+if 0x1 goto @done 
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+faceplayer 
+msgbox @1f 0x6
+msgbox @2f 0x6
+msgbox @3f 0x6
+applymovement 15 @facedown
+waitmovement 15
+setflag 0x232
+release
+end
+
+#org @girl 
+faceplayer 
+msgbox @1m 0x6
+msgbox @2m 0x6
+msgbox @3m 0x6
+applymovement 19 @facedown
+waitmovement 19 
+setflag 0x232
+release
+end
+
+#org @done 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy2
+compare 0x800D 0x1
+if 0x1 goto @girl2
+end
+
+#org @boy2 
+faceplayer 
+msgbox @donem 0x6
+applymovement 15 @facedown 
+release
+end 
+
+#org @girl2 
+faceplayer 
+msgbox @donef 0x6
+applymovement 19 @facedown 
+release
+end 
+
+#org @facedown 
+#raw 0x0 
+#raw 0xFE 
+
+#org @1m
+= RYAN: [Player]!
+
+#org @2m 
+= [Player]: RYAN?\nWhat is happening here?
+
+#org @3m 
+= RYAN: Arghh!\nI'm not quite in a position of\lexplaining right now...\lThe Clergy asked for my help...\lFind STEPHANO, he can\lexplain more!
+
+#org @1f
+= SELENA: [Player]!
+
+#org @2f
+= [Player]: SELENA?\nWhat is happening here?
+
+#org @3f 
+= SELENA: Arghh!\nI'm not quite in a position of\lexplaining right now...\lThe Clergy asked for my help...\lFind STEPHANO, he can\lexplain more!
+
+#org @donem 
+= SELENA: I thought our adventures\nhave ended...\lI was wrong...\lGo [Player],\lshow them your hero!
+
+#org @donef 
+= RYAN: I thought our adventures\nhave ended...\lI was wrong...\lGo [Player],\lshow them your hero!

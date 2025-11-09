@@ -1,0 +1,158 @@
+#dynamic 0x821E67 
+#org @start 
+lock
+faceplayer 
+checkflag 0x2d3
+if 0x1 goto @done
+showmoney 0x0 0x0 0x00 
+preparemsg @trade
+waitmsg
+multichoice 0x1D 0x0 0xD 0x0
+copyvar 0x8000 0x800D
+compare 0x8000 0x0
+if 0x1 goto @option1
+compare 0x8000 0x1
+if 0x1 goto @option2
+compare 0x8000 0x2
+if 0x1 goto @option3
+compare 0x8000 0x3
+closeonkeypress
+hidemoney 0x0 0x0 
+release 
+end 
+
+#org @option2
+countpokemon 
+compare 0x800D 0x6
+if 0x1 goto @room 
+checkmoney 0x4E20 0x00 
+compare 0x800D 0x1
+if 0x4 goto @continuecynda 
+goto @notenough
+
+#org @option1 
+countpokemon
+compare 0x800D 0x6
+if 0x1 goto @room 
+checkmoney 0x4E20 0x00 
+compare 0x800D 0x1
+if 0x4 goto @continuechicko
+goto @notenough 
+
+#org @option3
+countpokemon
+compare 0x800D 0x6 
+if 0x1 goto @room 
+checkmoney 0x4E20 0x00 
+compare 0x800D 0x1
+if 0x4 goto @continuetota
+goto @notenough 
+
+#org @continuechicko
+paymoney 0x4E20 0x00
+updatemoney 0x0 0x0 0x00
+givepokemon 60 0x5 0x0 0x0 0x0 0x0 
+fanfare 0x13E
+hidemoney 0x0 0x0 
+msgbox @chicotada 0x4
+waitfanfare
+closeonkeypress
+setflag 0x828
+msgbox @nickname 0x5
+compare LASTRESULT 0x1
+if 0x1 call @name
+msgbox @telos 0x6 
+release 
+end 
+
+#org @continuecynda
+paymoney 0x4E20 0x00
+updatemoney 0x0 0x0 0x00
+givepokemon 243 0x5 0x0 0x0 0x0 0x0 
+fanfare 0x13E
+hidemoney 0x0 0x0 
+msgbox @cyndatada 0x4
+waitfanfare
+closeonkeypress
+setflag 0x828
+msgbox @nickname 0x5
+compare LASTRESULT 0x1
+if 0x1 call @name
+msgbox @telos 0x6 
+release 
+end 
+
+#org @continuetota
+paymoney 0x4E20 0x00
+updatemoney 0x0 0x0 0x00
+givepokemon 66 0x5 0x0 0x0 0x0 0x0 
+fanfare 0x13E
+hidemoney 0x0 0x0 
+msgbox @totatada 0x4
+waitfanfare
+closeonkeypress
+setflag 0x828
+msgbox @nickname 0x5
+compare LASTRESULT 0x1
+if 0x1 call @name
+msgbox @telos 0x6 
+release 
+end 
+
+msgbox @telos 0x6 
+setflag 0x2d3
+release 
+end 
+
+#org @nickname
+= [black_fr]Do want to give a nickname\nto this awesome POK\h1BMON!
+
+#org @cyndatada 
+= [black_fr][Player] has received a CHIMCHAR!
+
+#org @chicotada
+= [black_fr][Player] has received a TURTWIG!
+
+#org @totatada
+= [black_fr][Player] has received a PIPLUP! 
+
+#org @telos 
+= Now leave before the cops start\nsuspecting us!
+
+#org @done 
+msgbox @telos 0x6 
+release 
+end 
+
+#org @room
+hidemoney 0x0 0x0 
+msgbox @noroom 0x6 
+release 
+end 
+
+#org @notenough 
+hidemoney 0x0 0x0 
+msgbox @nomoney 0x6 
+release 
+end 
+
+#org @noroom 
+= And where exactly do you intend\nto put my precious POK\h1BMON?\lCause right now...\lYou got no room for a seventh one.
+
+#org @name
+countpokemon
+subvar 0x800D 0x1
+copyvar 0x8004 0x800D
+fadescreen 0x1
+special 0x9E
+waitstate
+return
+
+#org @trade 
+= Heheh, selling POK\h1BMON I stole\nfrom other people so I can\lplay at the GAME CORNER is a great\lhobby!\lWhat?\lYou want to see my POK\h1BMON?\lSure!\lI can sell you one if you like\l for just \hB720.000.
+
+#org @nomoney
+= Yeah... If you only had enough\nmoney to buy one\lof my POK\h1BMON...\lThat would be great...
+
+#org @exit 
+= Then leave before the cops\nstart suspecting us!

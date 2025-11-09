@@ -1,0 +1,21 @@
+#dynamic 0x8024D9 
+#org @start 
+lock
+textcolor 0x0 
+faceplayer 
+msgbox @talk 0x5 
+compare LASTRESULT 0x1
+if 0x1 goto @yes
+msgbox @2 0x6
+release
+end
+
+#org @talk 
+= DOX: Is my door\nthe one you choose?
+
+#org @2 
+= Make your choice carefully or\nyour path to victory you may lose
+
+#org @yes
+setflag 0x2B2 
+warpteleport 1 72 0 0xFF 0xFF 

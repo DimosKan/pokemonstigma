@@ -1,0 +1,78 @@
+#dynamic 0x800000
+#org @start 
+lock
+faceplayer
+call @count
+checkflag 0x24B
+if 0x1 goto @done
+msgbox @1 MSG_YESNO
+compare LASTRESULT 0x0
+if 0x1 goto @2
+setvar 0x8009 0x0
+special2 LASTRESULT 0xD4
+buffernumber 0x2 0x8006
+call @count
+compare 0x8006 0x50
+if 0x0 goto @decline
+msgbox @yes MSG_KEEPOPEN
+checkitemroom 0x157 0x1
+compare LASTRESULT 0x0
+if 0x1 goto @decline1
+additem 0x157 0x1
+loadpointer 0x0 @obtain
+giveitem2 0x157 0x1 0x101
+setflag 0x24B
+msgbox 0x819D7C1 MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @count
+buffernumber 0x0 0x50
+bufferitem 0x1 0x1
+return
+
+'---------------
+#org @done
+msgbox @explain MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @2
+msgbox @optiono MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @decline
+msgbox @notenough MSG_KEEPOPEN
+release
+end
+
+'---------------
+#org @decline1
+msgbox @noroom MSG_KEEPOPEN
+release
+end
+
+#org @1
+ = Hey there, Mr, [Player]!\nYou see, PROF. ROSE asked me\lto do a very last errand for you.\lThis one is a special Item made\llong ago from SILPH CO.\lIt was a company that got bankrupt\llong time ago.\lTo give you this special gift,\lI will need [buffer1] kinds of\lPOKÈMON registered in your\lPOKÈDEX. Do you have that much?
+
+#org @yes
+= Great! You have caught or owned\n[buffer3] kinds of POKÈMON!\pCongratulations!\nHere you go!
+
+#org @obtain
+= [player] received MASTER BALL from\nthe AIDE.
+
+#org @explain
+= MASTER BALL is the ultimate\nPOKÈ BALL! It can caught any\lPOKÈMON at any given time with\ljust one try!\lGood hunting!
+
+#org @optiono
+= [.]Oh. I see.\pWhen you get [buffer1] kinds of POKÈMON,\ncome back for the [buffer2].
+
+#org @notenough
+= Let's see[.]\nUh-oh! You have caught only\l[buffer3] kinds of POKÈMON!\pYou need [buffer1] kinds\nif you want the [buffer2].
+
+#org @noroom
+= Oh! I see you don't have any\nroom for the [buffer2].

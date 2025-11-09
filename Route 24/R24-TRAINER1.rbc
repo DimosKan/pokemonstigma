@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x71 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= If you beat me, I will tell you a\nsecret
+
+#org @defeat 
+= So, now I got to tell you my\nsecret?
+
+#org @beaten 
+= I once heard that a powerful\npokemon used to roam around the\lCerulean cave which lies right\lbelow this grass road

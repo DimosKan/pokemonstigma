@@ -1,0 +1,17 @@
+#dynamic 0x801E2F 
+#org @start 
+lock
+textcolor 0x0 
+msgbox @afigisi 0x6 
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2 
+pause 0x40 
+msgbox @talk 0x6 
+warpmuted 0x1 109 0x0 0x14 0xC 
+
+#org @afigisi 
+= [black_fr]You stare in the mirror but\nyou feel something staring\lback at you...
+
+#org @talk 
+[Player]: What...\nis...\lhappening? 

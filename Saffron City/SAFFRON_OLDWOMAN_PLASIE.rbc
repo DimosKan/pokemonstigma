@@ -1,0 +1,11 @@
+#dynamic 0x804F4A
+#org @start 
+lock 
+faceplayer
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= Dark Seducing Vaccine?\nSure, my blood pressure is rising\lagain!

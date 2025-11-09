@@ -1,0 +1,10 @@
+#dynamic 0x808017
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= I really miss SABRINA! It has been\nso many years since she\lmysteriously dissapeared.

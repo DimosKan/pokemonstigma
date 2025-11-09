@@ -1,0 +1,10 @@
+#dynamic 0x801737
+#org @start 
+lock 
+faceplayer 
+msgbox @guy 0x6  
+release 
+end 
+
+#org @guy 
+= I need to get supplies for the\nupcoming destruction.\lDo you see any diapers around?

@@ -1,0 +1,23 @@
+#dynamic 0x80A4AA 
+#org @start
+lock 
+applymovement 0xFF @discussleft
+waitmovement 0xFF 
+pause 0x30
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2
+msgbox @ba1 0x6
+setvar 0x40B9 0x1 
+release 
+end 
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @hero1 
+= [Player]: Drop it,\nSTOP! STOP THESE MIND GAMES!
+
+#org @ba1
+= [black_fr]BURIED ALIVE: But why?\nIt is so much fun...

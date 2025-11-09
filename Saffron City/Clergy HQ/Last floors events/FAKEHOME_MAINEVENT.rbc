@@ -1,0 +1,121 @@
+#dynamic 0x801E2F
+#org @start 
+lock 
+textcolor 0x0 
+faceplayer 
+clearflag 0x25D
+setflag 0x2DA 
+hidesprite 1 
+pause 0x20
+showsprite 2
+applymovement 2 @faceplayer
+waitmovement 0x0 
+compare PLAYERFACING 0x3
+if 0x1 goto @left
+compare PLAYERFACING 0x2
+if 0x1 goto @up 
+compare PLAYERFACING 0x1
+if 0x1 goto @down 
+
+#org @down 
+applymovement 0xFF @stepdown
+waitmovement 0xFF
+msgbox @hero2 0x6 
+pause 0x20
+showsprite 3 
+applymovement 3 @stephanodown 
+waitmovement 3 
+msgbox @step 0x6
+setflag 0x25D
+warp 1 57 0x1 0xFF 0xFF
+
+#org @up 
+applymovement 0xFF @stepup
+waitmovement 0xFF
+msgbox @hero2 0x6 
+pause 0x20 
+clearflag 0x293
+showsprite 3 
+applymovement 3 @stephanoup 
+waitmovement 3 
+msgbox @step 0x6
+setflag 0x25D
+warp 1 57 0x1 0xFF 0xFF 
+
+#org @left 
+applymovement 0xFF @stepright 
+waitmovement 0xFF
+msgbox @hero2 0x6 
+pause 0x20 
+clearflag 0x293
+showsprite 3 
+applymovement 3 @stephanoleft 
+waitmovement 3 
+msgbox @step 0x6
+setflag 0x25D
+warp 1 57 0x1 0xFF 0xFF   
+
+#org @stephanodown 
+#raw 0x11
+#raw 0x11
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @stephanoleft 
+#raw 0x11
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @stephanoup 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @faceplayer 
+#raw 0x4A
+#raw 0xFE
+
+#org @stepup
+#raw 0x4C
+#raw 0x11
+#raw 0xFE
+
+#org @stepleft 
+#raw 0x4C
+#raw 0x12
+#raw 0xFE
+
+#org @stepdown 
+#raw 0x4C
+#raw 0x10
+#raw 0xFE
+
+#org @stepright  
+#raw 0x4C
+#raw 0x13
+#raw 0xFE
+
+#org @hero1 
+= [Player]: Mom? MOOOOOOM?
+
+#org @hero2 
+= [Player]: No, no, no, NOOOOOO!\nI CAN'T TAKE THIS ANYMORE!
+
+#org @step
+= STEPHANO: It' ok [Player], it's fine,\nwe are leaving.

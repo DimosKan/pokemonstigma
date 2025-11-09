@@ -1,0 +1,507 @@
+#dynamic 0x800000
+
+#org @start
+lock
+textcolor 0x2
+countpokemon
+compare 0x800D 0x0
+if 0x1 goto @main
+msgbox @0 0x6
+release
+end
+
+#org @main
+showpokepic 0x85 0x0A 0x03
+getplayerpos 0x6004 0x6005
+msgbox @question 0x5
+compare 0x800D 0x1
+if 0x1 goto @picked
+msgbox @no 0x6
+hidepokepic
+release
+end
+
+#org @picked
+hidepokepic 
+hidesprite 0x6
+setflag 0x002A
+setflag 0x6108
+setflag 0x253
+setvar 0x6008 0x1
+givepokemon 0x85 0x5 0x0 0x0 0x0 0x0
+fanfare 0x13E
+msgbox @given 0x4
+waitfanfare 
+closeonkeypress
+setflag 0x828
+msgbox @2 0x5
+compare Lastresult 0x1
+if 0x1 gosub @nickname
+closeonkeypress 
+checkgender
+compare 0x800D 0x1
+if 0x1 goto @girl
+applymovement 0x8 @excl
+waitmovement 0x0
+showpokepic 0xFE 0x0 0x3
+applymovement 0x8 @StepTalkRight
+msgbox @choice 0x6 
+hidepokepic
+applymovement 0x8 @pick2
+waitmovement 0x0
+hidesprite 0x5
+setflag 0x0029
+compare 0x6005 0x3
+if 0x1 goto @panw
+applymovement 0x8 @faceplayer_katw
+waitmovement 0x0
+applymovement 0xFF @faceselena_katw
+waitmovement 0x0
+showpokepic 0xFE 0x0 0x3
+applymovement 0x8 @StepTalkRight
+msgbox @battle 0x6
+hidepokepic
+setflag 0x258
+showpokepic 0x100 0x0 0x3
+applymovement 0xFF @StepTalkLeft
+waitmovement 0x0
+trainerbattle 0x1 0x2 0x0 @before @after @later
+hidepokepic
+release
+end
+
+#org @girl
+applymovement 0xB @excl
+waitmovement 0x0
+showpokepic 0x100 0x0 0x3
+applymovement 0xB @StepTalkRight
+msgbox @choice_girl 0x6
+hidepokepic
+applymovement 0xB @pick2
+waitmovement 0x0
+hidesprite 0x5
+setflag 0x0029
+compare 0x6005 0x3
+if 0x1 goto @panw_girl
+applymovement 0xB @faceplayer_katw
+waitmovement 0x0
+applymovement 0xFF @faceselena_katw
+waitmovement 0x0
+showpokepic 0x100 0x0 0x3
+msgbox @battle 0x6
+hidepokepic
+setflag 0x258
+showpokepic 0xFE 0x0 0x3
+applymovement 0xFF @StepTalkLeft
+waitmovement 0x0
+trainerbattle 0x1 0x5 0x0 @before @after @later_girl
+hidepokepic
+release
+end
+
+#org @0
+= That's PROF. ROSE's last\nPOK\h1BMON.
+
+#org @question
+= PROF. ROSE: So, do you want to\npick EEVEE, the POK\h1BMON\pwith the thousand and one\nevolutions?
+
+#org @no
+= I may check the other ones first.
+
+#org @given
+= [Player] received the EEVEE from PROF.\nROSE.
+
+#org @2
+= Would you like to give a\nnickname to EEVEE?
+
+#org @nickname
+call 0x1A74EB
+return
+
+#org @excl
+#raw 0x62
+#raw 0xFE
+
+#org @StepTalkRight
+#raw 0x24
+#raw 0xFE
+
+#org @choice
+= SELENA: I see you chose MAGBY.\nThen I shall pick this one!
+
+#org @choice_girl
+= RYAN: I see you chose MAGBY.\nThen I shall pick this one!
+
+#org @pick2
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @panw
+applymovement 0x8 @faceplayer_panw
+waitmovement 0x0
+applymovement 0xFF @faceselena_panw
+waitmovement 0x0
+showpokepic 0xFE 0x0 0x3
+msgbox @battle 0x6
+hidepokepic
+setflag 0x258
+showpokepic 0x100 0x0 0x3
+applymovement 0xFF @StepTalkLeft
+waitmovement 0x0
+trainerbattle 0x1 0x2 0x0 @before @after @later_panw
+hidepokepic
+release
+end
+
+#org @panw_girl
+applymovement 0xB @faceplayer_panw
+waitmovement 0x0
+applymovement 0xFF @faceselena_panw
+waitmovement 0x0
+showpokepic 0x100 0x0 0x3
+msgbox @battle_girl 0x6
+hidepokepic
+setflag 0x258
+showpokepic 0xFE 0x0 0x3
+applymovement 0xFF @StepTalkLeft
+waitmovement 0x0
+trainerbattle 0x1 0x5 0x0 @before @after @later_panw_girl
+hidepokepic
+release
+end
+
+#org @faceselena_katw
+#raw 0x2
+#raw 0xFE
+
+#org @StepTalkLeft
+#raw 0x23
+#raw 0xFE
+
+#org @battle
+= SELENA: So it's finally time.\nI challenge you to a\lPOK\h1BMON Battle!\pHeheh, I always wanted\nto say that!
+
+#org @battle_girl
+= RYAN: So it's finally time.\nI challenge you to a\lPOK\h1BMON Battle!\pHeheh, I always wanted\nto say that!
+
+#org @before
+= \v\h01: Then I shall accept your\nchallenge!
+
+#org @after
+= That was a tough battle!
+
+
+#org @faceplayer_katw
+#raw 0x4A
+#raw 0xFE
+
+#org @faceplayer_panw
+#raw 0x12
+#raw 0x11
+#raw 0x11
+#raw 0x13
+#raw 0x24
+#raw 0xFE
+
+#org @faceselena_panw
+#raw 0x2
+#raw 0xFE
+
+#org @later
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkRight
+applymovement 0xFF @FaceLeft
+applymovement 0x8 @FaceLeft
+waitmovement 0x0
+msgbox @after_battle_prof_1 0x6
+hidepokepic
+applymovement 0x4 @pick_pokedex
+waitmovement 0x0
+hidesprite 0xA
+setflag 0x3A
+applymovement 0x4 @pick_pokedex2
+waitmovement 0x0
+hidesprite 0x9
+applymovement 0x4 @give_pokedex_katw
+waitmovement 0x0
+applymovement 0x8 @FaceDown
+applymovement 0xFF @FaceDown
+fanfare 0x13E
+msgbox @received_pokedex 0x4
+waitfanfare 
+closeonkeypress
+fadescreen 0x1
+fanfare 0x100
+special 0x0
+waitfanfare
+fadescreen 0x0
+special 0x16F
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkUp
+waitmovement 0x0
+msgbox @after_pokedex_prof_2 0x6
+hidepokepic
+showpokepic 0x100 0x0 0x3
+applymovement 0xFF @StepTalkDown
+waitmovement 0x0
+msgbox @after_pokedex_player 0x6
+hidepokepic
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkUp
+waitmovement 0x0
+msgbox @after_pokedex_prof_3 0x6
+hidepokepic
+showpokepic 0xFE 0x0 0x3
+applymovement 0x8 @StepTalkRight
+applymovement 0xFF @FaceLeft
+waitmovement 0x0
+msgbox @after_pokedex_boy 0x6
+hidepokepic
+release
+end
+
+#org @later_girl
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkRight
+applymovement 0xB @FaceLeft
+waitmovement 0x0
+msgbox @after_battle_prof_1 0x6
+hidepokepic
+applymovement 0x4 @pick_pokedex
+waitmovement 0x0
+hidesprite 0xA
+setflag 0x3A
+applymovement 0x4 @pick_pokedex2
+waitmovement 0x0
+hidesprite 0x9
+applymovement 0x4 @give_pokedex_katw
+waitmovement 0x0
+applymovement 0xB @FaceDown
+applymovement 0xFF @FaceDown
+fanfare 0x13E
+msgbox @received_pokedex_girl 0x4
+waitfanfare 
+closeonkeypress
+fadescreen 0x1
+fanfare 0x100
+special 0x0
+waitfanfare
+fadescreen 0x0
+special 0x16F
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkUp
+waitmovement 0x0
+msgbox @after_pokedex_prof_2 0x6
+hidepokepic
+showpokepic 0xFE 0x0 0x3
+applymovement 0xFF @StepTalkDown
+waitmovement 0x0
+msgbox @after_pokedex_player 0x6
+hidepokepic
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkUp
+waitmovement 0x0
+msgbox @after_pokedex_prof_3 0x6
+hidepokepic
+showpokepic 0x100 0x0 0x3
+applymovement 0xB @StepTalkRight
+applymovement 0xFF @FaceLeft
+waitmovement 0x0
+msgbox @after_pokedex_girl 0x6
+hidepokepic
+release
+end
+
+#org @later_panw
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkUp
+waitmovement 0x0
+msgbox @after_battle_prof_1 0x6
+hidepokepic
+applymovement 0x4 @pick_pokedex
+waitmovement 0x0
+hidesprite 0xA
+setflag 0x3A
+applymovement 0x4 @pick_pokedex2
+waitmovement 0x0
+hidesprite 0x9
+applymovement 0x4 @give_pokedex_panw
+waitmovement 0x0
+applymovement 0xFF @FaceUp
+applymovement 0x8 @FaceUp
+fanfare 0x13E
+msgbox @received_pokedex 0x4
+waitfanfare 
+closeonkeypress
+fadescreen 0x1
+fanfare 0x100
+special 0x0
+waitfanfare
+fadescreen 0x0
+special 0x16F
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkDown
+waitmovement 0x0
+msgbox @after_pokedex_prof_2 0x6
+hidepokepic
+showpokepic 0x100 0x0 0x3
+applymovement 0xFF @StepTalkUp
+applymovement 0x8 @FaceRight
+waitmovement 0x0
+msgbox @after_pokedex_player 0x6
+hidepokepic
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkDown
+applymovement 0x8 @FaceUp
+waitmovement 0x0
+msgbox @after_pokedex_prof_3 0x6
+hidepokepic
+showpokepic 0xFE 0x0 0x3
+applymovement 0x8 @StepTalkRight
+applymovement 0xFF @FaceLeft
+waitmovement 0x0
+msgbox @after_pokedex_boy 0x6
+hidepokepic
+release
+end
+
+#org @later_panw_girl
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkUp
+waitmovement 0x0
+msgbox @after_battle_prof_1 0x6
+hidepokepic
+applymovement 0x4 @pick_pokedex
+waitmovement 0x0
+hidesprite 0xA
+setflag 0x3A
+applymovement 0x4 @pick_pokedex2
+waitmovement 0x0
+hidesprite 0x9
+applymovement 0x4 @give_pokedex_panw
+waitmovement 0x0
+applymovement 0xFF @FaceUp
+applymovement 0xB @FaceUp
+fanfare 0x13E
+msgbox @received_pokedex_girl 0x4
+waitfanfare 
+closeonkeypress
+fadescreen 0x1
+fanfare 0x100
+special 0x0
+waitfanfare
+fadescreen 0x0
+special 0x16F
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkDown
+waitmovement 0x0
+msgbox @after_pokedex_prof_2 0x6
+hidepokepic
+showpokepic 0xFE 0x0 0x3
+applymovement 0xFF @StepTalkUp
+applymovement 0xB @FaceRight
+waitmovement 0x0
+msgbox @after_pokedex_player 0x6
+hidepokepic
+showpokepic 0x102 0x0 0x3
+applymovement 0x4 @StepTalkDown
+applymovement 0xB @FaceUp
+waitmovement 0x0
+msgbox @after_pokedex_prof_3 0x6
+hidepokepic
+showpokepic 0x100 0x0 0x3
+applymovement 0xB @StepTalkRight
+applymovement 0xFF @FaceLeft
+waitmovement 0x0
+msgbox @after_pokedex_girl 0x6
+hidepokepic
+release
+end
+
+#org @after_battle_prof_1
+= PROF. ROSE: What an amazing\nbattle!\lI am sure you both will\lbecome great trainers!\pTake these as a gift.\nThey will help you\lthroughout your journey.
+
+#org @pick_pokedex
+#raw 0x12
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x22
+#raw 0xFE
+
+#org @pick_pokedex2
+#raw 0x12
+#raw 0x1
+#raw 0x22
+#raw 0xFE
+
+#org @give_pokedex_katw
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x22
+#raw 0xFE
+
+#org @give_pokedex_panw
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x21
+#raw 0xFE
+
+#org @StepTalkUp
+#raw 0x22
+#raw 0xFE
+
+#org @StepTalkDown
+#raw 0x21
+#raw 0xFE
+
+#org @after_pokedex_prof_2 
+= PROF. ROSE: This device is\ncalled POK\h1BDEX.\pIt will hold data for every\nPOK\h1BMON you meet\lfrom now on.
+
+#org @received_pokedex
+= [Player] and SELENA received\nPOK\h1BDEX from PROF. ROSE!
+
+#org @received_pokedex_girl
+= [Player] and RYAN received\nPOK\h1BDEX from PROF. ROSE!
+
+#org @after_pokedex_player
+= [Player]: That's amazing!\nThanks, Proffessor!\pOh, I almost forgot...\nI have to go to the\lPOK\h1BMON TOWER for a moment...
+
+#org @after_pokedex_prof_3 
+= PROF. ROSE: It's fine, we'll be\nwaiting for you here.
+
+#org @after_pokedex_boy 
+= SELENA: Take your time!
+
+#org @after_pokedex_girl
+= RYAN: Take your time!
+
+#org @FaceLeft
+#raw 0x2
+#raw 0xFE
+
+#org @FaceDown
+#raw 0x0
+#raw 0xFE
+
+#org @FaceRight
+#raw 0x3
+#raw 0xFE
+
+#org @FaceUp
+#raw 0x1
+#raw 0xFE

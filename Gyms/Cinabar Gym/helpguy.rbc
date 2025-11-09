@@ -1,0 +1,10 @@
+#dynamic 0x81869F 
+#org @start 
+lock 
+faceplayer
+msgbox @talk 0x6
+release 
+end 
+
+#org @talk 
+= Hey there, pal!\pThis one has to be your second\nGYM BADGE right?\lI got some sweet informations\lfor you to know!\lYou see, the more powerful a\lGYM LEADER is, the more\lapprentices he has.\lLYRA has just one apprentice,\llucky you!

@@ -1,0 +1,10 @@
+#dynamic 0x800000 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6 
+release 
+end
+
+#org @talk 
+= What in the name of God are the\nwaiters doing?!\lMy soup needs more salt!

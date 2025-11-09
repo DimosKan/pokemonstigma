@@ -1,0 +1,35 @@
+#dynamic 0x800000
+#org @start 
+lock
+faceplayer
+preparemsg @talk1
+waitmsg
+multichoice 0xE 0x0 0x29 0x0
+copyvar 0x8000 0x800D
+compare 0x8000 0x0
+if 0x1 goto @option1
+compare 0x8000 0x1
+if 0x1 goto @option2
+compare 0x8000 0x2
+closeonkeypress
+release 
+end 
+
+#org @option1  
+msgbox @talk2 0x6 
+sound 0x0013
+warp 3 37 0 0xFF 0xFF 
+
+#org @option2 
+msgbox @talk3 0x6 
+sound 0x0013 
+warp 3 40 0 0xFF 0xFF 
+
+#org @talk1
+= Hello! We are the transferring\nPOK\h1BMON TRAINERS from place\lto place with our superspeed ship!\pWhere would you like to go?
+
+#org @talk2 
+= Next station, ROUTE 1!
+
+#org @talk3 
+= Next station, FUCHSIA CITY!

@@ -1,0 +1,15 @@
+'---------------
+#dynamic 0x81177C
+#org @start 
+trainerbattle 0x0 0x00B 0x0 @begin @defeat
+msgbox @after 0x6 
+end 
+
+#org @begin 
+= Arghhhhhh!
+
+#org @defeat
+= The infected trainer fell on his\nknees and he is unable to move.
+
+#org @after 
+= Grrrr...

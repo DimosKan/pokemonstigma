@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x8B 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6
+release 
+end 
+
+#org @begin 
+= [black_fr]This room is surrounded by a\nsacred barrier.\lHow did you get past it?
+
+#org @defeat 
+= Oh I see.\nI forgot to turn the barrier on.
+
+#org @beaten 
+= [black_fr]Oh I see.\nI forgot to turn the barrier on.

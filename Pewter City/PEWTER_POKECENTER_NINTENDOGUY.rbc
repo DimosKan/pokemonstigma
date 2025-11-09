@@ -1,0 +1,22 @@
+#dynamic 0x80296A
+#org @start 
+lock 
+faceplayer 
+checkflag 0x418 
+if 0x1 goto @done 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @done 
+msgbox @talk2 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= I got scared so I called the\nPolice... They are investigating\lthe area!
+
+#org @talk2 
+= The city is so safe now that the\npolice took control of the\lsituation in the museum!

@@ -1,0 +1,12 @@
+#dynamic 0x800000
+
+#org @start
+lock
+faceplayer
+textcolor 0x2
+msgbox @1 0x6
+release
+end
+
+#org @1
+= This space used to have\nsecret powers that could\lheal injured POK\h1BMON.\pIt doesn't work anymore.

@@ -1,0 +1,12 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xA7 0x0 @begin @defeat
+setvar 0x4099 0x1
+release 
+end 
+
+#org @begin 
+= ???: Did those fucking monks send\nyou?
+
+#org @defeat 
+= God has no power among us!

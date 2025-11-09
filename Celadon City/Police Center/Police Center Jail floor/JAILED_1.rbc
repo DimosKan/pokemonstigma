@@ -1,0 +1,84 @@
+#dynamic 0x800000
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+compare PLAYERFACING 0x3 
+if 0x1 goto @left
+compare PLAYERFACING 0x2
+if 0x1 goto @down 
+compare PLAYERFACING 0x1
+if 0x1 goto @up 
+compare PLAYERFACING 0x4
+if 0x1 goto @right 
+
+#org @up 
+applymovement 4 @downmove
+waitmovement 4
+setflag 0x2C6
+hidesprite 4 
+release 
+end 
+
+#org @down
+applymovement 4 @upmove 
+applymovement 0xFF @delayfacedown 
+waitmovement 4
+setflag 0x2C6
+hidesprite 4 
+release 
+end 
+
+
+#org @right
+applymovement 4 @downmove 
+applymovement 0xFF @delayfacedown 
+waitmovement 4
+setflag 0x2C6
+hidesprite 4 
+release 
+end 
+
+
+#org @left 
+applymovement 4 @downmove
+applymovement 0xFF @delayfacedown 
+waitmovement 4
+setflag 0x2C6
+hidesprite 4 
+release 
+end 
+
+#org @delayfacedown
+#raw 0x1C
+#raw 0x1C 
+#raw 0x0 
+#raw 0xFE
+
+#org @downmove 
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#org @upmove
+#raw 0x20
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#org @talk 
+= Hahah!\nAt last I'm free!\lThank you for helping me,\lnow out of my way!

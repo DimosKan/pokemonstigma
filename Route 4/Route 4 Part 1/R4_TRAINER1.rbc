@@ -1,0 +1,17 @@
+#dynamic 0x80593C
+#org @start
+lock 
+trainerbattle 0x0 0x044 0x0 @begin @defeat 
+msgbox @after 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @begin 
+= What the hell do you want? Let me\ntrain!
+
+#org @defeat 
+= No way! My training is a failure?!
+
+#org @after 
+=I hate you!

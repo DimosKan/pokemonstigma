@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x127 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= Are you this passenger that\nwasn't thrown to the sea that\leveryone is talking about...
+
+#org @defeat 
+= I love you!
+
+#org @beaten 
+= I love you!

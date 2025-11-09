@@ -1,0 +1,16 @@
+#dynamic 0x8017EB
+#org @start 
+faceplayer 
+trainerbattle 0x0 0x035 0x0 @begin @defeat
+msgbox @talk 0x6 
+release 
+end 
+
+#org @begin 
+= BURGLAR: Look at all those rocks!
+
+#org @defeat 
+= I really love\nrocks!
+
+#org @talk 
+= BURGLAR: Oh boy!\nAnother rock!

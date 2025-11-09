@@ -1,0 +1,20 @@
+#dynamic 0x801E2F
+#org @start
+lock
+textcolor 0x0 
+applymovement 0xFF @faceright 
+waitmovement 0xFF 
+msgbox @talk 0x6 
+setvar 0x408F 0x1 
+release 
+end 
+
+#org @faceright 
+#raw 0x2
+#raw 0x1C
+#raw 0x1C
+#raw 0x62
+#raw 0xFE
+
+#org @talk 
+= [Player]: M-my bed?\nWait, was it all the dream?

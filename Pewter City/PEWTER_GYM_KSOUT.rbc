@@ -1,0 +1,22 @@
+#dynamic 0x802A6B
+#org @start 
+lock 
+checkflag 0x418
+if 0x1 goto @done 
+msgbox @talk 0x6 
+closeonkeypress 
+applymovement 0xFF @goaway 
+waitmovement 0xFF 
+release
+end 
+
+#org @done 
+release 
+end 
+
+#org @goaway 
+#raw 0x10
+#raw 0xFE 
+
+#org @talk 
+= (How can I even think about\nchallenging the Gym Leader since\lPEWTER CITY is on such a chaos?)

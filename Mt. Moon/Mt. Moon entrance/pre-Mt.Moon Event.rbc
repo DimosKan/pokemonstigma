@@ -1,0 +1,260 @@
+#dynamic 0x801717
+#org @start 
+lock
+textcolor 0x0
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+applymovement 0xFF @faceup
+waitmovement 0xFF
+pause 0x20 
+msgbox @eric1 0x6 
+applymovement 0xFF @surprise 
+waitmovement 0xFF
+showsprite 3 
+clearflag 0x25F 
+applymovement 3 @goeric
+waitmovement 3 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+pause 0x20 
+msgbox @rival1 0x6 
+applymovement 0xFF @surprise
+applymovement 3 @surprise
+clearflag 0x25D 
+showsprite 2 
+playsong 0x12E 0x0  
+applymovement 2 @goselena 
+waitmovement 2 
+msgbox @rival2 0x6
+checkflag 0x252
+if 0x1 goto @elekid
+checkflag 0x254
+if 0x1 goto @magby
+checkflag 0x253 
+if 0x1 goto @eevee
+
+#org @elekid 
+trainerbattle 0x1 0x04D 0x0 @begin @defeat @later
+#org @magby
+trainerbattle 0x1 0x4E 0x0 @begin @defeat @later 
+#org @eevee 
+trainerbattle 0x1 0x4F 0x0 @begin @defeat @later 
+
+#org @later
+playsong 0x12E 0x0 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @eric2 0x6 
+applymovement 0xFF @leaveaside 
+waitmovement 0xFF
+applymovement 3 @enteric 
+waitmovement 3 
+sound 0x0009 
+setflag 0x25F
+hidesprite 3
+applymovement 2 @comerival2
+waitmovement 2 
+msgbox @rival3 0x6
+applymovement 0xFF @discussleft
+waitmovement 0xFF 
+msgbox @hero2 0x6
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @rival4 0x6
+applymovement 2 @entercaverival 
+waitmovement 2
+sound 0x0009
+setflag 0x25D 
+hidesprite 2
+fadesong 0x125 
+msgbox @hero3 0x6  
+setvar 0x4048 0x1  
+release
+end 
+
+#org @girl
+applymovement 0xFF @faceup
+waitmovement 0xFF
+pause 0x20 
+msgbox @eric1 0x6 
+applymovement 0xFF @surprise 
+waitmovement 0xFF
+showsprite 3 
+clearflag 0x25F 
+applymovement 3 @goeric
+waitmovement 3 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero1 0x6
+pause 0x20 
+msgbox @rival5 0x6 
+applymovement 0xFF @surprise
+applymovement 3 @surprise
+playsong 0x12E 0x0
+showsprite 1 
+clearflag 0x25E 
+applymovement 1 @goselena 
+waitmovement 1 
+msgbox @rival6 0x6
+checkflag 0x252 
+if 0x1 goto @elekid2
+checkflag 0x254
+if 0x1 goto @magby2
+checkflag 0x253 
+if 0x1 goto @eevee2
+
+#org @elekid2 
+trainerbattle 0x1 0x050 0x0 @begin @defeat @later2
+#org @magby2
+trainerbattle 0x1 0x051 0x0 @begin @defeat @later2 
+#org @eevee2 
+trainerbattle 0x1 0x052 0x0 @begin @defeat @later2 
+
+#org @later2
+playsong 0x12E 0x0
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @eric2 0x6 
+applymovement 0xFF @leaveaside 
+waitmovement 0xFF
+applymovement 3 @enteric 
+waitmovement 3
+setflag 0x25F
+sound 0x0009 
+hidesprite 3
+applymovement 1 @comerival2
+waitmovement 1 
+msgbox @rival7 0x6
+applymovement 0xFF @discussleft
+waitmovement 0xFF 
+msgbox @hero2 0x6
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @rival8 0x6
+applymovement 1 @entercaverival 
+waitmovement 1
+sound 0x0009
+setflag 0x25E
+hidesprite 1
+fadesong 0x125 
+msgbox @hero3 0x6 
+setvar 0x4048 0x1  
+release
+end 
+
+#org @faceup
+#raw 0x1
+#raw 0xFE
+
+#org @surprise 
+#raw 0x2
+#raw 0x62
+#raw 0xFE
+
+#org @goeric 
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussup
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @goselena
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @leaveaside
+#raw 0x1C
+#raw 0x1C 
+#raw 0x13
+#raw 0x2
+#raw 0xFE
+
+#org @enteric 
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @comerival2
+#raw 0x13 
+#raw 0xFE
+
+#org @entercaverival
+#raw 0x11
+#raw 0xFE
+
+#org @eric1 
+= ERIC: Hey pal, long time no see...
+
+#org @eric2 
+= ERIC: That was amazing, guys!\nEvery time I meet you,\lyou're getting stronger and\lstronger!\lSo, let's enter the cave!
+
+#org @rival1
+= SELENA: Indeed!
+
+#org @rival2 
+= I'm afraid that's true. [player] How\nabout a battle,\lso we get warmed up?
+
+#org @rival3 
+= SELENA: I have a bad feeling\nabout this...\lOh well, see you on the other\lside, [Player]!
+
+#org @rival4 
+= SELENA: ...of the cave... nahh\nnevermind
+
+#org @rival5
+= RYAN: Indeed!
+
+#org @rival6
+= I'm afraid that's true.\n[player], How about a battle,\lso we get warmed up?
+
+#org @rival7
+= RYAN: I have a bad feeling\nabout this...\lOh well, see you on the other\lside, [Player]!
+
+#org @rival8 
+= RYAN: ...of the cave... nahh\nnevermind
+
+#org @hero1
+= [Player]: Oh hi ERIC! Yeah, it's been a\nwhile since all this begun...\lI heard that MT. MOON is full of\lthese infected weirdos.
+
+#org @hero2 
+= [Player]: ...
+
+#org @hero3 
+= (Facepalm)
+
+#org @begin
+= [player]: I will enjoy this battle more\nthan I should!
+
+#org @defeat 
+= Dang it! After so much training\nand yet you can still overpower\lme!
+
+
+
+

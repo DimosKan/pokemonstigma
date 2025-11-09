@@ -1,0 +1,110 @@
+'---------------
+#dynamic 0x800681
+#org @start 
+lock
+textcolor 0x0
+setflag 0x280 
+hidesprite 21 
+applymovement 0xFF @go 
+waitmovement 0xFF
+lockall
+special 0x113
+applymovement 0x7F @movecamera
+waitmovement 0x7F
+sound 0x0012
+setmaptile 0x6 0x1 0x28E 0x1
+setmaptile 0x6 0x2 0x296 0x0
+special 0x8E 
+clearflag 0x26C
+showsprite 1 
+applymovement 1 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 1
+special 0x114
+trainerbattle 0x1 0x14 0x0 @before2 @after2 @later2 
+
+#org @later2 
+msgbox @givebadge 0x6
+fanfare 0x13E
+msgbox @dadadan 0x6 
+waitfanfare 
+msgbox @badgeafter 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+giveitem 0x128 0x1 MSG_OBTAIN
+msgbox @TM 0x6 
+applymovement 1 @surprised 
+waitmovement 1 
+msgbox @badgeafterafter 0x6
+setflag 0x26C
+hidesprite 1
+clearflag 0x280 
+showsprite 21 
+setflag 0x273
+setvar 0x401F 0x1 
+setflag 0x820 
+release 
+end 
+
+#org @movecamera 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @moveback 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @go 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @surprised
+#raw 0x1
+#raw 0x1C
+#raw 0x1C
+#raw 0x62
+#raw 0x0
+#raw 0xFE
+
+#org @gotobattle 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+
+#org @before2
+= ETHAN: Do you have what it takes to\nchallenge a GYM LEADER?\lI wonder...
+
+#org @after2 
+= ETHAN: Yes... Yes, you do!
+
+#org @givebadge
+= ETHAN: Congratulations \v\h01\nYou have won your first BADGE!\lYou have to realise\lthis is but your first step\lto achieve total victory\land become a POK\h1BMON MASTER!\lNow, I shall give you\lthe ADVENTURE BADGE as a proof of\lyour victory over me!
+
+#org @dadadan
+= \v\h01 received the ADVENTURE BADGE!
+
+#org @badgeafter
+= ETHAN: I knew you were\na talented TRAINER.  Your friend\lwas also able to defeat me.\lA difficult task lies ahead,\lI can assure you.\lConsider this as a gift to\lhelp you throughout your journey.
+
+#org @badgeafterafter
+= ETHAN: I almost forgot... A boat is\nwaiting for you at the lower part\lof the city and it will take you\lto CINNABAR ISLAND.\lMy friend LYRA will be waiting\lfor you over there. She may know\lmore about the events that took\lplace in KANTO the last days.
+
+#org @TM
+= When using BULK UP,\nthe user tenses its muscles to\lpower up its body,\lboosting both its ATTACK\land DEFENSE stats.\lIt should be able to defeat any\lopponent.
+

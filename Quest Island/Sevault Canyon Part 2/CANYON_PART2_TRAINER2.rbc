@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x0CB 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release
+end
+
+#org @begin  
+= [red_fr]I have strict orders\nnot to allow anyone to pass\lthrough this room!
+
+#org @defeat 
+= Have it your way kid...
+
+#org @beaten 
+= [red_fr]Have it your way kid...

@@ -1,0 +1,25 @@
+#dynamic 0x8027A5 
+#org @start
+lock 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @nih1 0x6 
+applymovement 3 @discussleft
+waitmovement 3 
+msgbox @nih2 0x6 
+release
+end 
+
+#org @discussright
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @nih1
+= GRUNT: So... were the hell is this\nMuseum?
+
+#org @nih2 
+= GRUNT: Well, it could be that\ngiant-ass building right behind\lus... right?

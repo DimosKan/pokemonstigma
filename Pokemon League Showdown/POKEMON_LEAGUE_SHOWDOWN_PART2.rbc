@@ -1,0 +1,1200 @@
+#dynamic 0x802B5E
+#org @start
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+special 0x113
+textcolor 0x0 
+applymovement 0x7F @movecam
+applymovement 0xFF @moveaside  
+waitmovement 0x7F 
+pause 0x20
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @son1 0x6 
+applymovement 4 @faceright 
+applymovement 5 @faceright 
+waitmovement 0x0 
+msgbox @nem1 0x6 
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @son2 0x6
+applymovement 4 @discussright
+waitmovement 4
+msgbox @nem2 0x6 
+applymovement 4 @faceup 
+applymovement 5 @faceup
+applymovement 7 @faceup
+waitmovement 0x0 
+applymovement 4 @discussup 
+waitmovement 4
+msgbox @nemesispecial 0x6
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric1 0x6 
+applymovement 5 @discussup 
+waitmovement 5
+msgbox @imp1 0x6 
+applymovement 4 @discussup 
+waitmovement 4
+msgbox @nem3 0x6
+applymovement 0x7F @movecamreturn
+waitmovement 0x0 
+special 0x114 
+applymovement 4 @facedown 
+applymovement 5 @facedown 
+applymovement 6 @facedown 
+applymovement 7 @facedown 
+applymovement 2 @enterhero 
+applymovement 0xFF @enterhero 
+msgbox @hero1 0x6 
+msgbox @rival1 0x6 
+pause 0x20 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem4 0x6 
+fadescreen 0x3
+pause 0x20 
+fadescreen 0x2
+msgbox @hero2 0x6 
+msgbox @rival2 0x6 
+applymovement 5 @discussdown 
+waitmovement 5 
+msgbox @impspecial 0x6 
+applymovement 6 @faceup 
+applymovement 4 @discussdown 
+waitmovement 0x0 
+msgbox @nem5 0x6 
+applymovement 4 @faceup 
+applymovement 5 @faceup 
+applymovement 7 @faceup 
+waitmovement 0x0
+playsong 0x157 0x0 
+msgbox @nem6 0x6 
+applymovement 7 @faceleft 
+waitmovement 7 
+msgbox @son3 0x6 
+applymovement 7 @faceup 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem7 0x6
+applymovement 0x7F @movecam2 
+fadescreen 0x3 
+fadescreen 0x2
+msgbox @mis1 0x6 
+applymovement 7 @faceup 
+waitmovement 7 
+msgbox @son4 0x6 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem8 0x6
+sound 0x15
+applymovement 7 @surp 
+waitmovement 7 
+fadescreen 0x3 
+pause 0x20 
+hidesprite 7 
+fadescreen 0x2 
+sound 0x15 
+applymovement 5 @faceright 
+applymovement 5 @surp 
+applymovement 6 @discussup 
+waitmovement 0x0 
+msgbox @eric2 0x6 
+applymovement 5 @discussright 
+waitmovement 5
+msgbox @imp2 0x6 
+applymovement 4 @faceleft 
+waitmovement 4 
+msgbox @nem9 0x6 
+applymovement 4 @faceup 
+waitmovement 4 
+fadescreen 0x3 
+fadescreen 0x2
+msgbox @mis2 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric3 0x6 
+applymovement 4 @facedown
+waitmovement 4 
+msgbox @nem10 0x6 
+applymovement 4 @faceleft 
+applymovement 5 @discussright 
+waitmovement 0x0 
+msgbox @imp3 0x6 
+applymovement 4 @facedown 
+applymovement 5 @facedown 
+applymovement 6 @facedown 
+waitmovement 0x0 
+msgbox @hero3 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem11 0x6 
+applymovement 6 @discussup 
+applymovement 4 @facedown 
+waitmovement 0x0 
+msgbox @ericspecial 0x6 
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @nem12 0x6 
+applymovement 5 @discussright
+applymovement 4 @faceleft 
+waitmovement 0x0 
+msgbox @imp4 0x6 
+applymovement 4 @discussleft 
+waitmovement 4 
+msgbox @nem13 0x6 
+applymovement 6 @discussup 
+applymovement 4 @facedown 
+waitmovement 0x0 
+msgbox @ericspecial2 0x6
+applymovement 4 @facedown 
+waitmovement 4 
+msgbox @rival4 0x6 
+applymovement 8 @faceright 
+applymovement 4 @faceleft 
+applymovement 5 @faceleft 
+applymovement 6 @faceleft 
+waitmovement 0x0 
+msgbox @grunt1 0x6
+applymovement 4 @facedowndelay
+applymovement 5 @facedowndelay
+applymovement 6 @facedowndelay
+applymovement 8 @leavegrunt 
+waitmovement 8 
+msgbox @messagespecial 0x6 
+pause 0x20 
+applymovement 4 @discussdown 
+msgbox @nem14 0x6 
+applymovement 5 @discussright 
+waitmovement 5
+msgbox @imp5 0x6 
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @nem15 0x6 
+applymovement 8 @faceup 
+waitmovement 8 
+msgbox @grunt3 0x6 
+applymovement 8 @turnaround 
+waitmovement 8 
+applymovement 6 @paramerise 
+applymovement 4 @godown 
+waitmovement 0x0 
+msgbox @nem16 0x6 
+applymovement 5 @discussdown 
+msgbox @imp6 0x6 
+applymovement 6 @discussright 
+waitmovement 6 
+msgbox @eric4 0x6 
+fadescreen 0x3 
+hidesprite 8 
+setmaptile 0x6 0x8 0x2D3 0x0 
+setmaptile 0x7 0x5 0x2D3 0x0 
+setmaptile 0x8 0x4 0x2D3 0x0 
+setmaptile 0x2 0x6 0x2D3 0x0 
+setmaptile 0x0 0x1 0x11 0x0 
+setmaptile 0x0 0xC 0x11 0x0 
+setmaptile 0xB 0x6 0x11 0x0 
+setmaptile 0x8 0x8 0x11 0x0 
+setmaptile 0x3 0x4 0x11 0x0 
+setmaptile 0x4 0x5 0x11 0x0 
+setmaptile 0x8 0x8 0x2A9 0x0 
+setmaptile 0x9 0x2 0x2A9 0x0 
+setmaptile 0x6 0x3 0x2A9 0x0 
+setmaptile 0x5 0x5 0x2A9 0x0 
+setmaptile 0x1 0x0 0x2A9 0x0 
+setmaptile 0x7 0x9 0x2A9 0x0
+setmaptile 0x6 0x2 0x2B4 0x0
+setmaptile 0x3 0x6 0x2B4 0x0
+setmaptile 0x6 0x8 0x2B4 0x0
+setmaptile 0x6 0x5 0x2B4 0x0
+special 0x8E
+pause 0x20 
+fadescreen 0x2 
+applymovement 4 @surp
+applymovement 5 @surp
+applymovement 2 @surp
+applymovement 0xFF @surp
+waitmovement 0x0 
+applymovement 5 @discussright 
+waitmovement 5 
+msgbox @imp7 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric5 0x6 
+applymovement 5 @discussright 
+waitmovement 5 
+msgbox @imp8 0x6 
+applymovement 6 @discussup
+waitmovement 6 
+msgbox @eric6 0x6 
+hidesprite 6 
+showsprite 9 
+msgbox @specialmes2 0x6 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem17 0x6 
+applymovement 5 @backoff 
+applymovement 9 @backoff2 
+waitmovement 0x0 
+applymovement 0xff @discussup
+waitmovement 0xFF 
+msgbox @hero4 0x6
+applymovement 2 @discussup
+waitmovement 2 
+msgbox @rival5 0x6
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem18 0x6 
+pause 0x20
+fadescreen 0x3
+setmaptile 0x5 0x3 0x277 0x0 
+special 0x8E
+pause 0x20 
+fadescreen 0x2
+msgbox @mis3 0x6
+pause 0x20 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem19 0x6 
+applymovement 4 @gotoportal 
+waitmovement 4
+sound 0x9  
+hidesprite 4 
+pause 0x30
+msgbox @message 0x6 
+applymovement 9 @gotocenter1 
+applymovement 5 @gotocenter2
+applymovement 0x7F @movecamreturn2 
+waitmovement 0x0 
+special 0x114 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero5 0x6 
+applymovement 9 @discussdown 
+waitmovement 9 
+msgbox @eric7 0x6 
+applymovement 9 @faceup
+applymovement 5 @discussdown 
+waitmovement 0x0 
+msgbox @imp9 0x6 
+applymovement 9 @discussup
+waitmovement 9 
+msgbox @eric8 0x6
+applymovement 9 @facedown 
+applymovement 0xFF @faceright 
+applymovement 2 @discussup 
+waitmovement 0x0 
+msgbox @rival6 0x6 
+applymovement 0xFF @stepright 
+waitmovement 0x0 
+msgbox @hero6 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @rival7 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero7 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @rival8 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero8 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @rival9 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero9 0x6 
+applymovement 0xFF @faceup 
+applymovement 2 @faceup 
+applymovement 9 @discussdown 
+waitmovement 0x0 
+msgbox @eric9 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero10 0x6
+applymovement 9 @discussdown 
+waitmovement 9 
+msgbox @eric10 0x6 
+applymovement 9 @faceright 
+applymovement 6 @discussright 
+waitmovement 0x0
+msgbox @imperiola 0x6
+applymovement 9 @discussright 
+waitmovement 9 
+msgbox @eric11 0x6 
+applymovement 0xFF @discussup 
+applymovement 9 @facedown 
+applymovement 6 @facedown 
+applymovement 2 @faceleft 
+waitmovement 0x0 
+msgbox @hero11 0x6 
+applymovement 2 @surp 
+waitmovement 2 
+msgbox @rival10 0x6 
+applymovement 0xff @discussright 
+waitmovement 0xFF 
+msgbox @hero12 0x6 
+applymovement 2 @discussleft 
+waitmovement 0x0 
+msgbox @rival11 0x6
+applymovement 0xff @discussright 
+waitmovement 0xFF 
+msgbox @hero13 0x6 
+applymovement 2 @discussleft 
+waitmovement 0x0 
+msgbox @rival12 0x6
+applymovement 9 @discussdown 
+applymovement 2 @faceup 
+applymovement 0xFF @faceup 
+waitmovement 0x0 
+msgbox @eric12 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero14 0x6 
+applymovement 9 @discussdown 
+waitmovement 9 
+msgbox @eric13 0x6
+setvar 0x40DF 0x1
+release
+end 
+
+#org @girl
+special 0x113
+textcolor 0x0 
+applymovement 0x7F @movecam
+applymovement 0xFF @moveaside  
+waitmovement 0x7F 
+pause 0x20
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @son1 0x6 
+applymovement 4 @faceright 
+applymovement 5 @faceright 
+waitmovement 0x0 
+msgbox @nem1 0x6 
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @son2 0x6
+applymovement 4 @discussright
+waitmovement 4
+msgbox @nem2 0x6 
+applymovement 4 @faceup 
+applymovement 5 @faceup
+applymovement 7 @faceup
+waitmovement 0x0 
+applymovement 4 @discussup 
+waitmovement 4
+msgbox @nemesispecial 0x6
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric1 0x6 
+applymovement 5 @discussup 
+waitmovement 5
+msgbox @imp1 0x6 
+applymovement 4 @discussup 
+waitmovement 4
+msgbox @nem3 0x6
+applymovement 0x7F @movecamreturn
+waitmovement 0x0 
+special 0x114 
+applymovement 4 @facedown 
+applymovement 5 @facedown 
+applymovement 6 @facedown 
+applymovement 7 @facedown 
+applymovement 1 @enterhero 
+applymovement 0xFF @enterhero 
+msgbox @hero1 0x6 
+msgbox @rivalm1 0x6 
+pause 0x20 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem4 0x6 
+fadescreen 0x3
+pause 0x20 
+fadescreen 0x2
+msgbox @hero2 0x6 
+msgbox @rivalm2 0x6 
+applymovement 5 @discussdown 
+waitmovement 5 
+msgbox @impspecial 0x6 
+applymovement 6 @faceup 
+applymovement 4 @discussdown 
+waitmovement 0x0 
+msgbox @nem5 0x6 
+applymovement 4 @faceup 
+applymovement 5 @faceup 
+applymovement 7 @faceup 
+waitmovement 0x0 
+playsong 0x157 0x0 
+msgbox @nem6 0x6 
+applymovement 7 @faceleft 
+waitmovement 7 
+msgbox @son3 0x6 
+applymovement 7 @faceup 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem7 0x6
+applymovement 0x7F @movecam2 
+fadescreen 0x3 
+fadescreen 0x2
+msgbox @mis1 0x6 
+applymovement 7 @faceup 
+waitmovement 7 
+msgbox @son4 0x6 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem8 0x6
+sound 0x15
+applymovement 7 @surp 
+waitmovement 7 
+fadescreen 0x3
+pause 0x10 
+fadescreen 0x2
+fadescreen 0x3
+pause 0x20 
+fadescreen 0x2
+fadescreen 0x3 
+pause 0x20 
+hidesprite 7 
+fadescreen 0x2 
+sound 0x15 
+applymovement 5 @faceright 
+applymovement 5 @surp 
+applymovement 6 @discussup 
+waitmovement 0x0 
+msgbox @eric2 0x6 
+applymovement 5 @discussright 
+waitmovement 5
+msgbox @imp2 0x6 
+applymovement 4 @faceleft 
+waitmovement 4 
+msgbox @nem9 0x6 
+applymovement 4 @faceup 
+waitmovement 4 
+fadescreen 0x3 
+fadescreen 0x2
+msgbox @mis2 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric3 0x6 
+applymovement 4 @facedown 
+waitmovement 4 
+msgbox @nem10 0x6 
+applymovement 4 @faceleft 
+applymovement 5 @discussright 
+waitmovement 0x0 
+msgbox @imp3 0x6 
+applymovement 4 @facedown 
+applymovement 5 @facedown 
+applymovement 6 @facedown 
+waitmovement 0x0 
+msgbox @hero3 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem11 0x6 
+applymovement 6 @discussup 
+applymovement 4 @facedown 
+waitmovement 0x0 
+msgbox @ericspecial 0x6 
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @nem12 0x6 
+applymovement 5 @discussright
+applymovement 4 @faceleft 
+waitmovement 0x0 
+msgbox @imp4 0x6 
+applymovement 4 @discussleft 
+waitmovement 4 
+msgbox @nem13 0x6 
+applymovement 6 @discussup 
+applymovement 4 @facedown 
+waitmovement 0x0 
+msgbox @ericspecial2 0x6
+applymovement 4 @facedown 
+waitmovement 4 
+msgbox @rivalm4 0x6 
+applymovement 8 @faceright 
+applymovement 4 @faceleft 
+applymovement 5 @faceleft 
+applymovement 6 @faceleft 
+waitmovement 0x0 
+msgbox @grunt1 0x6
+applymovement 4 @facedowndelay
+applymovement 5 @facedowndelay
+applymovement 6 @facedowndelay
+applymovement 8 @leavegrunt 
+waitmovement 8 
+msgbox @messagespecial 0x6 
+pause 0x20 
+applymovement 4 @discussdown 
+msgbox @nem14 0x6 
+applymovement 5 @discussright 
+waitmovement 5
+msgbox @imp5 0x6 
+applymovement 4 @discussdown 
+waitmovement 4
+msgbox @nem15 0x6 
+applymovement 8 @faceup 
+waitmovement 8 
+msgbox @grunt3 0x6 
+applymovement 8 @turnaround 
+waitmovement 8 
+applymovement 6 @paramerise 
+applymovement 4 @godown 
+waitmovement 0x0 
+msgbox @nem16 0x6 
+applymovement 5 @discussdown 
+msgbox @imp6 0x6 
+applymovement 6 @discussright 
+waitmovement 6 
+msgbox @eric4 0x6 
+fadescreen 0x3 
+hidesprite 8 
+setmaptile 0x6 0x8 0x2D3 0x0 
+setmaptile 0x7 0x5 0x2D3 0x0 
+setmaptile 0x8 0x4 0x2D3 0x0 
+setmaptile 0x2 0x6 0x2D3 0x0 
+setmaptile 0x0 0x1 0x11 0x0 
+setmaptile 0x0 0xC 0x11 0x0 
+setmaptile 0xB 0x6 0x11 0x0 
+setmaptile 0x8 0x8 0x11 0x0 
+setmaptile 0x3 0x4 0x11 0x0 
+setmaptile 0x4 0x5 0x11 0x0 
+setmaptile 0x8 0x8 0x2A9 0x0 
+setmaptile 0x9 0x2 0x2A9 0x0 
+setmaptile 0x6 0x3 0x2A9 0x0 
+setmaptile 0x5 0x5 0x2A9 0x0 
+setmaptile 0x1 0x0 0x2A9 0x0 
+setmaptile 0x7 0x9 0x2A9 0x0
+setmaptile 0x6 0x2 0x2B4 0x0
+setmaptile 0x3 0x6 0x2B4 0x0
+setmaptile 0x6 0x8 0x2B4 0x0
+setmaptile 0x6 0x5 0x2B4 0x0
+special 0x8E
+pause 0x20 
+fadescreen 0x2 
+applymovement 4 @surp
+applymovement 5 @surp
+applymovement 1 @surp
+applymovement 0xFF @surp
+waitmovement 0x0 
+applymovement 5 @discussright 
+waitmovement 5 
+msgbox @imp7 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric5 0x6 
+applymovement 5 @discussright 
+waitmovement 5 
+msgbox @imp8 0x6 
+applymovement 6 @discussup
+waitmovement 6 
+msgbox @eric6 0x6 
+hidesprite 6 
+showsprite 9 
+msgbox @specialmes2 0x6 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem17 0x6 
+applymovement 5 @backoff 
+applymovement 9 @backoff2 
+waitmovement 0x0 
+applymovement 0xff @discussup
+waitmovement 0xFF 
+msgbox @hero4 0x6
+applymovement 1 @discussup
+waitmovement 1 
+msgbox @rivalm5 0x6
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem18 0x6 
+pause 0x20
+fadescreen 0x3
+setmaptile 0x5 0x3 0x277 0x0 
+special 0x8E
+pause 0x20 
+fadescreen 0x2
+msgbox @mis3 0x6
+pause 0x20 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem19 0x6 
+applymovement 4 @gotoportal 
+waitmovement 4 
+sound 0x9 
+hidesprite 4 
+pause 0x30
+msgbox @message 0x6 
+applymovement 9 @gotocenter1 
+applymovement 5 @gotocenter2
+applymovement 0x7F @movecamreturn2 
+waitmovement 0x0 
+special 0x114 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero5 0x6 
+applymovement 9 @discussdown 
+waitmovement 9 
+msgbox @eric7 0x6 
+applymovement 9 @faceup 
+applymovement 5 @discussdown 
+waitmovement 0x0 
+msgbox @imp9 0x6 
+applymovement 9 @discussup
+waitmovement 9 
+msgbox @eric8 0x6
+applymovement 9 @facedown 
+applymovement 0xFF @faceright 
+applymovement 1 @discussup 
+waitmovement 0x0 
+msgbox @rivalm6 0x6 
+applymovement 0xFF @stepright 
+waitmovement 0x0 
+msgbox @herom6 0x6 
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @rivalm7 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero7 0x6 
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @rivalm8 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero8 0x6 
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @rivalm9 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero9 0x6 
+applymovement 0xFF @faceup 
+applymovement 1 @faceup 
+applymovement 9 @discussdown 
+waitmovement 0x0 
+msgbox @ericm9 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero10 0x6
+applymovement 9 @discussdown 
+waitmovement 9 
+msgbox @eric10 0x6 
+applymovement 9 @faceright 
+applymovement 6 @discussright 
+waitmovement 0x0
+msgbox @imperiola 0x6
+applymovement 9 @discussright 
+waitmovement 9 
+msgbox @eric11 0x6 
+applymovement 0xFF @discussup 
+applymovement 9 @facedown 
+applymovement 6 @facedown 
+applymovement 1 @faceleft 
+waitmovement 0x0 
+msgbox @hero11 0x6 
+applymovement 1 @surp 
+waitmovement 1 
+msgbox @rivalm10 0x6 
+applymovement 0xff @discussright 
+waitmovement 0xFF 
+msgbox @hero12 0x6 
+applymovement 1 @discussleft 
+waitmovement 0x0 
+msgbox @rivalm11 0x6
+applymovement 0xff @discussright 
+waitmovement 0xFF 
+msgbox @hero13 0x6 
+applymovement 1 @discussleft 
+waitmovement 0x0 
+msgbox @rivalm12 0x6
+applymovement 9 @discussdown 
+applymovement 1 @faceup 
+applymovement 0xFF @faceup 
+waitmovement 0x0 
+msgbox @ericm12 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero14 0x6 
+applymovement 9 @discussdown 
+waitmovement 9 
+msgbox @eric13 0x6 
+setvar 0x40DF 0x1 
+release
+end 
+
+#org @stepleft 
+#raw 0x12
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @stepright 
+#raw 0x13
+#raw 0xFE
+
+#org @gotocenter1 
+#raw 0x13
+#raw 0x13
+#raw 0x10
+#raw 0x0
+#raw 0xFE
+
+#org @gotocenter2 
+#raw 0x13
+#raw 0x10
+#raw 0x0
+#raw 0xFE
+
+#org @gotoportal 
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @backoff 
+#raw 0x4C
+#raw 0x38
+#raw 0x38
+#raw 0x4D
+#raw 0xFE
+
+#org @backoff2 
+#raw 0x4C
+#raw 0x37
+#raw 0x4D
+#raw 0xFE
+
+#org @godown 
+#raw 0x10
+#raw 0xFE
+
+#org @turnaround
+#raw 0x7
+#raw 0x1C
+#raw 0x1C
+#raw 0x6
+#raw 0x1C
+#raw 0x1C
+#raw 0x7
+#raw 0x1C
+#raw 0x1C
+#raw 0x6
+#raw 0x1C
+#raw 0x1C
+#raw 0x1
+#raw 0x65
+#raw 0xFE
+
+#org @facedowndelay 
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x0
+#raw 0xFE
+
+#org @leavegrunt 
+#raw 0x20
+#raw 0x20
+#raw 0x1D
+#raw 0x20
+#raw 0x62
+#raw 0xFE
+
+#org @enterhero 
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0x1E
+#raw 0xFE
+
+#org @moveaside
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C 
+#raw 0x12
+#raw 0x1 
+#raw 0xFE
+
+#org @movecam
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @movecamreturn
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @movecam2 
+#raw 0x12
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @movecamreturn2 
+#raw 0x10
+#raw 0x10
+#raw 0x13
+#raw 0xFE
+
+#org @paramerise 
+#raw 0x12
+#raw 0x3
+#raw 0xFE
+
+#org @son1
+= [red_fr]SONOROUS: Master,\nfor the last time,\lyou have to listen to me!\lIn my opinion, this action will\lprove meaningless,\lyet disastrous!\lWe cannot know the consequenc-
+
+#org @nem1
+= [red_fr]NEMESIS: Will you ever shut that\ngod damned mouth of yours,\lSONOROUS?
+
+#org @son2
+= [red_fr]SONOROUS: But Master!
+
+#org @nem2
+= [red_fr]NEMESIS: Shut up SONOROUS!
+
+#org @eric1
+= [red_fr]ERIC: The day we've all been\nwaiting for... 
+
+#org @imp1
+= [red_fr]IMPERIO: The world we've all been\ndreaming of... 
+
+#org @nem3
+= [red_fr]NEMESIS: Stop being so\nsentimental!\lLet the ceremony begin... 
+
+#org @hero1
+= [Player]: No! Stop!
+
+#org @rival1
+= SELENA: Don't do it!
+
+#org @nem4
+= [red_fr]NEMESIS: Silence!
+
+#org @hero2
+= [Player]: What the? I can't move!
+
+#org @rival2
+= SELENA: What have you done,\nNEMESIS?
+
+#org @impspecial
+= [red_fr]IMPERIO: The power of MISSINGNO\nflows through his veins, this is\ljust a little demonstration of\lwhat he can achieve... 
+
+#org @nem5
+= [red_fr]NEMESIS: Enough with this,\nIMPERIO! We don't have time!\lLet the ritual begin!
+
+#org @nem6
+= [red_fr]NEMESIS: \h5B\h5B\h1D\h1A\h1A\h14\h10\n\h10\h340\h5B\hB25\h53\h54\l\h5B\hB7\hB7\hB7\hEF\hB0\h68
+
+#org @son3
+= [red_fr]SONOROUS: No, don't!
+
+#org @nem7
+= [red_fr]NEMESIS: \h25\h22\h10\h15\h15\h19\h2A\l\h2A\h2D\h34100\h04\h10\h25\h25\l\h25\h53\h54\h0\hC7\h20
+
+#org @mis1
+= [black_fr]Voice: \hB9\h5B\h5B\h68\h68
+
+#org @son4
+= [red_fr]SONOROUS: What? A sacrifice? What\ndoes it mean?!
+
+#org @nem8
+= [red_fr]NEMESIS: Let it be! obtulit\n\h01E\h1E\h25\h25\lSONOROUS!
+
+#org @son5
+= [red_fr]SONOROUS: No! No Master\nplease!
+
+#org @eric2
+= [red_fr]ERIC: !!!
+
+#org @imp2
+= [red_fr]IMPERIO: SONOROUS?! Where did he\ngo? Master, what have you done?!
+
+#org @nem9
+= [red_fr]NEMESIS: Meaningless tributes for\nnothing...  absque omni lasione\lcujuscunque creature vel rei!
+
+#org @mis2
+= [black_fr]Voice: \h25\h53\h54\h0\hC7\h20\h10\l\h14\h2D\h2D
+
+#org @eric3
+= [red_fr]ERIC: More sacrifices?! My Lord,\nI believe that-
+
+#org @nem10
+= [red_fr]NEMESIS: Yes, every living person\nthat has the Scar shall be\lsacrificed to the mighty\lMissing Number!
+
+#org @imp3
+= [red_fr]IMPERIO: What do you mean?! You\nare going to offer us as a\lsacrifice just like that?!
+
+#org @hero3
+= [Player]: This is madness!
+
+#org @nem11
+= [red_fr]NEMESIS: This is the wrath of\nMISSINGNO!
+
+#org @nem12
+= [red_fr]NEMESIS: Hm? Perfect world?\nWho needs a perfect world when you\lcan create total chaos?
+
+#org @imp4
+= [red_fr]IMPERIO: Total chaos?\nWhat's the point of bringing chaos\lto the universe?
+
+#org @nem13
+= [red_fr]NEMESIS: Because this is the true\nnature of power!\lDomination and destruction!
+
+#org @ericspecial2 
+= [red_fr]ERIC: Then why did you create\nTEAM NIHILUS?\lWhy did you went all this far with\lthis even though the only think\lyou want is to create chaos?!
+
+#org @rival4
+= SELENA: So you were using them\nall along?
+
+#org @grunt1 
+= [red_fr]ELITE: Ok, I'm done with\nshit. BB!
+
+#org @nem14
+= [red_fr]NEMESIS: Meaningless,\nyou cannot escape since you are\lmarked with the scar,\lneither your POK\h1BMON!
+
+#org @imp5
+= [red_fr]IMPERIO: You bastard! You monster!
+
+#org @nem15
+= [red_fr]NEMESIS: \hB9\h5B\h5B\h68\h68\h35\h2B\h2B\n\h29\h25
+
+#org @grunt2 
+= [red_fr]ELITE: Arggggg!
+
+#org @grunt3 
+= [red_fr]ELITE: What is happening to my\nbody?!
+
+#org @nem16
+= [red_fr]NEMESIS: Observe!\nLet the summon begin!
+
+#org @imp6
+= [red_fr]IMPERIO: No!
+
+#org @eric4
+= [red_fr]ERIC: Oh no, you won't!
+
+#org @imp7
+= [red_fr]IMPERIO: Why am I still here?
+
+#org @eric5
+= [red_fr]ERIC: That's because...  Arghhh!\nYou don't have the scar anymore!
+
+#org @imp8
+= [red_fr]IMPERIO: Wait, SECTUM? Your arm!
+
+#org @eric6
+= [red_fr]ERIC: That bastard ain't getting\nme...\lArghh! Th... that easily!
+
+#org @nem17
+= [red_fr]NEMESIS: Hehehehe. MWAHAHAHAHAHA!
+
+#org @hero4
+= [Player]: I...  I don't believe it!
+
+#org @rival5
+= SELENA: Stop!
+
+#org @nem18
+= [red_fr]NEMESIS: Et ad locum a justissimo\ntibi deputatum in momento et ictu\loculi abeas; et hinc proripias!
+
+#org @mis3
+= [black_fr]Voice: \h2A\h2D
+
+#org @nem19
+= [red_fr]NEMESIS: Yes, yes my Master!\nLet us bring this world to\lit's demise!
+
+#org @message
+= [black_fr]The immobilize spell has\nworn off.
+
+#org @hero5
+= [Player]: No! He did it!\nHe summoned Missing Number!
+
+#org @eric7
+= [red_fr]ERIC: Damn that bastard!\nHe treated us like a pile of shit!
+
+#org @imp9
+= [red_fr]IMPERIO: Luckily we survived...
+
+#org @eric8
+= [red_fr]ERIC: Yes, but it Arghh...\nSeems that there were made enough\lsacrifices for the Ritual... 
+
+#org @rival6
+= SELENA: We have to hurry! He has\nentered the portal!
+
+#org @hero6
+= [Player]: SELENA, wait!
+
+#org @rival7
+= SELENA: What?!
+
+#org @hero7
+= [Player]: I'm going there alone,\nyou stay back here
+
+#org @rival8
+= SELENA: There is no way!
+
+#org @hero8
+= [Player]: Listen to me!\nNeither of us knows what is about\lto happen to the other side of the\lportal!\lOne has to stay here in case the\lother fails!
+
+#org @rival9
+= SELENA: Well, you have a point\nbut I cannot let you face\lMISSINGNO alone!
+
+#org @hero9
+= [Player]: Shut up and stay here! ...\nI'm sorry for that but you need\lto understand... 
+
+#org @eric9
+= [red_fr]ERIC: He is right,\nwe cannot risk on going all\ltogether through the portal and\lend up being trapped there...\lI'm going with [Player].\lSELENA and IMPERIO,\lyou stay here.\lIf MISSINGNO manages to get\lthough this gate,\lwell...\lbe prepared for anything... 
+
+#org @hero10
+= [Player]: ERIC... 
+
+#org @eric10
+= [red_fr]ERIC: Shut the fuck up faggot!\nWe are not friends or anything!\lWe are just against\lthe same enemy.
+
+#org @imperiola
+= [red_fr]IMPERIO: Our Leader...\nthe one that was teaching us about\lthe creation of an ideal world... 
+
+#org @eric11
+= [red_fr]ERIC: We will have plenty of time\nto talk after we kick that\lmotherfucker's ass!\l[Player], let's go!
+
+#org @hero11
+= [Player]: Ok... we will be back soon...\nI hope... 
+
+#org @rival10
+= SELENA: [Player], wait!
+
+#org @hero12
+= [Player]: What is it?
+
+#org @rival11
+= SELENA: Err...\nN... nothing...\ljust take care, ok?
+
+#org @hero13
+= [Player]: We will be fine, I promise... 
+
+#org @rival12
+= SELENA: Ok... 
+
+#org @eric12
+= [red_fr]ERIC: Don't worry, SELENA.\nHe is a tough-Arghhh!\ltough guy...\lHe will be back for you...\lNow...  shall we go?
+
+#org @hero14
+= [Player]: I believe so!
+
+#org @nemesispecial
+= [red_fr]NEMESIS: ... Here is...\nthe portal... 
+
+#org @ericspecial 
+= [red_fr]ERIC: But... my master,\nwe were supposed to be partners...\lWe were supposed to make a perfect\lworld together!
+
+#org @messagespecial 
+= [black_fr]NIHILUS ELITE's body got stunned.
+
+#org @specialmes2 
+= [black_fr]ERIC cuts off his arm.
+
+#org @eric13 
+= [red_fr]ERIC: We need to get\nprepared, first.\l[player] talk to me when you are\lready to go!
+
+#org @rivalm1
+= RYAN: Don't do it!
+
+#org @rivalm2
+= RYAN: What have you done,\nNEMESIS?
+
+#org @rivalm4
+= RYAN: So you were using them\nall along?
+
+#org @rivalm5
+= RYAN: Stop!
+
+#org @rivalm6
+= RYAN: We have to hurry! He has\nentered the portal!
+
+#org @herom6
+= [Player]: RYAN, wait!
+
+#org @rivalm7
+= RYAN: What?!
+
+#org @rivalm8
+= RYAN: There is no way!
+
+#org @rivalm9
+= RYAN: Well, you have a point\nbut I cannot let you face\lMISSINGNO alone!
+
+#org @rivalm10
+= RYAN: [Player], wait!
+
+#org @rivalm11
+= RYAN: Err...\nN... nothing...\ljust take care, ok?
+
+#org @rivalm12
+= RYAN: Ok... 
+
+#org @ericm9
+= [red_fr]ERIC: He is right,\nwe cannot risk of going all\ltogether through the portal and\lend up being trapped there...\lI'm going with [Player].\lRYAN and IMPERIO,\lyou stay here.\lIf MISSINGNO manages to get\lthough this gate,\lwell...\lbe prepared for anything...
+
+#org @ericm12
+= [red_fr]ERIC: Don't worry, RYAN.\nShe is a tough-Arghhh!\ltough girl...\lShe will be back for you...\lNow...  shall we go?

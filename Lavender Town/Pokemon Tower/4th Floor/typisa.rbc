@@ -1,0 +1,22 @@
+#dynamic 0x800000
+
+#org @start
+lock
+textcolor 0x2
+msgbox @1 0x6
+checkitem 0xD 0x1
+compare 0x800D 0x1
+if 0x4 goto @got
+giveitem 0xD 0x1 MSG_OBTAIN
+goto @got
+
+#org @got
+msgbox @2 0x6
+release
+end
+
+#org @1
+= I guess my poor PONYTA doesn't\nneed this anymore.
+
+#org @2
+= I miss you, PONYTA :(

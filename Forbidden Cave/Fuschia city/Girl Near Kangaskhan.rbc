@@ -1,0 +1,11 @@
+'---------------
+#dynamic 0x800555
+#org @start
+lock 
+faceplayer
+msgbox @talk1 0x6
+release
+end
+
+#org @talk1
+= Hmm...The baby on KANGASKHAN's\npouch.\lI wonder if it is some kind of\lKANGASKHAN's Pre-Evolution or\ljust a baby KANGASKHAN...

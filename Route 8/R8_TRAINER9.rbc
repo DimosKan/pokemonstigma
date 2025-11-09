@@ -1,0 +1,22 @@
+#dynamic 0x84ACFF
+#org @lock 
+trainerbattle 0x1 0xE7 0x0 @begin @defeat @later 
+
+#org @later 
+fadescreen 0x1 
+setflag 0x244 
+hidesprite 9
+pause 0x16 
+fadescreen 0x0
+release 
+end
+
+
+#org @begin
+= [black_fr]GIAAAAARH!!!
+
+#org @defeat 
+= The infected trainer fell on his\nknees and he is unable to move.
+
+#org @defeat 
+= [black_fr]The Ghoul couldn't take the\npressure and collapsed into dust.

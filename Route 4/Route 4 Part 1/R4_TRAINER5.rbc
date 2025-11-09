@@ -1,0 +1,16 @@
+#dynamic 0x80597C
+#org @start
+lock 
+trainerbattle 0x0 0x048 0x0 @begin @defeat
+msgbox @after 0x6 
+release 
+end 
+
+#org @begin 
+= Get the fuck out, I need to pee!
+
+#org @defeat 
+= And now I need to shit…
+
+#org @after 
+= I think I will barf!

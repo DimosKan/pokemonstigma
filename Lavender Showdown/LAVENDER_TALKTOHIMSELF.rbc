@@ -1,0 +1,11 @@
+#dynamic 0x84ACFF
+#org @start 
+lock
+textcolor 0x0
+msgbox @talk 0x6 
+setvar 0x40B3 0x1
+release 
+end 
+
+#org @talk
+= [Player]: Oh no!\nLAVENDER TOWN got infected too!\lMOM! Professor ROSE!\lI have to find them!

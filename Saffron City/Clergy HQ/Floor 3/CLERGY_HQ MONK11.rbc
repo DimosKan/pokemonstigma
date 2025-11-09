@@ -1,0 +1,14 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x93 0x0 @begin @defeat
+msgbox @beaten 0x6 
+
+
+#org @begin 
+= KidWhoIsDefinitelyNotGod spotted!
+
+#org @defeat 
+= This is the devil's doing.
+
+#org @beaten 
+= This is the devil's doing.

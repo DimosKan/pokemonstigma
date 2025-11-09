@@ -1,0 +1,10 @@
+#dynamic 0x80273E
+#org @start 
+lock 
+faceplayer 
+msgbox @policemanos 0x6 
+release 
+end 
+
+#org @policemanos 
+= Could you please fuck off and\nsuffer a miserable death? We are\linvestigating this area!

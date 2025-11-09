@@ -1,0 +1,192 @@
+#dynamic 0x801717 
+#org @start 
+lock
+applymovement 1 @discussleft 
+waitmovement 1
+msgbox @para1 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @dox1 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF
+msgbox @hero1 0x6 
+applymovement 1 @discussleft 
+waitmovement 1
+msgbox @para2 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @dox2 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF
+msgbox @hero2 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @para3 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @dox3 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF
+msgbox @hero3 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @para4 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @dox4 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @para5 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @dox5 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF
+msgbox @hero4 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @para6 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @dox6 0x6  
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @para7 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @dox7 0x6 
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @para8 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+countpokemon
+compare 0x800D 0x1
+if 0x1 goto @ekso 
+trainerbattle 0x1 0x84 0x0 @begin @defeat @later 
+
+#org @later
+applymovement 1 @discussleft 
+waitmovement 1
+msgbox @para9 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @dox9 0x6 
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @para10 0x6 
+applymovement 2 @discussleft 
+waitmovement 2
+msgbox @dox10 0x6 
+warpteleport 1 74 0x1 0xFF 0xFF 
+release 
+end 
+
+#org @ekso
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @parano 0x6 
+applymovement 2 @discussleft
+waitmovement 2 
+msgbox @doxno 0x6 
+applymovement 0xFF @stepleft 
+waitmovement 0xFF 
+release 
+end 
+
+#org @stepleft 
+#raw 0x12 
+#raw 0xFE
+
+#org @faceplayer
+#raw 0x4A
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @parano 
+= PARA: "Oh, you dont have\ntwo or more POK\h1BMON ,\lwe are sorry..."
+
+#org @doxno 
+= DOX: "We will be here waiting\nfor you, don't worry!"
+
+#org @para1
+= PARA: "Well well well.\nLook what we've found!"
+
+#org @dox1
+= DOX: "Looks like a prisoner\nhas been unbound!"
+
+#org @hero1
+= [Player]: Wow. This is\nan unexpecting meeting..
+
+#org @para2
+= PARA: "Indeed."
+
+#org @dox2
+= DOX: "That you had died in that\ncave we believed."
+
+#org @hero2
+= [Player]: Unfortunately for you,\nI managed to escape.\lAnd you will pay for that!
+
+#org @para3
+= PARA: "We are more than positive\non that."
+
+#org @dox3
+= DOX: "Because now,\na new challenge has begun!"
+
+#org @hero3 
+= [Player]: What are you two doing at the\nPolice Department?
+
+#org @para4
+= PARA: "We have been hired to help\nout."
+
+#org @dox4
+= DOX: "And no one gets out!"
+
+#org @para5
+= PARA: "Prepare to lose!"
+
+#org @dox5
+= DOX: "And if you win you will also\nhave to choose."
+
+#org @hero4 
+= [Player]: Oh my God, not again.
+
+#org @para6
+= PARA: "Prepare yourself for the big\nbattle!"
+
+#org @dox6
+= DOX: "And this time we will make\nyou suffer!"
+
+#org @para7 
+= PARA: "We will have you sealed in..."
+
+#org @dox7 
+= DOX: "With heavy locks..."
+
+#org @para8 
+= PARA: "You face the brothers,"
+
+#org @begin  
+= DOX: PARADOX!
+
+#org @para9 
+= PARA: "We must admit,\nthe battle was fun!"
+
+#org @dox9
+= DOX: "But do not think that\nyou are done!"
+
+#org @para10
+= PARA: "You still have to pick\na way out."
+
+#org @dox10
+= DOX: "It is a tough choice,\nno doubt."
+
+#org @defeat 
+= PARA: "Very skillful you became,\nDOX: Since the last time in our\lcave you came."

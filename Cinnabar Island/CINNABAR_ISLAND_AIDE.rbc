@@ -1,0 +1,82 @@
+'---------------
+#org 0x16F67F
+lock
+faceplayer
+call 0x816F70B
+checkflag 0x23B
+if 0x1 goto 0x816F701
+msgbox 0x819D64F MSG_YESNO '"Hi! Remember me?\nI'm one of PROF...."
+compare LASTRESULT 0x0
+if 0x1 goto 0x81A7AD1
+setvar 0x8004 0x0
+special2 LASTRESULT 0xD4
+buffernumber 0x2 0x8006
+call 0x816F70B
+compare 0x8006 0xA
+if 0x0 goto 0x81A7ABD
+msgbox 0x819D74E MSG_KEEPOPEN '"Great! You have caught or owned\n[..."
+checkitemroom 0x157 0x1
+compare LASTRESULT 0x0
+if 0x1 goto 0x81A7AC7
+additem 0x157 0x1
+loadpointer 0x0 0x819D7A1 '"[player] received HM05\nfrom the A..."
+giveitem2 0x157 0x1 0x101
+setflag 0x23B
+msgbox 0x819D7C1 MSG_KEEPOPEN '"HM05 contains the hidden move\nFLA..."
+release
+end
+
+'---------------
+#org 0x16F70B
+buffernumber 0x0 0x5
+bufferitem 0x1 0x157
+return
+
+'---------------
+#org 0x16F701
+msgbox 0x819D7C1 MSG_KEEPOPEN '"HM05 contains the hidden move\nFLA..."
+release
+end
+
+'---------------
+#org 0x1A7AD1
+msgbox 0x81A5909 MSG_KEEPOPEN '"[.]Oh. I see.\pWhen you get [buffe..."
+release
+end
+
+'---------------
+#org 0x1A7ABD
+msgbox 0x81A58A7 MSG_KEEPOPEN '"Let's see[.]\nUh-oh! You have caug..."
+release
+end
+
+'---------------
+#org 0x1A7AC7
+msgbox 0x81A594D MSG_KEEPOPEN '"Oh! I see you don't have any\nroom..."
+release
+end
+
+
+'---------
+' Strings
+'---------
+#org 0x19D64F
+= Hello [Player]! I finally managed to\ncatch up to you!\lI am PROF. ROSE'S AIDE!\lI am here to evaluate your\lPOK\h1BDEX progression.\lIf you have caught\lat least 5 kinds of different\lPOK\h1BMON,\lI am told to give you something\luseful!
+
+#org 0x19D74E
+= OMG! You have caught 5 kinds of\nPOK\h1BEMON!\lYou seem to be a promising\lyoung TRAINER.\lPlease, take this,\lit will help you throughout your\ljourney.
+
+#org 0x19D7A1
+= [player] received HM05\nfrom the AIDE.
+
+#org 0x19D7C1
+= HM05 contains the hidden move\nFLASH.\pFLASH lights up even the darkest\nof caves and dungeons.
+
+#org 0x1A5909
+= [.]Oh. I see.\pWhen you get [buffer1] kinds of POKÈMON,\ncome back for the [buffer2].
+
+#org 0x1A58A7
+= Let's see[.]\nUh-oh! You have caught only\l[buffer3] kinds of POK\h1BEMON!\pYou need [buffer1] kinds\nif you want the [buffer2].
+
+#org 0x1A594D
+= Oh! I see you don't have any\nroom for the [buffer2].

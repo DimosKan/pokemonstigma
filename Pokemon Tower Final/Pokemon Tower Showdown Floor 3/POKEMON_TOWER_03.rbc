@@ -1,0 +1,31 @@
+#dynamic 0x80A4AA 
+#org @start
+textcolor 0x0  
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2
+msgbox @ba1 0x6 
+applymovement 0xFF @discussleft
+waitmovement 0xFF
+msgbox @hero1 0x6 
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2
+msgbox @ba2 0x6
+warp 3 53 0x1 0xFF 0xFF
+end 
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+
+#org @ba1
+= [black_fr]BURIED ALIVE: I'm trapped...\nand it is cold down here...
+
+#org @hero1
+= [Player]: Don't worry,\nit will be hot enough for you once\lyou burn in hell!
+
+#org @ba2
+= [black_fr]BURIED ALIVE: How touching...
+

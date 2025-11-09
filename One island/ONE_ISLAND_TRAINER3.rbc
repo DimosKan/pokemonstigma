@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xB9 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release
+end
+
+#org @begin 
+= [red_fr]So, you think you can stop SECTUM?\nNo one can!
+
+#org @defeat 
+= Feel free to continue, you are\ngoing to die anyway...
+
+#org @beaten 
+= [red_fr]Feel free to continue, you are\ngoing to die anyway...

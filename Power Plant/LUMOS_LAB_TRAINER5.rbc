@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x1F0 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release 
+end
+
+#org @begin 
+= I got a VOLTORB!
+
+#org @defeat 
+= But it exploded on my face!
+
+#org @beaten 
+= I am done with all\nthese explosions!

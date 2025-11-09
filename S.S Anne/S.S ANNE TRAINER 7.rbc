@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x11F 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= I heard that a kid is defeating\nmy co-workers one by one!
+
+#org @defeat 
+= But they are not even my\nco-workers,\lI barely know the guys...
+
+#org @beaten 
+= But they are not even my\nco-workers,\lI barely know the guys...

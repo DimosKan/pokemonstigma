@@ -1,0 +1,229 @@
+'---------------
+#dynamic 0x80A754
+#org @start
+lock
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+applymovement 0xFF @movehero
+waitmovement 0xFF
+applymovement 1 @moverep
+waitmovement 1
+msgbox @talkrep 0x6
+closeonkeypress
+applymovement 3 @moverival
+waitmovement 3 
+msgbox @talkrival 0x6
+closeonkeypress
+applymovement 1 @moverep
+waitmovement 1 
+msgbox @talkrep2 0x6
+closeonkeypress
+applymovement 3 @moverival
+waitmovement 3 
+msgbox @talkrival2 0x6
+closeonkeypress
+applymovement 1 @moverep
+waitmovement 1 
+msgbox @talkrep3 0x6
+closeonkeypress
+applymovement 0xFF @moverival
+waitmovement 0xFF 
+msgbox @talkhero 0x6
+closeonkeypress
+applymovement 3 @moverival2
+waitmovement 3
+msgbox @talkrival3 0x6
+closeonkeypress
+applymovement 3 @moverival3
+waitmovement 3
+trainerbattle 0x1 0x010 0x0 @begin @defeat @later
+
+
+#org @later
+applymovement 1 @moverep
+waitmovement 1 
+msgbox @talkrep4 0x6
+closeonkeypress
+applymovement 1 @moverep
+waitmovement 1 
+msgbox @talkcam 0x6
+closeonkeypress
+applymovement 1 @moverep
+waitmovement 1 
+msgbox @talkrep5 0x6
+closeonkeypress
+applymovement 1 @leaverep
+applymovement 2 @leaverep
+waitmovement 0x0 
+setflag 0x267
+hidesprite 1
+hidesprite 2
+applymovement 3 @moverival2
+waitmovement 3
+msgbox @talkrival4 0x6
+closeonkeypress
+applymovement 3 @leaverep
+waitmovement 3 
+setflag 0x25D 
+hidesprite 3
+setflag 0x266 
+setvar 0x401A 0x1
+release 
+end
+
+#org @girl 
+applymovement 0xFF @movehero
+waitmovement 0xFF
+applymovement 1 @moverep
+waitmovement 1
+msgbox @talkrep 0x6
+closeonkeypress
+applymovement 4 @moverival
+waitmovement 4 
+msgbox @talkrival5 0x6
+closeonkeypress
+applymovement 1 @moverep
+waitmovement 1 
+msgbox @talkrep2 0x6
+closeonkeypress
+applymovement 4 @moverival
+waitmovement 4 
+msgbox @talkrival6 0x6
+closeonkeypress
+applymovement 1 @moverep
+waitmovement 1 
+msgbox @talkrep3 0x6
+closeonkeypress
+applymovement 0xFF @moverival
+waitmovement 0xFF 
+msgbox @talkhero 0x6
+closeonkeypress
+applymovement 4 @moverival2
+waitmovement 4
+msgbox @talkrival7 0x6
+closeonkeypress
+applymovement 4 @moverival3
+waitmovement 4
+trainerbattle 0x1 0x010 0x0 @begin @defeat @later1
+
+
+#org @later1
+applymovement 1 @moverep
+waitmovement 1 
+msgbox @talkrep4 0x6
+closeonkeypress
+applymovement 2 @moverep
+waitmovement 2 
+msgbox @talkcam 0x6
+closeonkeypress
+applymovement 1 @moverep
+waitmovement 1 
+msgbox @talkrep5 0x6
+closeonkeypress
+applymovement 1 @leaverep
+applymovement 2 @leaverep
+waitmovement 0x0 
+setflag 0x267
+hidesprite 1
+hidesprite 2
+applymovement 4 @moverival2
+waitmovement 4
+msgbox @talkrival8 0x6
+closeonkeypress
+applymovement 4 @leaverep
+waitmovement 4
+setflag 0x25E
+hidesprite 4
+setvar 0x401A 0x1
+setflag 0x266
+release 
+end
+
+#org @movehero
+#raw 0x0 
+#raw 0xFE
+
+#org @moverival
+#raw 0x21
+#raw 0xFE
+
+#org @moverival2
+#raw 0x3 
+#raw 0xFE
+
+#org @moverival3
+#raw 0x0
+#raw 0xFE
+
+#org @moverep
+#raw 0x22
+#raw 0xFE
+
+#org @leaverep
+#raw 0x0
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @talkrep
+= NEWS REPORTER: What do you think\nabout the events on ROUTE 12?
+
+#org @talkrep2
+= NEWS REPORTER: Were you attacked by\nany of these creatures?
+
+#org @talkrep3
+= NEWS REPORTER: Did anyone try\nanything funny on you?
+
+#org @talkrep4
+= NEWS REPORTER: JEFFREY, did you\nrecord this?
+
+#org @talkrep5
+= NEWS REPORTER: Great!\nAfter this battle\lI don't think we can\ldo anything more in this place.\lYou kids, if you want,\lyou can follow us to FUCHSIA CITY.
+
+#org @talkcam
+= JEFFREY: Absolutely!
+
+#org @talkhero
+= [PLAYER]: That escalated quickly!
+
+#org @talkrival
+= SELENA: Goshhhh, I don't believe\nthis is happening to me.
+
+#org @talkrival2
+= SELENA: Yes, I did. Can I leave\nnow?
+
+#org @talkrival3
+= SELENA: Hell no! Gosh,\n[PLAYER] do something,\lthese two are pervs!
+
+#org @talkrival4
+= SELENA: Let's follow them [PLAYER]!
+
+#org @talkrival5
+= RYAN: Goshhhh, I don't believe\nthis is happening to me.
+
+#org @talkrival6
+= RYAN: Yes, I did. Can I leave\nnow?
+
+#org @talkrival7
+= RYAN: Hell no! Gosh,\n[PLAYER] do something,\lthese two are pervs!
+
+#org @talkrival8
+= RYAN: Let's follow them [PLAYER]!
+
+#org @begin
+= NEWS REPORTER: Let's see what you\nworth!
+
+#org @defeat
+= NEWS REPORTER: That was amazing!

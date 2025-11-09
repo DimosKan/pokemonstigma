@@ -1,0 +1,26 @@
+#dynamic 0x800000
+
+#org @start
+lock
+faceplayer
+textcolor 0x2
+msgbox @question 0x5
+compare 0x800D 0x1
+if 0x1 goto @answer
+msgbox @no 0x6
+release
+end
+
+#org @question
+= Do you believe in ghosts?
+
+#org @answer
+msgbox @yes 0x6
+release
+end
+
+#org @yes
+= Really?\nSo there are believers.
+
+#org @no
+= Hahaha, I guess not.\pThat white hand on your shoulder[.]\nI'm just imagining it.

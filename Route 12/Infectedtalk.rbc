@@ -1,0 +1,8 @@
+#dynamic 0x80B414 
+#org @start 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= The infected trainer fell on his\nknees and he is unable to move

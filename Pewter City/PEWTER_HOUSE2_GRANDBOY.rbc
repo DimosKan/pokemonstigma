@@ -1,0 +1,11 @@
+#dynamic 0x802D2F
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= And everybody was Kung Fu\nFightiiiing!

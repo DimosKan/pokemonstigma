@@ -1,0 +1,46 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x1 0x13 0x0 @begin @defeat @later
+
+#org @later 
+checkflag 0x456 
+if 0x1 goto @done 
+applymovement 0xff @faceup 
+waitmovement 0xFF
+msgbox @talkthief 0x6 
+closeonkeypress 
+msgbox @talkhero 0x6 
+closeonkeypress 
+msgbox @talkthief2 0x6 
+setflag 0x456
+release 
+end 
+
+#org @done 
+msgbox @beaten 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE 
+
+#org @talkthief
+= You may have defeated us... And\nyou have your balls still on!\lAre you going after that masked\lguy who left Bill's house about a\lminute ago?
+
+#org @talkhero 
+= [Player]: WHAT?!
+
+#org @talkthief2
+= BALLS!
+
+#org @begin 
+= As you can see I am the last one\nof pervert robbers.\lI am supposed to say something\lepicly special...\lspecially epic...\lI guess... BALLS!
+
+#org @defeat 
+= Retreat, retreat!
+
+#org @beaten 
+= Retreat, retreat!

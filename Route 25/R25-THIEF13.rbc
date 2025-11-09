@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x75 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Pervert robber no 13 on duty!
+
+#org @defeat 
+= Retreat, retreat!
+
+#org @beaten 
+= Retreat, retreat!

@@ -1,0 +1,90 @@
+#dynamic 0x803262 
+#org @start 
+lock
+textcolor 0x0 
+faceplayer 
+checkflag 0x2E1
+if 0x1 goto @done
+compare PLAYERFACING 0x3
+if 0x1 goto @left
+compare PLAYERFACING 0x2 
+if 0x1 goto @down 
+compare PLAYERFACING 0x4
+if 0x1 goto @right 
+
+#org @left 
+applymovement 0xFF @discussleft
+waitmovement 0xFF  
+msgbox @hero1 0x6
+applymovement 3 @discussright
+waitmovement 3   
+msgbox @ma1 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+setflag 0x2E1
+release 
+end 
+
+
+#org @right 
+applymovement 0xFF @discussright 
+waitmovement 0xFF  
+msgbox @hero1 0x6
+applymovement 3 @discussleft 
+waitmovement 3   
+msgbox @ma1 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+setflag 0x2E1 
+release 
+end 
+
+#org @down 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF  
+msgbox @hero1 0x6
+applymovement 3 @discussup 
+waitmovement 3   
+msgbox @ma1 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+setflag 0x2E1
+release 
+end 
+
+#org @done 
+msgbox @talk 0x6 
+release 
+end 
+
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @hero1 
+= [Player]: I'm...\nI'm so sorry...\lI did everything I could...
+
+#org @ma1 
+= MAYOR: No, you shouldn't...\nListen, forget about that and\lhurry to the harbor.\lMy daughter, HILDA is trying to\lstop their Commander from reaching\ltheir next destination.\lGo save her, please...\lI won't take it if she gets\lhurt...
+
+#org @hero2 
+= [Player]: I will do\neverything I can, sir
+
+#org @talk 
+= MAYOR: Please save my HILDA!

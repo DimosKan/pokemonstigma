@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x133 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release 
+end 
+
+#org @begin 
+= Some weird guys were passing by\ntalking about balls...\lOnly if they knew I have four\lof those!
+
+#org @defeat 
+= Hahah!\nMy balls are out of this world!
+
+#org @beaten 
+= Hahah!\nMy balls are out of this world!

@@ -1,0 +1,11 @@
+#dynamic 0x8059AC 
+#org @start 
+lock 
+faceplayer
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= I... bearely survived... the\ninfected... in Mt.Moon. I hope\lthey didn't infect me too...

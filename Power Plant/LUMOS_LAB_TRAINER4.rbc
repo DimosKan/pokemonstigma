@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x1EF 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release 
+end
+
+#org @begin 
+= Hey! I remember you!\nYou are the kid with the balls!
+
+#org @defeat 
+= Give them to me!
+
+#org @beaten 
+= Oh hell! My balls!

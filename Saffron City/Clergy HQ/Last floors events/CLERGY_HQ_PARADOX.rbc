@@ -1,0 +1,264 @@
+#dynamic 0x801717 
+#org @lock 
+lock
+textcolor 0x0 
+playsong 0x13B 0x0 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para1 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox1 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para2 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox2 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para3 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox3 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para4 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero3 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para5 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox5 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero4 0x6
+applymovement 1 @discussright 
+waitmovement 1 
+countpokemon
+compare 0x800D 0x1
+if 0x1 goto @ekso 
+msgbox @para6 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox6 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para7 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox7 0x6 
+applymovement 1 @discussright 
+applymovement 2 @discussright 
+waitmovement 0x0 
+trainerbattle 0x1 0x0A0 0x0 @paradox @defeat @later 
+
+#org @later
+playsong 0x13B 0x0  
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para8 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox8 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para9 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox9 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para10 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox10 0x6 
+applymovement 3 @comemonk
+waitmovement 3 
+applymovement 0xff @faceright 
+msgbox @monk 0x6 
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para11 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox11 0x6 
+applymovement 3 @leavemonk 
+applymovement 0xFF @faceleft 
+waitmovement 0x0 
+msgbox @hero5 0x6
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @para12 0x6 
+applymovement 2 @discussright 
+waitmovement 2 
+msgbox @dox12 0x6
+fadesong 0x112 
+warp 1 73 0x1 0xFF 0xFF
+
+#org @ekso
+applymovement 1 @discussright 
+waitmovement 1 
+msgbox @parano 0x6 
+applymovement 2 @discussright
+waitmovement 2 
+msgbox @doxno 0x6 
+applymovement 0xFF @stepright 
+waitmovement 0xFF
+fadesong 0x112  
+release 
+end 
+
+#org @downfix 
+#raw 0x13
+#raw 0x11
+#raw 0x2
+#raw 0xFE 
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @comemonk 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x2
+#raw 0xFE
+
+#org @leavemonk 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @stepright 
+#raw 0x13
+#raw 0xFE
+
+#org @parano 
+= PARA: "Oh, you dont have\ntwo or more POK\h1BMON ,\lwe are sorry..."
+
+#org @doxno 
+= DOX: We will be here waiting\nfor you, don't worry!
+
+#org @hero1 
+= [Player]: ... Are you fucking kidding\nme?!
+
+#org @para1 
+= PARA: "Ohmmmm...\nHere we meet again..."
+
+#org @dox1 
+= DOX: "Ohmmmm...\nAnd we are here to protect\lUncle Ben..."
+
+#org @hero2 
+= [Player]: What?
+
+#org @para2
+= PARA: What?
+
+#org @dox2
+= DOX: "I say what what in the..."
+
+#org @para3 
+= PARA: DOX!
+
+#org @dox3 
+= DOX: "Anyway... Looks like\nwe found our little fox!"
+
+#org @para4
+= PARA: "And for the third time,\nwe'll try to get you in the box!"
+
+#org @hero3 
+= [Player]: "For God's sake!\nWhat are you two doing here?!"
+
+#org @para5 
+= PARA: "Well, the super-market was\npretty near."
+
+#org @dox5 
+= DOX: "And you never thought\nwe would appear!"
+
+#org @hero4 
+= [Player]: ...
+
+#org @para6
+= PARA: "Now the third challenge\nwill begin!"
+
+#org @dox6
+= DOX: "You will forever stay here\nwithin!"
+
+#org @para7 
+= PARA: "Fuck the grammar!"
+
+#org @dox7 
+= DOX: "Fuck the words!"
+
+#org @paradox 
+= PARA , DOX: You face the brothers,\nPARADOX!
+
+#org @para8 
+= PARA: "Oh the pain, oh the madness."
+
+#org @dox8 
+= DOX: "Oh the misery, the sadness."
+
+#org @para9 
+= PARA: "Looks like we blasted into\noblivion three times in a row."
+
+#org @dox9 
+= DOX: "Wait, isn't the oblivion\nroom next on the go?"
+
+#org @para10 
+= PARA: "You shouldn't have said\nthat, it's a secret!"
+
+#org @dox10 
+= DOX: "Fuck this shit,\nlet's play some cricket!"
+
+#org @monk 
+= [black_fr]MONK: You mean holy shit? Hehe.
+
+#org @para11 
+= PARA: What?
+ 
+#org @dox11 
+= DOX: What?
+
+#org @hero5
+= [Player]: I say what what in the...
+
+#org @para12 
+= PARA: "That's it, we're done!"
+
+#org @dox12 
+= DOX: "Explanation none."
+
+#org @defeat 
+= PARA: This is the fate,\pDOX: That we reached before.\pPARA: What new adventure,\pDOX: Lies in store.

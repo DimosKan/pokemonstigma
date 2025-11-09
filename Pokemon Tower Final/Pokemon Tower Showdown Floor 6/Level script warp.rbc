@@ -1,0 +1,13 @@
+#dynamic 0x80A4AA 
+#org @start 
+lock
+msgbox @talk 0x6 
+setvar 0x6090 0x1 
+warp 0x7 0x5 0xFF 0x9 0xA
+release 
+end 
+
+
+
+#org @talk 
+= [Player]... can you forefeel my\nloneliness?

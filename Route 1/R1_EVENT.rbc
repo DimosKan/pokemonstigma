@@ -1,0 +1,89 @@
+#dynamic 0x800000
+#org @start
+lock
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+pause 0x60 
+msgbox @rival1 0x6
+closeonkeypress
+applymovement 2 @faceplayer 
+applymovement 0xFF @faceleft 
+waitmovement 0xFF 
+msgbox @rival2 0x6
+applymovement 0xFF @delayup
+applymovement 2 @leaverival 
+waitmovement 2
+setflag 0x27C
+hidesprite 2
+setvar 0x4033 0x1
+release 
+end 
+
+#org @girl
+pause 0x60 
+msgbox @rival3 0x6
+closeonkeypress
+applymovement 1 @faceplayer 
+applymovement 0xFF @faceleft 
+waitmovement 0xFF 
+msgbox @rival4 0x6 
+applymovement 0xFF @delayup
+applymovement 1 @leaverival 
+waitmovement 1
+hidesprite 1
+setflag 0x27B
+setvar 0x4033 0x1 
+release 
+end 
+
+#org @faceleft 
+#raw 0x2 
+#raw 0xFE
+
+#org @faceplayer 
+#raw 0x4A
+#raw 0xFE
+
+#org @leaverival 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @delayup 
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1
+#raw 0xFE
+
+#org @rival1 
+= SELENA: Hmmm, so it's true that\nPALLET TOWN had been destroyed\lfrom an earthquake.\pSuch a shame...
+
+#org @rival2 
+= SELENA: Anyway,\n I am going to VIRIDIAN GYM.\lSee you later, [Player]!
+
+#org @rival3 
+= RYAN: Hmmm, so it's true that\nPALLET TOWN had been destroyed\lfrom an earthquake.\pSuch a shame...
+
+#org @rival4 
+= RYAN: Anyway,\n I am going to VIRIDIAN GYM.\lSee you later, [Player]!
+
+
+
+
+

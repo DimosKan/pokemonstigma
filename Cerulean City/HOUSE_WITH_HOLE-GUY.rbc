@@ -1,0 +1,10 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+faceplayer 
+msgbox @guy 0x6 
+release 
+end 
+
+#org @guy 
+= Those miserable ROCKETS!\pLook what they've done to my\nhouse!\pThey stole a TM for teaching\nPOKÈMON how to DIG holes... Before sixteen years...

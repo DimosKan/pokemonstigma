@@ -1,0 +1,1599 @@
+#dynamic 0x802B5E
+#org @start
+textcolor 0x0 
+checkflag 0x2FF 
+if 0x1 goto @done 
+applymovement 0xFF @gotolumos 
+waitmovement 0xFF
+sound 0x15
+applymovement 0xFF @surp 
+waitmovement 0xFF 
+pause 0x20
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum1 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum2 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum3 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero3 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum4 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum5 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero5 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum6 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero6 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum7 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero7 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum8 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero8 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum9 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero9 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum10 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero10 0x6 
+
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum11 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero11 0x6 
+applymovement 3 @discussdown 
+waitmovement 3
+trainerbattle 0x1 0x2DF 0x0 @lum12 @defeat @later 
+
+#org @later 
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum13 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero12 0x6 
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum14 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero13 0x6 
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum15 0x6 
+fadesong 0x157 
+showsprite 9 
+applymovement 9 @cometoroom
+applymovement 0xFF @facedown
+applymovement 3 @facedown 
+waitmovement 9
+applymovement 0xFF @faceleft 
+applymovement 3 @faceleft 
+msgbox @nih1 0x6
+showsprite 4 
+showsprite 5 
+showsprite 6
+showsprite 7
+special 0x113
+applymovement 0x7F @movecam1
+applymovement 4 @comenemesis 
+applymovement 5 @comenemesis 
+applymovement 6 @comenemesis 
+applymovement 7 @comenemesis
+applymovement 3 @facedown 
+applymovement 0xFF @facedown 
+waitmovement 0x0 
+msgbox @nem1 0x6 
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @lum16 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @imp0 0x6 
+applymovement 4 @facedown 
+waitmovement 4 
+msgbox @nem2 0x6 
+applymovement 4 @faceup 
+applymovement 0xFF @faceup 
+waitmovement 0x0 
+msgbox @hero14 0x6
+applymovement 0xFF @facedown 
+applymovement 5 @discussup 
+waitmovement 0x0 
+msgbox @eric1 0x6 
+applymovement 0xFF @faceup 
+applymovement 3 @discussdown 
+waitmovement 0x0 
+msgbox @lum17 0x6 
+applymovement 4 @discussup 
+applymovement 0xFF @facedown 
+waitmovement 0x0 
+msgbox @nem3 0x6
+applymovement 0xFF @faceup 
+applymovement 3 @discussdown 
+waitmovement 0x0 
+msgbox @lum18 0x6 
+applymovement 0xFF @facedown 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem4 0x6 
+applymovement 0xFF @faceup 
+applymovement 3 @discussdown 
+waitmovement 0x0 
+msgbox @lum19 0x6 
+applymovement 0xFF @facedown 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @imp1 0x6
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero15 0x6 
+applymovement 7 @discussup 
+waitmovement 7 
+msgbox @son1 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem5 0x6
+applymovement 7 @discussup 
+waitmovement 7 
+msgbox @son2 0x6 
+sound 0x15
+applymovement 4 @surp 
+waitmovement 4
+msgbox @nem6 0x6
+applymovement 4 @faceup 
+applymovement 5 @faceup
+applymovement 6 @faceup
+applymovement 3 @discussdown
+applymovement 0xFF @faceup
+waitmovement 0x0
+msgbox @lum20 0x6 
+applymovement 0xFF @facedown 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem7 0x6 
+applymovement 4 @nemgotolu
+applymovement 3 @faceright
+applymovement 0xFF @facenemesis
+waitmovement 0x0 
+applymovement 5 @goup 
+applymovement 6 @goup 
+applymovement 0xFF @facedown 
+waitmovement 0x0 
+msgbox @imp2 0x6 
+applymovement 3 @discussdown 
+applymovement 0xFF @faceup 
+waitmovement 0x0 
+msgbox @lum21 0x6 
+special 0x0
+sound 0x1 
+pause 0x20 
+applymovement 3 @discussdown 
+waitmovement 0x0 
+msgbox @lum22 0x6
+pause 0x20 
+applymovement 3 @readytobattle 
+applymovement 0xFF @stepdown 
+waitmovement 0x0 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric2 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero16 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric3 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+msgbox @imp3 0x6
+pause 0x20 
+msgbox @rival1 0x6 
+showsprite 2 
+playsong 0x12E
+applymovement 2 @comerival
+waitmovement 2 
+applymovement 5 @facedown
+waitmovement 5
+msgbox @eric4 0x6 
+applymovement 5 @faceup 
+waitmovement 5
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero17 0x6 
+applymovement 2 @faceright 
+waitmovement 2 
+fadesong 0x157 
+msgbox @rival2 0x6 
+applymovement 6 @discussup 
+applymovement 2 @facedown 
+applymovement 0xFF @facedown 
+waitmovement 0x0 
+msgbox @imp4 0x6 
+applymovement 0xFF @movetobattle 
+waitmovement 0xFF 
+msgbox @rival3 0x6 
+trainerbattle 0x1 0x2E6 0x0 @eric5 @defeat2 @later2 
+
+#org @later2
+playsong 0x157 0x0 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @herospecial 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric6 0x6 
+pause 0x30 
+sound 0xE 
+applymovement 3 @defeatedlumos
+applymovement 0xFF @no 
+applymovement 2 @no 
+waitmovement 0x0 
+pause 0x30 
+msgbox @hero18 0x6 
+applymovement 4 @discussleft 
+waitmovement 4 
+msgbox @nem8 0x6 
+msgbox @lum24 0x6 
+applymovement 4 @discussleft 
+waitmovement 4 
+msgbox @nem9 0x6 
+applymovement 3 @discussright
+waitmovement 3
+msgbox @lum25 0x6 
+applymovement 4 @discussleft 
+waitmovement 4 
+msgbox @nem10 0x6 
+applymovement 3 @discussright
+waitmovement 3
+msgbox @lum26 0x6
+applymovement 4 @discussleft
+waitmovement 4  
+msgbox @nem11 0x6 
+applymovement 4 @nemgotohall
+waitmovement 4 
+applymovement 0xFF @gotonem
+waitmovement 0xFF 
+applymovement 4 @facedown 
+waitmovement 4 
+msgbox @hero19 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem12 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero20 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem13 0x6 
+applymovement 7 @gosono
+applymovement 0xFF @facedown
+waitmovement 0x0 
+msgbox @son3 0x6 
+applymovement 4 @discussdown 
+applymovement 0xFF @faceup
+waitmovement 4 
+msgbox @nem14 0x6 
+applymovement 7 @discussup
+applymovement 0xFF @facedown
+waitmovement 0x0 
+msgbox @son4 0x6 
+applymovement 4 @discussdown 
+applymovement 0xFF @faceup
+waitmovement 4 
+msgbox @nem15 0x6 
+special 0x114
+trainerbattle 0x1 0x0FC 0x0 @hero21 @defeat3 @later3 
+
+#org @later3 
+playsong 0x157 0x0 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero22 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem16 0x6
+special 0x113
+applymovement 0x7F @movecamreturn
+waitmovement 0x7F
+setvar 0x8004 0x2
+setvar 0x8005 0x2
+setvar 0x8006 0xA
+setvar 0x8007 0x3
+special 0x136
+sound 0x23 
+fadescreen 0x3
+pause 0x16
+setmaptile 0x6 0x2 0x296 0x0 
+setmaptile 0x6 0x1 0x3F2 0x1 
+special 0x8E
+fadescreen 0x2
+applymovement 0x7F @movecam
+waitmovement 0x0
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem17 0x6
+fadescreen 0x1
+showsprite 8 
+showsprite 10
+showsprite 11 
+fadescreen 0x0
+applymovement 2 @shit1
+applymovement 0xFF @shit2 
+applymovement 8 @discussleft
+applymovement 11 @discussleft 
+applymovement 10 @discussright 
+applymovement 9 @discussright 
+applymovement 8 @perik1
+applymovement 11 @perik1
+applymovement 9 @perik2 
+applymovement 10 @perik2 
+waitmovement 0x0
+applymovement 2 @discussleft 
+waitmovement 2 
+msgbox @rival4 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @lum27 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero24 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem18 0x6 
+applymovement 2 @discussup
+waitmovement 2
+fadescreen 0x1 
+hidesprite 4 
+hidesprite 5 
+hidesprite 6 
+hidesprite 7
+fadescreen 0x0 
+pause 0x30  
+msgbox @rival5 0x6 
+applymovement 9 @discussright 
+waitmovement 9 
+msgbox @nih3 0x6 
+applymovement 10 @discussright 
+waitmovement 10 
+msgbox @nih4 0x6 
+applymovement 2 @faceup 
+waitmovement 2 
+msgbox @rival6 0x6 
+applymovement 3 @facedown 
+waitmovement 3 
+msgbox @lum28 0x6 
+applymovement 9 @discussright 
+waitmovement 9 
+msgbox @nih5 0x6
+fadesong 0x12?
+showsprite 15 
+special 0x113
+applymovement 0x7F @movecam 
+waitmovement 0x7F
+applymovement 15 @comehilda
+applymovement 0x7F @movecamreturn
+applymovement 0xFF @facedown 
+applymovement 8 @quest 
+applymovement 9 @quest 
+applymovement 10 @quest 
+applymovement 11 @quest 
+applymovement 2 @quest 
+waitmovement 0x0 
+applymovement 15 @discussup 
+waitmovement 15
+msgbox @hil1 0x6 
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival7 0x6 
+pause 0x15
+showsprite 16 
+showsprite 12 
+showsprite 17 
+showsprite 13 
+showsprite 12 
+showsprite 18
+showsprite 14 
+msgbox @ethan1 0x6
+applymovement 0x7F @movecam 
+waitmovement 0x0 
+sound 0x15
+applymovement 8 @lel
+applymovement 9 @lel 
+applymovement 10 @lel 
+applymovement 11 @lel 
+applymovement 2 @lel 
+applymovement 0xFF @lel 
+waitmovement 0x0
+applymovement 0x7F @movecamreturn
+applymovement 16 @comegyms 
+applymovement 12 @comegyms 
+applymovement 17 @comegyms 
+applymovement 13 @comegyms 
+applymovement 12 @comegyms 
+applymovement 18 @comegyms
+applymovement 14 @comegyms
+waitmovement 0x0 
+special 0x114 
+pause 0x20 
+applymovement 16 @movecrystal 
+applymovement 18 @moveruby 
+applymovement 13 @movegreen
+applymovement 17 @movediamond
+applymovement 12 @movethan
+applymovement 14 @movesapphire
+waitmovement 0x0 
+applymovement 12 @discussup 
+waitmovement 12 
+msgbox @ethan2 0x6 
+special 0x114
+applymovement 14 @discussleft
+waitmovement 14 
+msgbox @may1 0x6 
+applymovement 0xFF @discussright
+waitmovement 0xFF 
+msgbox @hero25 0x6 
+applymovement 14 @faceup
+waitmovement 14 
+applymovement 10 @discussleft
+waitmovement 10 
+msgbox @nih7 0x6 
+applymovement 14 @discussup
+waitmovement 14 
+msgbox @may2 0x6 
+applymovement 10 @discussdown
+waitmovement 10 
+msgbox @nih8 0x6 
+applymovement 16 @discussright 
+waitmovement 16 
+msgbox @lyra1 0x6 
+applymovement 17 @discussup 
+waitmovement 17 
+msgbox @lucas1 0x6 
+applymovement 18 @goup
+applymovement 2 @faceleft  
+waitmovement 18
+msgbox @brendan1 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero26 0x6
+applymovement 2 @facenemesis 
+msgbox @hilda2 0x6
+sound 0x1 
+special 0x0 
+pause 0x25 
+applymovement 15 @discussup 
+waitmovement 15 
+msgbox @hildaheal 0x6 
+applymovement 2 @discussup 
+waitmovement 2 
+msgbox @rival8 0x6 
+applymovement 15 @goasidehilda
+applymovement 12 @goasidethan 
+waitmovement 15 
+applymovement 2 @gotoherorival 
+waitmovement 2 
+applymovement 2 @procceed 
+applymovement 0xFF @procceed 
+waitmovement 0x0 
+special 0x114  
+setflag 0x25D 
+setflag 0x25E
+setflag 0x25F 
+setflag 0x193 
+setflag 0x194
+setflag 0xD5
+warp 1 80 0 0xFF 0xFF
+end
+
+
+#org @girl 
+msgbox @impm3 0x6
+pause 0x20 
+playsong 0x12E
+msgbox @rivalm1 0x6 
+showsprite 1 
+applymovement 1 @comerival
+waitmovement 1 
+applymovement 5 @facedown
+waitmovement 5
+msgbox @eric4 0x6 
+applymovement 5 @faceup 
+waitmovement 5
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @herom17 0x6 
+applymovement 1 @faceright 
+waitmovement 1 
+fadesong 0x157 
+msgbox @rivalm2 0x6 
+applymovement 6 @discussup 
+applymovement 1 @facedown 
+applymovement 0xFF @facedown 
+waitmovement 0x0 
+msgbox @imp4 0x6 
+applymovement 0xFF @movetobattle 
+waitmovement 0xFF 
+msgbox @rivalm3 0x6 
+trainerbattle 0x1 0x2E6 0x0 @eric5 @defeat2 @later4
+
+#org @later4
+playsong 0x157 0x0 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @herospecial 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric6 0x6 
+pause 0x30 
+sound 0xE 
+applymovement 3 @defeatedlumos
+applymovement 0xFF @no 
+applymovement 1 @no 
+waitmovement 0x0 
+pause 0x30 
+msgbox @herom18 0x6 
+applymovement 4 @discussleft 
+waitmovement 4 
+msgbox @nem8 0x6 
+msgbox @lum24 0x6 
+applymovement 4 @discussleft 
+waitmovement 4 
+msgbox @nem9 0x6 
+applymovement 3 @discussright
+waitmovement 3
+msgbox @lum25 0x6 
+applymovement 4 @discussleft 
+waitmovement 4 
+msgbox @nem10 0x6 
+applymovement 3 @discussright
+waitmovement 3
+msgbox @lum26 0x6
+applymovement 4 @discussleft
+waitmovement 4  
+msgbox @nem11 0x6 
+applymovement 4 @nemgotohall
+waitmovement 4 
+applymovement 0xFF @gotonem
+waitmovement 0xFF 
+applymovement 4 @facedown 
+waitmovement 4 
+msgbox @hero19 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem12 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero20 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem13 0x6 
+applymovement 7 @gosono
+applymovement 0xFF @facedown
+waitmovement 0x0 
+msgbox @sonm3 0x6 
+applymovement 4 @discussdown 
+applymovement 0xFF @faceup
+waitmovement 4 
+msgbox @nem14 0x6 
+applymovement 7 @discussup
+applymovement 0xFF @facedown
+waitmovement 0x0 
+msgbox @son4 0x6 
+applymovement 4 @discussdown 
+applymovement 0xFF @faceup
+waitmovement 4 
+msgbox @nem15 0x6 
+special 0x114
+trainerbattle 0x1 0x0FC 0x0 @hero21 @defeat3 @later5
+
+#org @later5 
+playsong 0x157 0x0 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero22 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem16 0x6
+special 0x113
+applymovement 0x7F @movecamreturn
+waitmovement 0x7F
+setvar 0x8004 0x2
+setvar 0x8005 0x2
+setvar 0x8006 0xA
+setvar 0x8007 0x3
+special 0x136
+sound 0x23 
+fadescreen 0x3
+pause 0x16
+setmaptile 0x6 0x2 0x296 0x0 
+setmaptile 0x6 0x1 0x3F2 0x1 
+special 0x8E
+fadescreen 0x2
+applymovement 0x7F @movecam
+waitmovement 0x0
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem17 0x6
+fadescreen 0x1
+showsprite 8 
+showsprite 10
+showsprite 11 
+fadescreen 0x0
+applymovement 1 @shit1
+applymovement 0xFF @shit2 
+applymovement 8 @discussleft
+applymovement 11 @discussleft 
+applymovement 10 @discussright 
+applymovement 9 @discussright 
+applymovement 8 @perik1
+applymovement 11 @perik1
+applymovement 9 @perik2 
+applymovement 10 @perik2 
+waitmovement 0x0
+applymovement 1 @discussleft 
+waitmovement 1 
+msgbox @rivalm4 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @lum27 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero24 0x6 
+applymovement 4 @discussdown 
+waitmovement 4 
+msgbox @nem18 0x6 
+applymovement 1 @discussup
+waitmovement 1 
+fadescreen 0x1 
+hidesprite 4 
+hidesprite 5 
+hidesprite 6 
+hidesprite 7
+fadescreen 0x0 
+pause 0x30  
+msgbox @rivalm5 0x6 
+applymovement 9 @discussright 
+waitmovement 9 
+msgbox @nih3 0x6 
+applymovement 10 @discussright 
+waitmovement 10 
+msgbox @nih4 0x6 
+applymovement 1 @faceup 
+waitmovement 1 
+msgbox @rivalm6 0x6 
+applymovement 3 @facedown 
+waitmovement 3 
+msgbox @lum28 0x6 
+applymovement 9 @discussright 
+waitmovement 9 
+msgbox @nih5 0x6
+showsprite 15 
+special 0x113
+fadesong 0x12E
+applymovement 0x7F @movecam 
+waitmovement 0x7F
+applymovement 15 @comehilda
+applymovement 0x7F @movecamreturn
+applymovement 0xFF @facedown 
+applymovement 8 @quest 
+applymovement 9 @quest 
+applymovement 10 @quest 
+applymovement 11 @quest 
+applymovement 1 @quest 
+waitmovement 0x0 
+applymovement 15 @discussup 
+waitmovement 15
+msgbox @hil1 0x6 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rivalm7 0x6 
+pause 0x15
+showsprite 16 
+showsprite 12 
+showsprite 17 
+showsprite 13 
+showsprite 12 
+showsprite 18
+showsprite 14 
+msgbox @ethan1 0x6
+applymovement 0x7F @movecam 
+waitmovement 0x0 
+sound 0x15
+applymovement 8 @lel
+applymovement 9 @lel 
+applymovement 10 @lel 
+applymovement 11 @lel 
+applymovement 1 @lel 
+applymovement 0xFF @lel 
+waitmovement 0x0
+applymovement 0x7F @movecamreturn
+applymovement 16 @comegyms 
+applymovement 12 @comegyms 
+applymovement 17 @comegyms 
+applymovement 13 @comegyms 
+applymovement 12 @comegyms 
+applymovement 18 @comegyms
+applymovement 14 @comegyms
+waitmovement 0x0 
+special 0x114 
+pause 0x20 
+applymovement 16 @movecrystal 
+applymovement 18 @moveruby 
+applymovement 13 @movegreen
+applymovement 17 @movediamond
+applymovement 12 @movethan
+applymovement 14 @movesapphire
+waitmovement 0x0 
+applymovement 12 @discussup 
+waitmovement 12 
+msgbox @ethan2 0x6 
+special 0x114
+applymovement 14 @discussleft
+waitmovement 14 
+msgbox @may1 0x6 
+applymovement 0xFF @discussright
+waitmovement 0xFF 
+msgbox @hero25 0x6 
+applymovement 14 @faceup
+waitmovement 14 
+applymovement 10 @discussleft
+waitmovement 10 
+msgbox @nih7 0x6 
+applymovement 14 @discussup
+waitmovement 14 
+msgbox @may2 0x6 
+applymovement 10 @discussdown
+waitmovement 10 
+msgbox @nih8 0x6 
+applymovement 16 @discussright 
+waitmovement 16 
+msgbox @lyra1 0x6 
+applymovement 17 @discussup 
+waitmovement 17 
+msgbox @lucas1 0x6 
+applymovement 18 @goup
+applymovement 1 @faceleft  
+waitmovement 18
+msgbox @brendanm1 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero26 0x6
+applymovement 1 @facenemesis 
+msgbox @hilda2 0x6
+sound 0x1 
+special 0x0 
+pause 0x25 
+applymovement 15 @discussup 
+waitmovement 15 
+msgbox @hildaheal 0x6 
+applymovement 1 @discussup 
+waitmovement 1 
+msgbox @rivalm8 0x6 
+applymovement 15 @goasidehilda
+applymovement 12 @goasidethan 
+waitmovement 15 
+applymovement 1 @gotoherorival 
+waitmovement 1 
+applymovement 1 @procceed 
+applymovement 0xFF @procceed 
+waitmovement 0x0 
+special 0x114
+setflag 0x25D 
+setflag 0x25E
+setflag 0x25F 
+setflag 0x193 
+setflag 0x194 
+setflag 0xD5
+warp 0x1 0x60 0x0 0xFF 0xFF
+end
+
+#org @goasidethan
+#raw 0x10
+#raw 0x1
+#raw 0xFE
+
+#org @quest 
+#raw 0x0
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x4A
+#raw 0x63
+#raw 0xFE
+
+#org @comenemesis
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @cometoroom 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x12
+#raw 0x11
+#raw 0x11
+#raw 0x3
+#raw 0xFE
+
+#org @procceed 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @gotoherorival 
+#raw 0x13
+#raw 0x11
+#raw 0xFE
+
+#org @goasidehilda 
+#raw 0x13
+#raw 0x2
+#raw 0xFE
+
+#org @cometoherohilda 
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @moveruby 
+#raw 0x12
+#raw 0x12
+#raw 0x11
+#raw 0xFE
+
+#org @movesapphire 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @movegreen 
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @movecrystal
+#raw 0x12
+#raw 0x12
+#raw 0x11 
+#raw 0x11 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x3
+#raw 0xFE
+
+#org @comegyms 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @lel 
+#raw 0x0
+#raw 0x62
+#raw 0xFE
+
+#org @comehilda
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @movediamond 
+#raw 0x13
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @perik1 
+#raw 0x1F
+#raw 0x1F
+#raw 0xFE
+
+#org @perik2 
+#raw 0x20
+#raw 0xFE
+
+#org @movethan 
+#raw 0x11
+#raw 0xFE
+
+#org @shit1
+#raw 0x65
+#raw 0x3
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x2
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0xFE
+
+#org @shit2 
+#raw 0x65
+#raw 0x2
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0xFE
+
+#org @gosono
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @gotonem 
+#raw 0x1F
+#raw 0x1E
+#raw 0x1E
+#raw 0xFE
+
+#org @nemgotohall
+#raw 0x12
+#raw 0x11
+#raw 0xFE
+
+#org @no 
+#raw 0x1
+#raw 0x62
+#raw 0xFE
+
+#org @defeatedlumos 
+#raw 0x4C
+#raw 0x12
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0xB
+#raw 0x4D
+#raw 0xFE
+
+#org @movetobattle 
+#raw 0x13
+#raw 0x0 
+#raw 0xFE
+
+#org @comerival 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x12
+#raw 0x12
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x13
+#raw 0x0
+#raw 0xFE
+
+#org @nemgotolu
+#raw 0x13
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x2
+#raw 0xFE
+
+#org @readytobattle 
+#raw 0x12
+#raw 0x3
+#raw 0xFE
+
+#org @goup 
+#raw 0x11
+#raw 0xFE
+
+#org @facenemesis 
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x3
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1
+#raw 0xFE
+
+#org @stepdown
+#raw 0x10
+#raw 0xFE
+
+#org @gotolumos 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @movecam 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @movecambomb
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @movecamreturn
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @movecam1
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @lum1
+= LUMOS: I see, [Player],\nyou've made it all this far...
+
+#org @hero1
+= [Player]: LUMOS?! Don't tell me...\nDon't tell me you are...\lKANTO's LEAGUE CHAMPION?!
+
+#org @lum2
+= LUMOS: The one and only!\nPleased to meet you\lfellow challenger!
+
+#org @hero2
+= [Player]: But... why?\nWhy didn't you tell me earlier?
+
+#org @lum3
+= LUMOS: Because it wasn't the\nright moment.\lYou had to be ready...
+
+#org @hero3
+= [Player]: Ready for what?!\nAnd what's with all these riddles?\lAnswer me!
+
+#org @lum4
+= LUMOS: Ready for what is about to\nhappen...\lListen to me, [Player],\lyou've grown much stronger since\lwe met in LAVENDER TOWN...\lbut the real challenge is about to\lbegin...
+
+#org @hero4
+= [Player]: What do you mean?\nTEAM NIHILUS doesn't have all the\lUNOWN in order to complete\ltheir ceremony!\lTheir plan has failed!
+
+#org @lum5
+= LUMOS: Yes...\nI thought so too...\lbut it seems that they are going\lfor their last resort...
+
+#org @hero5
+= [Player]: What do you mean?\nIs there a way to summon MISSINGNO\lwithout the scripture\lof the UNOWN?
+
+#org @lum6
+= LUMOS: Probably there is...\nBut we have other things to take\lcare of first...\lDo you want to know\lwhy I kept on insisting you\lgather all the GYM BADGES and\lenter the POK\h1BMON LEAGUE,\leven though our world was about to\lbe destroyed?
+
+#org @hero6
+= [Player]: I think it's about damn time!
+
+#org @lum7
+= LUMOS: Because of that room over\nthere... Do you know what that is?
+
+#org @hero7
+= [Player]: I believe so...\nIt's the HALL OF FAME,\lthe place where all\lPOK\h1BMON LEAGUE CHAMPIONS' names\lare being kept and admired for\lall eternity.
+
+#org @lum8
+= LUMOS: Exactly, the place where\nyour name will be written after\lwe battle...\lexcept it won't...\lat least if TEAM NIHILUS enters\lthe room before you do...
+
+#org @hero8
+= [Player]: Why is that? What's so\nspecial about that room?
+
+#org @lum9
+= LUMOS: I won't judge you if you\ndon't believe me,\lbut the HALL OF FAME is not only\la memorable place,\lIt is also a portal.
+
+#org @hero9
+= [Player]: What do you mean\n''a portal''?
+
+#org @lum10
+= LUMOS: A gate,\na connection to alternative\ldimensions.\lIf you enter it, you may reach\lother universes, such as\lGIRATINA's Distortion World. The\lscriptures say that you can even\lreach the world of the dead...
+
+#org @hero10
+= [Player]: And what has TEAM NIHILUS \nto do with this port-oh...
+
+#org @lum11
+= LUMOS: That's right...\nsince you managed to destroy\lBURIED ALIVE...\lthe only connection\lthey had with MISSINGNO,\lthey are after another way... The\lprotection of this portal is a\lduty passed from Champion to\lChampion...\land now It has come to me to\lprotect it...\lBut if someone manages to get\lthrough the ELITE FOUR and\lchallenges me,\lI have to accept.
+
+#org @hero11
+= [Player]: That's why you need me to\nprotect the gate, because if you\llose to TEAM NIHILUS Leader's\lchallenge,\lyou won't be able to do so!
+
+#org @lum12
+= LUMOS: Correct.\nAnd the only way you can enter the\lHALL OF FAME is by defeating me in\la battle!\lWe don't have much time, hit me\lwith your best shot right now!
+
+#org @lum13
+= LUMOS: Thank you, you gave a\nhonorable battle.\lI have never been challenged by\lsuch a skilled trainer!
+
+#org @hero12
+= [Player]: So, you were the one that\nhad gotten HO-OH...\lThat's how you managed to appear\lsuddenly and save us at the most\lcrucial moments!
+
+#org @lum14
+= LUMOS: Indeed. HO-OH has been\nand always will be a huge help.\lBut we don't have time\lfor chatting.
+
+#org @hero13
+= [Player]: What do you mean?
+
+#org @lum15
+= LUMOS: They are here.
+
+#org @nih1
+= [red_fr]Attention mortals!\nOur Master, Your Savior has\larrived!\lObey his majesty!
+
+#org @nem1 
+= [red_fr]???: Long time no see, brother...
+
+#org @lum16
+= LUMOS: Nice to see you here,\nNEMESIS.
+
+#org @imp0
+= [red_fr]IMPERIO: How dare you speak to\nOur Lord in that arrogant way!
+
+#org @nem2 
+= [red_fr]NEMESIS: Let him be, my dear\nIMPERIO...
+
+#org @hero14
+= [Player]: Brother? W..Wait,\ntheir leader is...\lyour brother?!
+
+#org @eric1 
+= [red_fr]ERIC: Silence!\nWho do you think\lyou are to insult his majesty!
+
+#org @lum17
+= LUMOS: Yes, we are twin brothers.\nBut that's as far our history\lgoes...
+
+#org @nem3 
+= [red_fr]NEMESIS: How touching...\nYes, indeed we are brothers.\lBut I'm far more superior than\lthis pitiful Champion...
+
+#org @lum18
+= LUMOS: How touching indeed.\nCalling me pitiful because I\lrefused to participate in the\lsummon of an unstoppable creature\lthat could easily eliminate our\luniverse...
+
+#org @nem4 
+= [red_fr]NEMESIS: And now we are getting\nto the main topic. MISSINGNO.
+
+#org @lum19
+= LUMOS: So, you are that selfish\nto even think that you can\lcontrol Missing Number's power\lall by yourself?
+
+#org @imp1
+= [red_fr]IMPERIO: He won't be by himself!\nWe will all control It's energy\lwith the power of the Scar!
+
+#org @hero15
+= [Player]: But you can't! Since I have\nthe last UNOWN, you cannot cast\lthe spell!
+
+#org @son1 
+= [red_fr]SONOROUS: Master, he is right!\nPlease, you have to listen to me.\lThe situation is very delicate\lto make hasty moves!
+
+#org @nem5
+= [red_fr]NEMESIS: Hasty moves?\nI don't think the realization of a\lproject that I've been setting up\lfor decades is a hasty move...
+
+#org @son2
+= [red_fr]SONOROUS: It is when it is not\nexecuted properly!\lI have been studying the scripture\lof the UNOWN for years and I\lknow for sure that we cannot\lachieve our goal by casting an\lincomplete spell!\lIt will definitely be an\limmature move that could turn\ldisastrous not only for our plans\lbut for the whole world!
+
+#org @nem6
+= [red_fr]NEMESIS: Immature move?\nYou know what is immature?\lThe fact that all three of my\lcommanders possessing three\lpowerful legendaries were totally\ldominated by two ten year old\lchildren is immature...\lThe fact that the only man\lwho could achieve communication\lwith MISSINGNO has turned into\ldust, alongside with the\lPOK\h1BMON TOWER itself is\limmature...\lThe fact that our precious virus\loriginated from an alternate\ldimension is now being cured by\lsome second-class scientists is\limmature!\lThe only thing we should be\lworried about at the moment is\lyour stupidity, your inability and\lyour tendency to make things\leven worse!\lThere is no time to waste,\lI WILL summon the Legendary\lMissing Number\lright here, right now!
+
+#org @lum20
+= LUMOS: I'm afraid I cannot allow\nthis to happen!\lYou have to get past me in order\lto reach the HALL OF FAME!
+
+#org @nem7
+= [red_fr]NEMESIS: I was just about to say\nthat, brother!
+
+#org @imp2
+= [red_fr]IMPERIO: And while our Master is\ntaking care of the old man,\lit is time to have some fun time\lwith that brat!
+
+#org @lum21
+= LUMOS: [Player]! Quick! Here is some\nsacred ash from HO-OH!
+
+#org @lum22
+= LUMOS: Take care of the\ncommanders!
+
+#org @eric2
+= [red_fr]ERIC: Oh boo-hoo...\nThe two best friends are about to\lbattle again for the shake of the\lworld's fate.\lOh the humanity!
+
+#org @hero16
+= [Player]: Stop being a jerk, ERIC!\nYou know that you are not strong\lenough to destroy the world and\lrecreate it!
+
+#org @eric3
+= [red_fr]ERIC: Well... you know what?\nMaybe you are right, pal.\lMaybe I am not strong enough.\lMaybe I am just a coward that\lcan't even kill a little girl...\lBut why do you even care for what\lI will do after we summon\lMISSINGNO?\lYou won't live long\lenough to observe it anyway!
+
+#org @imp3
+= [red_fr]IMPERIO: That old man cannot save\nyou right now!\lAnd I can't see that little bitch\laround either...
+
+#org @rival1
+= SELENA: Who did you call a bitch,\nbitch?!
+
+#org @eric4
+= [red_fr]ERIC: Jinxed it...
+
+#org @hero17
+= [Player]: SELENA!
+
+#org @rival2
+= SELENA: Hi [Player]! Sorry I'm late\nbut I had to face a RATTATA boy,\la depressed Italian criminal\lmastermind,\ltwo weird bald guys and a creepy\lold man to get here...\lOh, hey,\llong time no see, you too!
+
+#org @imp4
+= [red_fr]IMPERIO: Oh well, what can you\ndo,\lseems like we are saving some\llittle bit of a time by beating\lboth of you at once!
+
+#org @rival3
+= SELENA: You wish!
+
+#org @eric5
+= [red_fr]ERIC: Then bring it on!
+
+#org @defeat2 
+= No! How dare you ridiculate us in\nfront of our Master's eyes!
+
+#org @eric6
+= [red_fr]ERIC: Shut up, brat!
+
+#org @lum23
+= LUMOS: Argghh!
+
+#org @hero18
+= [Player], SELENA: LUMOS!
+
+#org @nem8
+= [red_fr]NEMESIS: That was all?\nI was hoping it would last a bit\llonger...\lI am so disappointed...
+
+#org @lum24
+= LUMOS: You... you...
+
+#org @nem9
+= [red_fr]NEMESIS: Is that moaning I hear?\nOr the acceptance of your defeat?
+
+#org @lum25
+= LUMOS: You won't achieve\nanything! You won't be able to\lsummon it!
+
+#org @nem10
+= [red_fr]NEMESIS: Maybe that's the case,\nbut we won't know unless we try,\lright?
+
+#org @lum26
+= LUMOS: No, NO!
+
+#org @nem11
+= [red_fr]NEMESIS: I welcome myself to the\nHALL OF FAME.\lHistory is about to be made!
+
+#org @hero19
+= [Player]: Stop right there, NEMESIS!
+
+#org @nem12
+= [red_fr]NEMESIS: Oh, and who you might\nbe?\lOh... I remember now...\lYou are that kid that I crushed on\lPOK\h1BMON TOWER...\lHow arrogant of you getting in my\lway again...
+
+#org @hero20
+= [Player]: You are crazy!\nYou are willing to cast a false\lspell just of pure curiosity?\lThe consequences may be severe!
+
+#org @nem13
+= [red_fr]NEMESIS: I am more than confident\nthat a bunch of missing words\lwon't hurt the overall spell...
+
+#org @son3
+= [red_fr]SONOROUS: Master, he is right!
+
+#org @nem14
+= [red_fr]NEMESIS: Shut up, SONOROUS!\nOr are you willing to die with the\lrest of the others?
+
+#org @son4
+= [red_fr]SONOROUS: Sorry...
+
+#org @nem15
+= [red_fr]NEMESIS: Anyway,\nsince right now you are blocking\lmy path to immortality,\lI think I have to knock some sense\lout of you!
+
+#org @hero21
+= [Player]: I was about to say the same\nthing about you! So bring it on!
+
+#org @hero22
+= [Player]: Drop it, tough guy!\nYou cannot proceed to the\lHALL OF FAME without POK\h1BMON!
+
+#org @nem16
+= [red_fr]NEMESIS: Oh, really? How cute...\nSquad A, Detonate!
+
+#org @hero23
+= [Player]: What?!
+
+#org @nem17
+= [red_fr]NEMESIS: Squad B, Get them!
+
+#org @nih2 
+= [red_fr]ELITE: Yes sir!
+
+#org @rival4
+= SELENA: What the?!
+
+#org @rivalm4
+= RYAN: What the?!
+
+#org @lum27
+= LUMOS: Teleporters...
+
+#org @hero24
+= [Player]: Let us go!
+
+#org @nem18
+= [red_fr]NEMESIS: Now...\nif you don't mind me,\lI have a new world to create.\lSee you later...
+
+#org @rival5
+= [black_fr]SELENA tries to reach his \nPOK\h1Bballs!
+
+#org @nih3
+= [red_fr]ELITE: Stop moving!
+
+#org @nih4
+= [red_fr]ELITE: Or else...\nthis good sir dies...
+
+#org @rival6
+= SELENA: LUMOS, no!\nHe is too weak to protect himself!
+
+#org @lum28
+= LUMOS: Don't worry about me!\nNEMESIS is about to cast the\lspell!
+
+#org @nih5
+= [red_fr]ELITE: Hah! That's right, and\nyou can't do anything about it!
+
+#org @nih6
+= [red_fr]ELITE: Arghhh!
+
+#org @hil1 
+= HILDA: Are we late for the party?
+
+#org @rival7
+= SELENA: HILDA!
+
+#org @ethan1 
+= ???: And not only her...
+
+#org @ethan2 
+= ETHAN: Are you ok guys?
+
+#org @may1 
+= MAY: Sorry we are late, but there\nwas a RATTATA boy, a depressed\litalian criminal mastermi-
+
+#org @hero25
+= [Player]: Ok, I get it...
+
+#org @nih7
+= [red_fr]ELITE: No! The GYM LEADERS!\nWhat are they doing here?!
+
+#org @may2
+= MAY: Saving the day, faggot!
+
+#org @nih8
+= [red_fr]ELITE: It can't be! Six, Four,\nTwo, get them!
+
+#org @lyra1 
+= LYRA: Really now? Ok then,\nlet the fun begin!
+
+#org @lucas1
+= LUCAS: Indeed. It is time to kick\nsome butt!
+
+#org @brendan1 
+= BRENDAN: [Player], SELENA, We will take\ncare of the ELITES!\lYou two go and stop NEMESIS.\lWe will handle the situation here!
+
+#org @hero26
+= [Player]: Ok, thank you guys!
+
+#org @hilda2
+= HILDA: But before you do, let me\nheal your POK\h1BMON. 
+
+#org @hildaheal
+= HILDA: Take care!
+
+#org @rival8
+= SELENA: We will! Let's go!
+
+#org @impm3
+= [red_fr]IMPERIO: That old man cannot save\nyou right now!\lAnd I can't see that little cad\laround either...
+
+#org @rivalm1
+= RYAN: Who did you call a bitch,\nbitch?!
+
+#org @herom17
+= [Player]: SELENA!
+
+#org @rivalm2
+= RYAN: Hi [Player]! Sorry I'm late\nbut I had to face a RATTATA boy,\la depressed Italian criminal\lmastermind,\ltwo weird bald guys and a creepy\lold man to get here...\lOh, hey,\llong time no see, you too!
+
+#org @rivalm3
+= SELENA: You wish!
+
+#org @herom18
+= [Player], RYAN: LUMOS!
+
+#org @sonm3
+= [red_fr]SONOROUS: Master, she is right!
+
+#org @rivalm5
+= [black_fr]RYAN tries to reach his \nPOK\h1Bballs!
+
+#org @rivalm6
+= RYAN: LUMOS, no!\nHe is too weak to protect himself!
+
+#org @rivalm7
+= RYAN: HILDA!
+
+#org @brendanm1 
+= BRENDAN: [Player], RYAN, We will take\ncare of the ELITES!\lYou two go and stop NEMESIS.\lWe will handle the situation here!
+
+#org @rivalm8
+= RYAN: We will! Let's go!
+
+#org @herospecial
+= [Player]: It's over ERIC\nYou are defeated! 
+
+#org @defeat 
+= I am impressed.\nYou became far more capable\leven than I even could imagine.\lKudos to you.
+
+#org @defeat3 
+= Are you proud of yourself?\nYou accomplished\labsolutely nothing...\lMy defeat does not change my\loriginal plans.
+
+#org @done 
+applymovement 0xFF @gotolumos 
+waitmovement 0xFF
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @lumy1 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @hiry6 0x6 
+cleartrainerflag 0x2DF
+trainerbattle 0x1 0x2DF 0x0 @begun @defeato @latero
+
+#org @latero
+setmaptile 0x6 0x2 0x296 0x0 
+setmaptile 0x6 0x1 0x3F2 0x1 
+special 0x8E
+applymovement 3 @discussdown 
+waitmovement 3 
+msgbox @lumy2 0x6 
+applymovement 0xFF @synodia
+applymovement 3 @synodia 
+waitmovement 0x0 
+warp 1 80 0 0xFF 0xFF
+end 
+
+
+#org @synodia
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE 
+
+#org @defeato
+= Seems like I am officially\ntoo old for this shit!
+
+#org @lumy1
+= Hey there, [Player]!\nCame for a visit?
+
+#org @hiry6
+= [Player]: You know I can't do\nwithout going against your\lbattle skills for one more time!\lWould you do me the honor?
+
+#org @begun
+= LUMOS: Hahahaha, but of course!\nThen please let me make your day\lbetter for one more time...\lGet ready!
+
+#org @lumy2
+= LUMOS: I can say one thing\nfor sure...\lYour skills are growing!\lEach time you challenge me,\lthe more difficult it becomes\lto win against you!
+\lFollow me now!\lWe have to record this victory\lto the HALL OF FAME once more!

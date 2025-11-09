@@ -1,0 +1,20 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x1 0x121 0x0 @begin @defeat @later
+
+#org @later 
+msgbox @beaten 0x6
+fadescreen 0x1 
+hidesprite 1 
+fadescreen 0x0 
+release
+end 
+
+#org @begin 
+= Fufufufu,\nI see that you would like to have\la meeting with the boss?\lI’m afraid that’s not possible,\lbecause I am the Ultra Mega Super\lMaster Time Traveling Guardian\lThief, BOB.
+
+#org @defeat 
+= BOB... is... defeated?\nBOB is sad.
+
+#org @beaten 
+= BOB... is... defeated?\nBOB is sad.

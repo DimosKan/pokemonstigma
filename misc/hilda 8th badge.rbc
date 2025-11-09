@@ -1,0 +1,51 @@
+#dynamic 0x800000
+#org @start 
+lock 
+faceplayer 
+checkflag 0x827 
+if 0x1 goto @done 
+trainerbattle 0x1 0xD4 0x0 @1 @2 @cont 
+
+#org @cont 
+msgbox @3 0x6 
+giveitem 0x50 0x1 MSG_OBTAIN 
+msgbox @4 0x6 
+pause 0xA 
+msgbox @5 0x6 
+fanfare 0x13E 
+msgbox @6 0x6 
+waitfanfare 
+setflag 0x827 
+pause 0xA 
+msgbox @7 0x6 
+release
+end
+
+#org @done 
+msgbox @donedone 0x6 
+release
+end 
+
+#org @donedone 
+= HILDA: When things are tougher\nthan you can handle,\lall you have to do is trust in\lyour POKeMON!
+
+#org @1
+= HILDA: Oh nice! So you came!\nI am sorry I am keeping you\lfrom such a great mission,\lbut you have to trust me!\lIt is important!\lNow, this is your final test\lin order to challenge the\lworld's five greatest trainers!\lPrepare to show me the maximum\lof your POKeMONs' strength!
+
+#org @2
+= Whoohoo! What an intense battle!\nYou sure got the guts for the\lPOKeMON LEAGUE.
+
+#org @3
+= HILDA: You have become\nunbeatable, [player],\lthat's the passion needed to reach\lthe end of this madness...\lPlease take this as a little gift
+
+#org @4
+= HILDA: With EARTHQUAKE The\nuser sets off an earthquake that\lhits all the POKeMON\lin the battle.
+
+#org @5
+= HILDA: Also take this,\nit's your last GYM BADGE!
+
+#org @6
+= [player] received\n the COURAGE BADGE!
+
+#org @7
+= HILDA: Now, go!\nThere is no much time we can waste\lthe KANTO is in a total chaos!

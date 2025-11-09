@@ -1,0 +1,704 @@
+#dynamic 0x802B5E
+#org @start
+lock 
+setvar 0x8000 0x1 
+setvar 0x48DF 0x0 
+textcolor 0x0 
+setflag 0x19B
+hidesprite 6 
+hidesprite 7 
+applymovement 0xFF @gotoneme
+applymovement 5 @gotoneme 
+waitmovement 0x0 
+pause 0x30 
+applymovement 4 @search 
+waitmovement 4 
+msgbox @nem1 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric1 0x6 
+sound 0x15
+applymovement 4 @surp
+waitmovement 4 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem2 0x6 
+sound 0x15
+applymovement 4 @surp2 
+applymovement 5 @surp 
+applymovement 0xFF @surp
+waitmovement 0x0 
+msgbox @mis1 0x6 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @nem3 0x6 
+pause 0x20 
+msgbox @mis2 0x6 
+sound 0x15
+applymovement 4 @question 
+waitmovement 4 
+msgbox @nem4 0x6
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2  
+applymovement 4 @facedown 
+waitmovement 4 
+msgbox @nem5 0x6 
+setvar 0x8004 0x4
+setvar 0x8005 0x4
+setvar 0x8006 0xC
+setvar 0x8007 0x4
+special 0x136
+sound 0x15
+applymovement 0xFF @surp 
+applymovement 5 @surp 
+waitmovement 0x0 
+msgbox @hero1 0x6 
+pause 0x20 
+msgbox @nem6 0x6
+applymovement 4 @discussup 
+waitmovement 4
+msgbox @eric2 0x6 
+cry 229 0x0 
+fadescreen 0x3 
+setmaptile 0x24 0x6 0x291 0x0 
+setmaptile 0x25 0x7 0x291 0x0 
+setmaptile 0x26 0x7 0x291 0x0
+setmaptile 0x27 0x7 0x291 0x0
+setmaptile 0x28 0x6 0x291 0x0
+pause 0x20 
+fadescreen 0x2 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric3 0x6
+sound 0x15
+applymovement 0xFF @surp 
+applymovement 5 @surp 
+setvar 0x8004 0x4
+setvar 0x8005 0x4
+setvar 0x8006 0xC
+setvar 0x8007 0x4
+special 0x136
+pause 0x20 
+fadescreen 0x3 
+setmaptile 0x24 0x6 0x0 0x0 
+setmaptile 0x25 0x7 0x0 0x0 
+setmaptile 0x26 0x7 0x0 0x0
+setmaptile 0x27 0x7 0x0 0x0
+setmaptile 0x28 0x6 0x0 0x0
+hidesprite 4 
+showsprite 6 
+pause 0x20 
+fadescreen 0x2 
+msgbox @mis3 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric4 0x6 
+applymovement 0xFF @faceleft
+waitmovement 0xFF 
+msgbox @hero3 0x6
+applymovement 0xFF @faceup 
+waitmovement 0xFF
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @nem8 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis4 0x6
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2  
+applymovement 5 @faceright
+waitmovement 5 
+msgbox @eric5 0x6
+playsong 0x118 0x0 
+applymovement 5 @faceup 
+waitmovement 5 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis5 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric6 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis6 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis7 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero5 0x6 
+sound 0x15
+applymovement 0xFF @surp 
+waitmovement 0xFF 
+msgbox @herospecial 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis8 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric7 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis9 0x6 
+sound 0x15
+applymovement 5 @surp2 
+waitmovement 5 
+msgbox @eric8 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero6 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis10 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric9 0x6 
+applymovement 5 @attack 
+waitmovement 5 
+sound 0x0007
+applymovement 5 @boop 
+waitmovement 5 
+pause 0x40 
+applymovement 5 @faceright
+applymovement 0xFF @faceleft 
+waitmovement 0x0 
+msgbox @eric10 0x6
+applymovement 0xFF @faceup  
+applymovement 5 @faceup 
+waitmovement 0x0 
+msgbox @mis11 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero7 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis12 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric11 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis13 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric12 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis14 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero8 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis15 0x6
+sound 0x15 
+applymovement 0xFF @surp
+waitmovement 0xFF 
+msgbox @hero9 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+msgbox @mis16 0x6 
+applymovement 0xFF @gotomis 
+waitmovement 0xFF 
+msgbox @hero10 0x6 
+applymovement 6 @discussdown 
+waitmovement 6 
+trainerbattle 0x1 0x1B7 0x0 @mis17 @defeatedshit @later
+
+#org @later 
+setvar 0x8004 0x4
+setvar 0x8005 0x4
+setvar 0x8006 0xC
+setvar 0x8007 0x4
+special 0x136
+msgbox @mis18 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero11 0x6 
+applymovement 0xFF @faceup 
+waitmovement 0xFF 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric13 0x6 
+setvar 0x8004 0x4
+setvar 0x8005 0x4
+setvar 0x8006 0xC
+setvar 0x8007 0x4
+special 0x136
+msgbox @mis19 0x6 
+fadescreen 0x3 
+hidesprite 6 
+showsprite 7 
+pause 0x20 
+fadescreen 0x2 
+msgbox @mis20 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero12 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric14 0x6
+setvar 0x8004 0x5
+setvar 0x8005 0x5
+setvar 0x8006 0xC
+setvar 0x8007 0x4
+special 0x136
+applymovement 5 @facedown 
+waitmovement 5 
+sound 0x15
+applymovement 5 @surp 
+waitmovement 5 
+msgbox @eric15 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @mis22 0x6 
+applymovement 5 @faceup 
+waitmovement 5 
+msgbox @eric16 0x6 
+fadescreen 0x3
+pause 0x20
+fadescreen 0x2 
+msgbox @mis23 0x6 
+applymovement 5 @discussup 
+waitmovement 5 
+msgbox @eric17 0x6 
+applymovement 5 @save1 
+waitmovement 5
+sound 0x007  
+applymovement 0xFF @paramerise 
+waitmovement 0xFF 
+applymovement 5 @faceup
+waitmovement 5 
+applymovement 0xFF @faceleft 
+waitmovement 0xFF 
+msgbox @hero13 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+setvar 0x8004 0x5
+setvar 0x8005 0x5
+setvar 0x8006 0xC
+setvar 0x8007 0x4
+special 0x136
+trainerbattle 0x1 0x1B8 0x0 @eric18 @defeatedshit1 @later2
+
+#org @later2 
+setvar 0x8004 0x5
+setvar 0x8005 0x5
+setvar 0x8006 0xC
+setvar 0x8007 0x4
+special 0x136
+msgbox @mis24 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric19 0x6
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero14 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric20 0x6
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero15 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric21 0x6
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero16 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric22 0x6
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero17 0x6 
+setvar 0x8004 0x5
+setvar 0x8005 0x5
+setvar 0x8006 0xC
+setvar 0x8007 0x4
+special 0x136
+msgbox @mis25 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric23 0x6
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero18 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric24 0x6
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero19 0x6 
+applymovement 6 @discussup 
+waitmovement 6 
+msgbox @eric25 0x6
+applymovement 0xFF @leavehero 
+msgbox @ericspecial 0x6 
+setvar 0x48EA 0x1 
+setvar 0x8000 0x0
+clearflag 0xD5
+setflag 0xD6 
+warp 0xA 0x10 0x0 0xFF 0xFF
+
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @leavehero 
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#org @paramerise
+#raw 0x4C
+#raw 0x38
+#raw 0x4D
+#raw 0xFE
+
+#org @save1 
+#raw 0x1E
+#raw 0x20
+#raw 0x1E
+#raw 0x7
+#raw 0xFE
+
+#org @gotomis 
+#raw 0x11
+#raw 0x12
+#raw 0x11
+#raw 0xFE
+
+#org @boop 
+#raw 0x4C
+#raw 0x35
+#raw 0x35
+#raw 0x4D
+#raw 0xFE
+
+#org @attack 
+#raw 0x20
+#raw 0x1E
+#raw 0x1E
+#raw 0xFE
+
+#org @question 
+#raw 0x63
+#raw 0xFE
+
+#org @surp2 
+#raw 0x65
+#raw 0x1 
+#raw 0xFE
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @search 
+#raw 0x3
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x2
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x0
+#raw 0xFE
+
+#org @gotoneme 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+
+#org @nem1
+= [red_fr]NEMESIS: ... Why isn't it here?\nIt had to be here! WHERE IS IT?!\lMy MISSINGNO, where are you?!
+
+#org @eric1
+= [red_fr]ERIC: You have gone completely\ninsane! The spell was wrong!\lWhat did you expect?
+
+#org @nem2
+= [red_fr]NEMESIS: No... NO!\nIt can't be wrong!\lIt... it spoke to me...\lit spoke to my soul...\lit told me to come in...\lso we can create\lthe new world!\lWHERE IS IT?!
+
+#org @mis1 
+= [black_fr]??? : \hB9\h5B\h5B\h68\h68\h35\h2B\h2B\n\h29\h25
+
+#org @nem3
+= [red_fr]NEMESIS: My MISSINGNO!\nI knew you were here!\lI am here for you, Master!
+
+#org @mis2
+= [black_fr]???: A final sacrifice must be\nmade...
+
+#org @nem4
+= [red_fr]NEMESIS: What?
+
+#org @nem5
+= [red_fr]NEMESIS: What do you mean\na final sacri-ARGHHHHH!
+
+#org @hero1
+= [Player]: What is happening?!
+
+#org @nem6
+= [red_fr]NEMESIS: ARGHHH! MY BODY, WHAT IS\nHAPPENING TO ME?!\lMY MISSINGNO!
+
+#org @eric2
+= [red_fr]ERIC: This can't be good,\nHOUNDOOM, go!
+
+#org @eric3
+= [red_fr]ERIC: It is no use,\nit has created a barrier\laround him!
+
+#org @mis3
+= [black_fr]???: Finally,\nafter all these centuries!
+
+#org @nem7
+= [red_fr]NEMESIS: NOOOOO, ARGHHHHH!
+
+#org @hero2
+= [Player]: He is being transformed!
+
+#org @eric4
+= [red_fr]ERIC: It's because of the spell!\nBecause of the missing words,\linstead of NEMESIS controlling\lMISSINGNO,\lMISSINGNO is controlling him!
+
+#org @hero3
+= [Player]: It is reincarnated though his\nbody!
+
+#org @nem8
+= [red_fr]NEMESIS: ARGHHH!!!!
+
+#org @mis4
+= [black_fr]MISSINGNO: ...
+
+#org @eric5
+= [red_fr]ERIC: It is... here.
+
+#org @mis5
+= [black_fr]MISSINGNO: ... My... my arm...\nI... I can move it...\lI have an arm...\lAnd... and legs...\land flesh, and eyes...\lI've finally been released from my\lexile...\lAnd it is all thanks to you...
+
+#org @eric6
+= [red_fr]ERIC: So you knew it all along,\nyou knew it that we wouldn't be\lable to control you!
+
+#org @mis6
+= [black_fr]MISSINGNO: Positive.\nI knew right from the beginning\lthat the spell would be\lincomplete...\lIn fact, it was all thanks to\lme...\lit was me that chose you,\l[Player]\lnot BURIED ALIVE!
+
+#org @hero4
+= [Player]: What do you mean?\nHow could you know that?!\lHow could you know that\lI would not fail?!
+
+#org @mis7
+= [black_fr]MISSINGNO: Because it was me that\ngave you the stone!
+
+#org @hero5
+= [Player]: What do you mean...?\nIt was that old man that gave me..\l...
+
+#org @herospecial 
+= [Player] Oh no you didn't!
+
+#org @mis8
+= [black_fr]MISSINGNO: Oh yes I did...\nI managed to get the form of a\lhuman being for just enough\lto make sure you get the last\lUNOWN stone before TEAM NIHILUS...\lAnd how naive of you to believe\lthat I was the rom creator...\lAfter that, It was a matter of\ltime before that idiot, NEMESIS,\lwould try to cast the spell\lwithout knowing all the words...
+
+#org @eric7
+= [red_fr]ERIC: So this was your plan from\nthe beginning...\lAnd what about BURIED ALIVE?!
+
+#org @mis9
+= [black_fr]MISSINGNO: Well...\nto be completely honest...\lI didn't even know he existed...\lbut somehow he managed to interact\lwith my dimension and get control\lof some of my power...\lIn the end it worked perfectly,\las it gave TEAM NIHILUS the moral\lto begin executing their plan.\lFor the first time, they thought\lthat the tale about the Legendary\lMissing Number was real...
+
+#org @eric8
+= [red_fr]ERIC: You insane monster! You\nwere toying with us right from\lthe beginning!
+
+#org @hero6
+= [Player]: So... even UNOWN...\nthe POK\h1BMON that helped me save\lthe world...\lwas actually part of your plan...
+
+#org @mis10
+= [red_fr]MISSINGNO: Hehehe, human beings\nare so much fun when manipulated,\lindeed!
+
+#org @eric9
+= [red_fr]ERIC: I'm...\nI'm going to kill you!
+
+#org @eric10
+= [red_fr]ERIC: Arghhhh!\nIts energy is unbelievable!
+
+#org @mis11
+= [black_fr]MISSINGNO: Oh, come on,\nthere is no need for violence.\lEspecially when you face a God!
+
+#org @hero7
+= [Player]: You are no God!\nARCEUS IS!\lYou are just a prototype of a\lPOK\h1BMON,\lan experiment that failed!\lYou are nothing but a glitch!
+
+#org @mis12
+= [black_fr]MISSINGNO: Oh my dear friend,\nI know that better than anyone...\lyou see, that's why\lI got banished from my Creator...\lbecause I wasn't what I was\lsupposed to be.\lA minion.\lAn example o ARCEUS' Power.\lThe true reason ARCEUS got rid of\lme was because I was far more\lsuperior than him! Because I could\lachieve what he couldn't!
+
+#org @eric11
+= [red_fr]ERIC: Absolute chaos?\nThat's what you seek?
+
+#org @mis13
+= [black_fr]MISSINGNO: Huh? Chaos? Is that\nwhat you humans think about the\lLegendary POK\h1BMON or something?\lWhy would I need to bring chaos?\lAll I want to do is create.\lCreate a new type of life...\la new type of existence...\lAll I want to do is recreate the\lUniverse using my prototype code,\lmy DNA!\lThat's how the mortal creatures\lwill turn into immortal beings!\lBut first will come elimination...\lelimination of every little bit of\lmatter throughout the Universe!\lBefore every creation comes\ldestruction...
+
+#org @eric12
+= [red_fr]ERIC: That's where you are wrong!\nYou are aiming to destroy\leverything ARCEUS created just\lfor revenge.\lWe... TEAM NIHILUS wanted to\limprove the existing world,\lcombining the creation of\lARCEUS with the power of the\lPrototype POK\h1BMON!
+
+#org @mis14
+= [black_fr]MISSINGNO: That's why I was sure\nyou would fail!\lBecause you are far too weak to go\lall the way to the end!\lThat's why humans and all other\lliving creatures do not deserve to\llive!
+
+#org @hero8
+= [Player]: I think we aren't getting\nanywhere with this conversation...
+
+#org @mis15
+= [black_fr]MISSINGNO: Indeed.\nAll you need to do is just sit\lright here and observe,\lobserve everything that\lyou love being eliminated...\lThe time I've been waiting for\lsince I was created has now come!\lLet the creation commence!
+
+#org @hero9
+= [Player]: Oh no you won't!\nI WON'T LET YOU!
+
+#org @mis16
+= [black_fr]MISSINGNO: Thinking that you can\nstop a Legendary Being?\lI can feel your fear, [Player]...\lI can see through your heart...\lYou know that you will fail,\lbut you need to try so that you\lcan save the one you love...
+
+#org @hero10
+= [Player]: Well, you can definitely see\nthrough people...\lbut I'm afraid my thoughts are\lnone of your business...\lYes, I'm afraid,\lthat I will fail...\lBut that has nothing to do with my\lduty of protecting the world from\lyour madness!
+
+#org @mis17
+= [black_fr]MISSINGNO: Then have it your way.\nYour courage is unbelievable...\lSo I choose you to be the one who\lwill be Eliminated first among\lall creatures!
+
+#org @mis18
+= [black_fr]MISSINGNO: GRAAHHHHHHH!
+
+#org @hero11
+= [Player]: Damn! He is so strong! Argh!
+
+#org @eric13
+= [red_fr]ERIC: His power is out of\ncontrol!\lHe is unbeatable!
+
+#org @mis19
+= [black_fr]MISSINGNO: BRAAAAAAHHHH!
+
+#org @mis20
+= [black_fr]MISSINGNO: Kraaaaaaaahhh!
+
+#org @hero12
+= [Player]: It is transforming!
+
+#org @eric14
+= [red_fr]ERIC: It is regaining it's\noriginal form!
+
+#org @mis21
+= [black_fr]MISSINGNO: AOOOUUURHHHH!\nGRAAAAAAAHHH!
+
+#org @eric15
+= [red_fr]ERIC: The portal is closing!
+
+#org @mis22
+= [Player]: This can't be good!\nWe have to get out of here fast!
+
+#org @eric16
+= [red_fr]ERIC: No shit Sherlock!
+
+#org @mis23
+= [black_fr]MISSINGNO: Graaahhhh!\nNo! You shall never escape my\ldimension! Braaahhhhh!
+
+#org @eric17
+= [red_fr]ERIC: No you won't!\n[Player], get the fuck out of here!
+
+#org @hero13
+= [Player]: ERIC, no! What do you think\nyou are doing?!
+
+#org @eric18
+= [red_fr]ERIC: Saving your god damned ass!\nQuick, I can't hold him for long!
+
+#org @mis24
+= [black_fr]MISSINGNO: GRAUUUUGHHH!
+
+#org @eric19
+= [red_fr]ERIC: Arghh!\n[Player], listen to me!\lThat bastard isn't going anywhere!\lThis is our chance!\lGet of the portal now!
+
+#org @hero14
+= [Player]: But that means that you will\nget trapped here too!
+
+#org @eric20
+= [red_fr]ERIC: It is the least I can do\nto help after what I've done!\lIf I have to sacrifice myself to\lsave the world,\lthen so be it!
+
+#org @hero15
+= [Player]: But, ERIC... you can't!
+
+#org @eric21
+= [red_fr]ERIC: Listen, the portal is\nclosing!\lIf you want to stay here,\lthen have it your way!
+
+#org @hero16
+= [Player]: But...
+
+#org @eric22
+= [red_fr]ERIC: Just go, you promised\nyou will return...
+
+#org @hero17
+= [Player]: ...
+
+#org @mis25
+= [black_fr]MISSINGNO: Graaaaaahhhh!\nNO, YOU AREN'T GOING ANYWHERE!
+
+#org @eric23
+= [red_fr]ERIC: GO! PLEASE!
+
+#org @hero18
+= [Player]: O....Ok... DAMN YOU!
+
+#org @eric24
+= [red_fr]ERIC: Don't worry, I promise I\nwill be back, pal.
+
+#org @hero19
+= [Player]: Thank you... from the bottom\nof my heart...
+
+#org @eric25
+= [red_fr]ERIC: You did great, friend...\nNow.... 
+
+#org @ericspecial 
+= [red_fr]Come at me, fucker!
+
+#org @defeatedshit1
+= Heh... you are good...\nI give you that, mortal.
+
+#org @defeatedshit 
+= WHAT?!!!\nNOOOOOOOOOOO!!!

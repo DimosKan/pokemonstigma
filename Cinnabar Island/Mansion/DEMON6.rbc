@@ -1,0 +1,20 @@
+#dynamic 0x800000
+#org @start  
+trainerbattle 0x1 0x01B 0x0 @begin @defeat @later1
+
+#org @later1
+msgbox @later 0x6 
+setvar 0x402E 0x1
+release 
+end
+
+#org @later 
+= The Demon fled in the shadows!
+
+#org @defeat 
+= . . .
+
+#org @begin
+= Graaaahhhhhh!
+ 
+

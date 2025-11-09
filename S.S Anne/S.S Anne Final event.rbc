@@ -1,0 +1,113 @@
+#dynamic 0x800000
+#org @start
+lock
+textcolor 0x0  
+faceplayer 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @1 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @2 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @3 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @4 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @5 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @6 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+trainerbattle 0x1 0x131 0x0 @7 @defeat @later
+
+#org @later
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @8 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @9 0x6 
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @10 0x6
+applymovement 0xFF @paramerise 
+applymovement 1 @leavebossp1 
+msgbox @11 0x6 
+pause 0x20 
+msgbox @12 0x6 
+applymovement 1 @leavebossp2
+waitmovement 1
+sound 0x9  
+hidesprite 1
+release
+end
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @paramerise
+#raw 0x2
+#raw 0x13
+#raw 0xFE
+
+#org @leavebossp1 
+#raw 0x1C
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x2
+#raw 0xFE
+
+#org @leavebossp2 
+#raw 0x12
+#raw 0xFE
+
+#org @1 
+= BOSS: ...Why am I looking at this\nthing,\lI don't even know how to read!\lSo... you are the one who stopped\lmy men in VIRIDIAN FOREST...\lyou are the kid who defeated my\lmen back in NUGGET BRIDGE...\lYou are the filthy child\lwho stopped my men from robbing\lLUMOS' labs...\lYou are the brat, who is now in my\lship, trying to ruin my plans once\lagain...
+
+#org @2 
+= [Player]: To be honest,\nI keep running onto you guys by\laccident...\lYou are the one behind all these\lcriminal acts!
+
+#org @3 
+= BOSS: One man to rule them all.\nI am the master of all thieves!\lThe strongest of all thieves!\lThat's why I'm in this cabin...\lAnd\lI'm sure that you might ask:\lwhy the hell did we steal this\lhuge-ass ship?\lAnd the answer to that question is\lvery simple!\lWe just wanted to go on vacation!\lBut you kid, you wouldn't let us!\lWe've been trying to steal money\lfrom people about a week now in\lorder to buy some 1st class\ltickets,\lbut you keep running onto us,\lspoiling our righteous plans!\lSo we decided to steal S.S ANNE\lby force!
+
+#org @4
+= [Player]: That's a...\npretty dumb plan in my opinion...\lwhy didn't you steal the ship in\lthe first place?
+
+#org @5
+= BOSS: Because we are not that\nevil!\lWe are low-budget thieves!\lBut do you know how expensive the\ltickets are nowdays?\lLet me tell you,\lI could buy a house with\lthat money!
+
+#org @6 
+= [Player]: Then why didn't you\nbuy a house in the first place?
+
+#org @7 
+= BOSS: Because I don't have that\nmoney!\lAnd I'm stopping you from\lstopping us!\lWe are getting to HOENN by night!\lPrepare to face\lTHE KING OF ALL THIEVES!
+
+#org @8 
+= No! No no no no NO!\nHow could this happen?!\lI managed to get this far,\lonly to get destroyed by a\l9 year old kid!
+
+#org @9 
+= [Player]: 10
+
+#org @10 
+= BOSS: Matters not!\nWe went into all this fuss\lfor nothing!\lAnd I don't even know how we\lmanaged to get the ship here from\lVERMILION CITY, the parts of\lthe sea aren't even connected!\lThat's it!\lI am sick of the thief's life!\lI am getting a farm to take care\lof, and a dog.
+
+#org @11
+= BOSS: Gonna name it Joel...
+
+#org @12
+= BOSS: Fuck you, sir.
+
+#org @defeat
+= That's it! I am done!\nI am fuckin' done!

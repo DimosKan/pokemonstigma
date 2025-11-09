@@ -1,0 +1,25 @@
+#dynamic 0x8061C9
+
+#org @start
+lock
+textcolor 0x0
+countpokemon
+compare 0x800D 0x0
+if 0x1 goto @no_pokemon
+release
+end
+
+#org @no_pokemon
+msgbox @first_pokemon 0x4
+closeonkeypress
+applymovement 0xFF @1
+waitmovement 0x0
+release
+end
+
+#org @first_pokemon
+= I probably should pick\nmy first POK\h1BMON first.
+
+#org @1
+#raw 0x10
+#raw 0xFE

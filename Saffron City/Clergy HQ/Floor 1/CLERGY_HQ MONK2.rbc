@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x8A 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6
+release 
+end 
+
+#org @begin 
+= [black_fr]Mister JACOB, is that you?
+
+#org @defeat 
+= What do you mean you are not\nJACOB?\lYou look totally like him!
+
+#org @beaten 
+= [black_fr]So, are you sure you are not\nJACOB?

@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x06C 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Did anyone say balls? 
+
+#org @defeat 
+= Oh! That attack hit my balls...
+
+#org @beaten 
+= Oh! That attack hit my balls...

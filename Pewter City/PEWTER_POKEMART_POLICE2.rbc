@@ -1,0 +1,10 @@
+#dynamic 0x802B2D 
+#org @start 
+lock 
+faceplayer
+msgbox @talk1 0x6 
+release 
+end 
+
+#org @talk1 
+= We need new equipment... But the\nCommander won't fund the\lorganization...

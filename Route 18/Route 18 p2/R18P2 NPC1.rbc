@@ -1,0 +1,10 @@
+#dynamic 0x800000 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6 
+release 
+end
+
+#org @talk 
+= Its your fault that we got thrown\nout of S.S. ANNE!\lI told you, last night's movie\ltickets wouldn't do the trick!

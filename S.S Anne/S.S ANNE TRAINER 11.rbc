@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x123 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= Shhhh, don't make a noise,\nthe babies are sleeping!
+
+#org @defeat 
+= I fooled you, there are no\nbabies! Hahah!
+
+#org @beaten 
+= I fooled you, there are no\nbabies! Hahah!

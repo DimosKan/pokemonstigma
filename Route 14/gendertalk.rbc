@@ -1,0 +1,34 @@
+#dynamic 0x800000 
+#org @start 
+faceplayer
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+msgbox @boytalk 0x6
+applymovement 3 @facedown 
+waitmovement 3 
+release
+end  
+
+#org @girl 
+msgbox @girltalk 0x6
+applymovement 4 @facedown 
+waitmovement 4 
+release
+end  
+
+#org @facedown 
+#raw 0x0 
+#raw 0xFE
+
+#org @boytalk 
+= SELENA: Hey! [Player]!\nTell those two idiots to get lost!\lthey are so persistent.
+
+#org @girltalk 
+= RYAN: Hey! [Player]!\nTell those two idiots to get lost!\lthey are so persistent.

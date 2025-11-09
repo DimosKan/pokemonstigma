@@ -1,0 +1,63 @@
+#dynamic 0x815FA2 
+#org @start
+lock 
+checkflag 0x278
+if 0x1 goto @done 
+msgbox @talk 0x6
+compare PLAYERFACING 0x3 
+if 0x1 goto @left
+compare PLAYERFACING 0x2 
+if 0x1 goto @down 
+compare PLAYERFACING 0x1 
+if 0x1 goto @up 
+compare PLAYERFACING 0x4
+if 0x1 goto @right 
+
+#org @done 
+setvar 0x4031 0x1 
+release 
+end 
+
+#org @talk 
+= [Player]: Wasn't I supposed to go to\nthe POK\h1BMON MANSION first?\lThere is always time to take\lA GYM BADGE later!\l
+
+#org @left 
+applymovement 0xFF @stepright 
+waitmovement 0xFF 
+release 
+end 
+
+#org @right 
+applymovement 0xFF @stepleft 
+waitmovement 0xFF 
+release 
+end 
+
+#org @up 
+applymovement 0xFF @stepdown 
+waitmovement 0xFF 
+release 
+end 
+
+#org @down
+applymovement 0xFF @stepup 
+waitmovement 0xFF 
+release 
+end 
+
+#org @stepdown 
+#raw 0x10
+#raw 0xFE
+
+#org @stepup
+#raw 0x11
+#raw 0xFE
+
+#org @stepright
+#raw 0x13
+#raw 0xFE
+
+#org @stepleft
+#raw 0x12
+#raw 0xFE
+

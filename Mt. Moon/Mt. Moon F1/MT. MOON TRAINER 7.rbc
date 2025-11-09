@@ -1,0 +1,17 @@
+#dynamic 0x802B5E 
+#org @start 
+lock 
+trainerbattle 0x0 0x59 0x0 @begin @defeat 
+msgbox @meta 0x6 
+release 
+end 
+
+#org @begin 
+= My body is falling apart...
+
+#org @defeat 
+= The infected trainer fell on his\nknees and he is unable to move
+
+#org @meta 
+= Grrr...
+

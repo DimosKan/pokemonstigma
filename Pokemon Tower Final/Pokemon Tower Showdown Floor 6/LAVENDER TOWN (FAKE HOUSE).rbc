@@ -1,0 +1,258 @@
+#dynamic 0x80A4AA 
+#org @start
+textcolor 0x0 
+msgbox @hero1 0x6
+applymovement 0xFF @goup 
+waitmovement 0xFF
+fadescreen 0x3
+setflag 0x22E 
+clearflag 0x25E 
+hidesprite 1 
+showsprite 5 
+pause 0x20
+fadescreen 0x2 
+msgbox @ba1 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero2 0x6
+applymovement 5 @discussdown 
+waitmovement 5 
+msgbox @ba2 0x6 
+pause 0x16 
+showsprite 6
+clearflag 0x25D
+applymovement 0xFF @faceright 
+applymovement 6 @showsprite
+waitmovement 6
+sound 0x15 
+applymovement 5 @surp
+applymovement 0xFF @surp  
+waitmovement 0x0
+msgbox @kir1 0x6  
+fadescreen 0x3 
+hidesprite 6 
+showsprite 7
+setflag 0x25D
+clearflag 0x25F
+pause 0x20 
+fadescreen 0x2 
+msgbox @kir2 0x6 
+applymovement 5 @discussdown 
+waitmovement 5 
+msgbox @ba3 0x6
+applymovement 0xFF @discussright
+waitmovement 0xFF 
+msgbox @hero3 0x6
+applymovement 7 @discussleft
+waitmovement 7 
+msgbox @kir3 0x6
+applymovement 5 @discussdown
+applymovement 0xFF @faceup
+applymovement 7 @faceup 
+waitmovement 0x0  
+msgbox @ba4 0x6
+fadescreen 0x3 
+pause 0x20
+fadescreen 0x2 
+msgbox @kir4 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero4 0x6 
+applymovement 7 @discussleft
+waitmovement 7
+msgbox @kir5 0x6 
+applymovement 0xFF @discussright
+waitmovement 0xFF 
+msgbox @hero5 0x6
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2 
+msgbox @ba5 0x6
+applymovement 7 @discussleft 
+waitmovement 7
+msgbox @kir6 0x6 
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2 
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @kir7 0x6
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero6 0x6
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2 
+msgbox @ba6 0x6 
+applymovement 7 @discussup 
+waitmovement 7 
+msgbox @kir8 0x6
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero7 0x6
+applymovement 7 @discussleft 
+waitmovement 7 
+msgbox @kir9 0x6
+applymovement 7 @atburied
+msgbox @ba8 0x6
+setflag 0x22E 
+setflag 0x25F
+warp 3 16 0 0xFF 0xFF
+end
+
+
+#org @atburied 
+#raw 0x11
+#raw 0x2 
+#raw 0xFE 
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @showsprite 
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0xFE
+
+#org @hidesprite 
+#raw 0x60
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60
+#raw 0xFE
+
+#org @goup
+#raw 0x11
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0x1C
+#raw 0x1C
+#raw 0x11
+#raw 0x11
+#raw 0x65
+#raw 0xFE
+
+#org @surp 
+#raw 0x65
+#raw 0xFE
+
+#org @hero1 
+= [Player]: MOM, MOM please\ntell me you are here, MOM!
+
+#org @ba1
+= [black_fr]BURIED ALIVE: Only together we can\nstop the virus...\lTEAM NIHILUS seeks to destroy. I,\lon the other hand, aim to create,\lcreate a better world without\linjustice,\lrecreate the world that killed me!\lOnly you and I together can change\lhumanity's rotten future\l, [Player]...
+
+#org @hero2
+= [Player]: This...\nthis can't be happening...\lThis isn't true!\lYou are lying!
+
+#org @ba2
+= [black_fr]BURIED ALIVE: Sadly enough,\nI don't
+
+#org @kir1 
+= ???: Yes, you are!
+
+#org @kir2
+= GIRL: He is lying to you from the\nvery start, [Player]!
+
+#org @ba3
+= [black_fr]BURIED ALIVE: Be lost, spirit!\nIt is none of your business!
+
+#org @hero3
+= [Player]: K... KIRLIA... is...\nis it really you?
+
+#org @kir3
+= KIRLIA: I promised\nI will protect you\lto the very end, [Player]!
+
+#org @ba4
+= [black_fr]BURIED ALIVE: I SAID GET LOST!
+
+#org @kir4
+= KIRLIA: Argggg!
+
+#org @hero4
+= [Player]: KIRLIA, NO!
+
+#org @kir5
+= KIRLIA: L... Listen,\n[Player]...\lThe future that he has shown you\lis not the one that will happen,\lit is the one he seeks!
+
+#org @hero5
+= [Player]: What?
+
+#org @ba5
+= [black_fr]BURIED ALIVE: STOP!
+
+#org @kir6
+= KIRLIA: Graaaaahhh!\nThe... the only thing he is aiming\lis revenge...\lHe wants to kill the world that\lkilled him,\ltaking all the humans\ldown with him,\lto an eternity of misery!
+
+#org @kir7
+= KIRLIA: My... my spiritual energy\nis slightly enough to\lneutralize his spells!\lAfter this happens,\lget fast to the last floor\land destroy him\las long as he is weak!
+
+#org @hero6
+= [Player]: But... KIRLIA...\nthis means you...\lYou will sacrifice yourself...!
+
+#org @ba6
+= [black_fr]BURIED ALIVE: NO, YOU WON'T!\nMY POWER IS FAR MORE SUPERIOR!
+
+#org @kir8
+= KIRLIA: Ahh!
+
+#org @hero7
+= [Player]: Stop it!
+
+#org @kir9
+= KIRLIA: [Player]...\nNow it's the time...\lGO!
+
+#org @ba8
+= [black_fr]BURIED ALIVE: NOOOO!

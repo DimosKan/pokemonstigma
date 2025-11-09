@@ -1,0 +1,9 @@
+#dynamic 0x808017
+#org @start 
+lock 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= [grey_fr]MONK: Begone foul Beings!

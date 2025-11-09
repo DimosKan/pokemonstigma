@@ -1,0 +1,74 @@
+#dynamic 0x800000
+#org @start 
+lock
+textcolor 0x0 
+checkflag 0x269
+if 0x1 goto @done
+checkflag 0x26E
+if 0x1 goto @done2
+applymovement 40 @lookdown 
+waitmovement 40
+applymovement 40 @surprise 
+waitmovement 40 
+applymovement 0xFF @faceup 
+waitmovement 0xFF
+msgbox @leave 0x6 
+applymovement 0xFF @stepright 
+waitmovement 0xFF
+setflag 0x26E 
+release 
+end 
+
+#org @done2
+applymovement 40 @lookdown 
+waitmovement 40
+applymovement 40 @surprise 
+waitmovement 40 
+applymovement 0xFF @faceup 
+waitmovement 0xFF
+msgbox @leave2 0x6 
+applymovement 0xFF @stepright 
+waitmovement 0xFF
+release 
+end 
+
+#org @done
+applymovement 40 @lookdown 
+waitmovement 40
+applymovement 40 @discussdown 
+applymovement 0xFF @faceup 
+waitmovement 0x0 
+msgbox @ok 0x6
+setvar 0x401E 0x1
+release 
+end
+
+#org @lookdown 
+#raw 0x0
+#raw 0xFE 
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE 
+
+#org @surprise 
+#raw 0x62
+#raw 0xFE 
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE 
+
+#org @stepright 
+#raw 0x20
+#raw 0xFE 
+
+#org @leave 
+= Hey you!\nFUCHSIA CITY these days\lis having a lot of\lhousebreaks and stuff.\lIt's my duty to watch over\lthe people's houses and prevent\lrobberies from happening.\lYou look very suspicious...\lLeave before I call the police!
+
+#org @leave2 
+= I told you to leave!\nLEAVE NOW BEFORE I GET PISSED!!!
+
+#org @ok 
+= You helped a lot at these\nTEAM NIHILUS events in\lFUCHSIA CITY. I trust you now.\lYou may pass!
+

@@ -1,0 +1,581 @@
+#dynamic 0x803407
+#org @start 
+lock
+textcolor 0x0 
+applymovement 0xFF @question 
+waitmovement 0xFF
+playsong 0x157 0x0   
+applymovement 0xFF @gohero 
+waitmovement 0xFF 
+applymovement 2 @discussright 
+waitmovement 2  
+msgbox @sectum1 0x6 
+applymovement 1 @discussleft
+waitmovement 1 
+msgbox @lumos1 0x6 
+applymovement 2 @discussright 
+waitmovement 2  
+msgbox @sectum2 0x6 
+pause 0x30
+clearflag 0x292 
+showsprite 3  
+sound 0009 
+applymovement 3 @comeimperio 
+waitmovement 3  
+msgbox @imperio1 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @sectum3 0x6 
+applymovement 3 @facedown  
+waitmovement 3 
+msgbox @imperio2 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @player1 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @sectum4 0x6 
+applymovement 3 @gotoplayer 
+applymovement 2 @gotolumos     
+waitmovement 3
+applymovement 2 @faceright 
+applymovement 0xFF @faceleft
+waitmovement 0x0    
+trainerbattle 0x1 0x3B 0x0 @begin @defeat @later 
+
+#org @later 
+playsong 0x157 0x0 
+sound 0x000E  
+applymovement 2 @tinagma 
+applymovement 3 @tinagma 
+waitmovement 2  
+pause 0xA 
+applymovement 2 @facedown
+waitmovement 2 
+msgbox @sectum6 0x6 
+applymovement 1 @discussleft 
+waitmovement 1
+msgbox @lumos2 0x6 
+applymovement 2 @discussright 
+msgbox @sectum7 0x6 
+applymovement 3 @surprised 
+waitmovement 3 
+applymovement 3 @faceup
+waitmovement 3  
+msgbox @imperio4 0x6 
+pause 0x30 
+sound 0009
+clearflag 0x294 
+showsprite 4 
+showsprite 5 
+applymovement 4 @gotoimperio
+applymovement 5 @gotoimperio
+waitmovement 5  
+msgbox @grunts 0x6 
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @sectum8 0x6
+fadescreen 0x1
+setflag 0x291 
+setflag 0x292 
+setflag 0x294 
+hidesprite 2 
+hidesprite 3 
+hidesprite 4 
+hidesprite 5 
+pause 0x10 
+fadescreen 0x0 
+fadesong 0x013A 
+applymovement 1 @gotoplayer2
+waitmovement 1
+applymovement 0xFF @faceup
+waitmovement 0xFF 
+msgbox @lumos3 0x6 
+sound 0x1
+special 0x0
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @lumos4 0x6 
+applymovement 0xFF @ekpliksi 
+waitmovement 0xFF 
+msgbox @player2 0x6 
+applymovement 1 @discussdown  
+waitmovement 1 
+msgbox @lumos5 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @player3 0x6 
+applymovement 1 @discussdown
+waitmovement 1 
+msgbox @lumos6 0x6 
+applymovement 1 @faceup 
+msgbox @lumos7 0x6  
+pause 0x20 
+fadescreen 0x3
+hidesprite 1 
+pause 0x20  
+fadescreen 0x2 
+pause 0x30
+clearflag 0x295 
+showsprite 6 
+sound 0009  
+applymovement 0xFF @surpriseall
+applymovement 6 @movetohero 
+waitmovement 6
+sound 0009
+showsprite 7 
+showsprite 8 
+applymovement 7 @gotoimperio 
+applymovement 8 @movetohero2
+waitmovement 8
+applymovement 6 @discussright 
+waitmovement 6 
+msgbox @chief 0x6 
+applymovement 0xFF @discussleft
+waitmovement 0xFF 
+msgbox @player4 0x6
+applymovement 6 @discussright
+waitmovement 6
+msgbox @chief2 0x6
+applymovement 6 @gotoimperio
+waitmovement 6   
+trainerbattle 0x1 0x03C 0x0 @begin2 @defeat2 @later2
+
+#org @later2
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+applymovement 6 @discussright
+waitmovement 6
+msgbox @chiefma3 0x6
+applymovement 7 @arrest 
+applymovement 8 @arrest  
+pause 0x20
+sound 0009
+clearflag 0x296  
+showsprite 9 
+msgbox @mayma 0x6 
+applymovement 0xFF @surpriseall 
+applymovement 6 @surpriseall 
+applymovement 7 @surpriseall 
+applymovement 8 @surpriseall 
+waitmovement 6 
+applymovement 6 @discussleft 
+waitmovement 6 
+msgbox @chiefma4 0x6 
+applymovement 9 @discussright 
+waitmovement 9 
+msgbox @mayma2 0x6 
+applymovement 6 @faceleft 
+waitmovement 6 
+applymovement 6 @faceright 
+waitmovement 6  
+msgbox @chiefma5 0x6 
+applymovement 6 @movechief
+applymovement 7 @movempatsos
+applymovement 8 @movempatsos2 
+waitmovement 7 
+applymovement 9 @mayday 
+waitmovement 9 
+applymovement 6 @movechiefp1 
+applymovement 7 @leavempatsosp1 
+applymovement 8 @leavempatsosp1 
+waitmovement 8 
+applymovement 6 @leavechief
+waitmovement 6 
+sound 0009
+hidesprite 6
+applymovement 7 @leavempatsosp2
+applymovement 8 @leavempatsosp2  
+waitmovement 7
+sound 0x009 
+hidesprite 7 
+hidesprite 8
+setflag 0x295
+pause 0x25 
+applymovement 9 @comemay
+waitmovement 9
+msgbox @mayma3 0x6 
+applymovement 9 @leavemay
+waitmovement 9
+setflag 0x296 
+hidesprite 9 
+sound 0009
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @playerma5 0x6   
+setvar 0x403F 0x1
+setvar 0x403D 0x1 
+release 
+end 
+
+#org @girl
+applymovement 6 @discussright
+waitmovement 6
+msgbox @chieffe3 0x6
+applymovement 7 @arrest 
+applymovement 8 @arrest  
+pause 0x20
+sound 0009
+clearflag 0x296  
+showsprite 9 
+msgbox @mayfe 0x6 
+applymovement 0xFF @surpriseall 
+applymovement 6 @surpriseall 
+applymovement 7 @surpriseall 
+applymovement 8 @surpriseall 
+waitmovement 6 
+applymovement 6 @discussleft 
+waitmovement 6 
+msgbox @chieffe4 0x6 
+applymovement 9 @discussright 
+waitmovement 9 
+msgbox @mayfe2 0x6 
+applymovement 6 @faceleft 
+waitmovement 6 
+applymovement 6 @faceright 
+waitmovement 6  
+msgbox @chieffe5 0x6 
+applymovement 6 @movechief
+applymovement 7 @movempatsos
+applymovement 8 @movempatsos2 
+waitmovement 7 
+applymovement 9 @mayday 
+waitmovement 9 
+applymovement 6 @movechiefp1 
+applymovement 7 @leavempatsosp1 
+applymovement 8 @leavempatsosp1 
+waitmovement 8 
+applymovement 6 @leavechief
+waitmovement 6 
+sound 0009
+hidesprite 6
+applymovement 7 @leavempatsosp2 
+applymovement 8 @leavempatsosp2 
+waitmovement 7
+sound 0x009 
+hidesprite 7 
+hidesprite 8
+setflag 0x295
+pause 0x25 
+applymovement 9 @comemay
+waitmovement 9
+msgbox @mayfe3 0x6 
+applymovement 9 @leavemay
+waitmovement 9
+sound 0009
+setflag 0x296 
+hidesprite 9 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF
+msgbox @playerma5 0x6   
+setvar 0x403F 0x1
+setvar 0x403D 0x1 
+release 
+end 
+
+#org @leavemay 
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @comemay
+#raw 0x10
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @mayday 
+#raw 0x11
+#raw 0x0
+#raw 0xFE
+
+#org @movechief 
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @movempatsos2
+#raw 0x12 
+#raw 0x2
+#raw 0xFE
+
+#org @movempatsos
+#raw 0x12
+#raw 0x10
+#raw 0x2
+#raw 0xFE
+
+#org @leavechief
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @leavempatsos1 
+#raw 0x12
+#raw 0xFE
+
+#org @leavempatsos2
+#raw 0x12
+#raw 0xFE
+
+#org @leavempatsosp1
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @leavempatsosp2
+#raw 0x12
+#raw 0xFE
+
+#org @movechiefp1 
+#raw 0x12
+#raw 0xFE
+
+#org @arrest 
+#raw 0x20
+#raw 0x20
+#raw 0x20
+#raw 0x4A
+#raw 0xFE
+
+#org @movetohero2
+#raw 0x13
+#raw 0xFE
+
+#org @movetohero 
+#raw 0x13
+#raw 0x13
+#raw 0xFE
+
+#org @ekpliksi
+#raw 0x62
+#raw 0xFE
+
+#org @gotoplayer2 
+#raw 0x12
+#raw 0x10
+#raw 0xFE
+
+#org @gotoimperio 
+#raw 0x13
+#raw 0xFE
+
+#org @surprised 
+#raw 0x65
+#raw 0xFE
+
+#org @tinagma
+#raw 0x4C
+#raw 0x33
+#raw 0x4D
+#raw 0xFE
+
+#org @gotolumos 
+#raw 0x13
+#raw 0xFE
+
+#org @gotoplayer 
+#raw 0x10
+#raw 0x3
+#raw 0xFE
+
+#org @comeimperio 
+#raw 0x11
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @gohero 
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @surpriseall
+#raw 0x2
+#raw 0xFE
+
+#org @question
+#raw 0x63
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussleft
+#raw 0x23
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup
+#raw 0x1
+#raw 0xFE
+
+#org @faceright
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @begin 
+= [red_fr]SECTUM: IMPERIO, kick this kid's\nass,\lI am going to take down this\l"tough guy" with the power of the\lScar!
+
+#org @begin2 
+= [blue_fr]CHIEF: So you are under arrest.
+
+#org @defeat 
+= IMPERIO: You are very lucky, kid.
+
+#org @defeat2 
+= What the actual fuck!
+
+#org @sectum1 
+= [red_fr]???: Back off, gramps!\nThese fossils belong\lto TEAM NIHILUS now!
+
+#org @lumos1 
+= ???: Kid,\neven if you are able to\lsteal them,\lI am sure your pitiful Grunts are\lgoing to break them...
+
+#org @sectum2 
+= [red_fr]???: You better watch your mouth,\nor else...
+
+#org @imperio1 
+= [red_fr]???: What's wrong, SECTUM?\nWhy is it taking you so long\lto steal a bunch of fossils?
+
+#org @sectum3 
+= [red_fr]SECTUM: Because, IMPERIO,\nthis guy is trying to be\lthe hero of the day.
+
+#org @imperio2 
+= [red_fr]IMPERIO: And who this little bastard \nmight be?
+
+#org @imperio3 
+= [red_fr]Back off, little bastard!
+
+#org @player1 
+= [Player]: That isn't very polite,\nyou know...
+
+#org @sectum4
+= [red_fr]SECTUM: Damn,\nwe are wasting our time.
+
+#org @sectum5 
+= [red_fr]SECTUM:\nIMPERIO, kick this kid's ass,\lI am going to take down\lthis tough guy with the\lpower of the Scar!
+
+#org @sectum6 
+= [red_fr]SECTUM: How could we both lose to\nthose random bastards!?
+
+#org @lumos2 
+= ???: Random bastards?\nI guess I'm not that random...\lYou have probably heard about me\lfrom your master...
+
+#org @sectum7 
+= [red_fr]SECTUM: What do you mean? Who the\nhell are you?!
+
+#org @imperio4 
+= [red_fr]IMPERIO: Wait a second...\nThe man with the white coat...\lNo... you can't be...
+
+#org @grunts
+= [red_fr]GRUNT: We got the fossils.\nTime to go before police arrives!
+
+#org @sectum8 
+= [red_fr]SECTUM: Well,\nwe have to leave for now, but...\lbut we're not done yet, freaks!
+
+#org @lumos3 
+= ???: Hmmm, exactly as I expected.\nYour skills as a trainer are quite\linteresting, even though you seem\lto be a beginner.\lLet me heal your POK\h1BMON...
+
+#org @lumos4 
+= ???: You have become much better\nsince I last saw you in the\lPOK\h1BMON TOWER.
+
+#org @player2 
+= [Player]: So, you are the one\nwho saved me back there\lfrom that evil POK\h1BMON.\lBut, what is your name?
+
+#org @lumos5
+= ???: My real name is not important,\nbut people call me...\lLUMOS.
+
+#org @player3 
+= [Player]: Why are you after\nTEAM NIHILUS?\lAnd why do these guys fear you?
+
+#org @lumos6 
+= LUMOS: Because if I don't help now\nit may be too late to do so later.\lTEAM NIHILUS is spreading a\lvirus throughout KANTO,\las you might know already.\lBut, only few people know that\lthis virus is caused by a strange\lPOK\h1BMON like whom the world\lhas never seen ever before.\lMyself,\lalong with a group of scientists,\lwe conduct experiments on\linfected POK\h1BMON in order\lto find a part of the DNA\lthat initially infected them,\lbut with no success.\lAnyway...
+
+#org @lumos7 
+= I have to go, but be sure\nI will need your help again.
+
+#org @chief 
+= [blue_fr]CHIEF: Ahah! I knew it!\nSurrender now and give back the\lfossils!
+
+#org @player4 
+= [Player]: What the hell are you\ntalking about?\lI didn't steal them!
+
+#org @chief2
+= [blue_fr]CHIEF: Who do you think you\nare kidding, kid?\lDon't you read any crime stories?\lYou are the only one in the crime\lscene...
+
+
+
+#org @chiefma3
+= [blue_fr]CHIEF: This is madness!\nHow could I lose two times\lin a row from this child?!\lGet him officers!
+
+#org @mayma
+= ???: Leave him alone!\nHe is innocent!
+
+#org @chiefma4 
+= [blue_fr]CHIEF: And who the fuck\nmight you be?!
+
+#org @mayma2 
+= MAY: I am MAY,\nthe PEWTER CITY's GYM LEADER!\lI just saw some masked weirdos\lescaping the building\lholding huge sacks.\lThe boy didn't steal anything!
+
+#org @chiefma5 
+= [blue_fr]CHIEF: Damn... Anyway,\nyou were lucky this time, kid,\lbut I will be watching you.\lOfficers!\lInvestigate the area around here!
+
+#org @mayma3 
+= MAY: Thank you for trying\nto protect the fossils.\lYou must be \v\h01, right?\lYour friend SELENA just challenged\lthe GYM and is now heading to\lCERULEAN CITY.\lYou can challenge me too\lif you wish.
+
+#org @playerma5 
+= [Player]: How the hell is SELENA\nbeating the GYM LEADER so fast?
+
+
+
+#org @chieffe3
+= [blue_fr]CHIEF: This is madness!\nHow could I lose two times\lin a row from this child?!\lGet her officers!
+
+#org @mayfe
+= ???: Leave her alone!\nShe is innocent!
+
+#org @chieffe4 
+= [blue_fr]CHIEF: And who the fuck\nmight you be?!
+
+#org @mayfe2
+= MAY: I am MAY,\nthe PEWTER CITY's GYM LEADER!\lI just saw some masked weirdos\lescaping the building\lholding huge sacks.\lThis girl didn't steal anything!
+
+#org @chieffe5 
+= [blue_fr]CHIEF: Damn... Anyway,\nyou were lucky this time, kid,\lbut I will be watching you.\lOfficers!\lInvestigate the area around here!
+
+#org @mayfe3 
+= MAY: Thank you for trying\nto protect the fossils.\lYou must be \v\h01, right?\lYour friend RYAN just challenged\lthe GYM and is now heading to\lCERULEAN CITY.\lYou can challenge me too\lif you wish.
+
+#org @playerfe5 
+= [Player]: How the hell is RYAN\nbeating the GYM LEADER so fast?

@@ -1,0 +1,10 @@
+#dynamic 0x800000 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6
+release 
+end
+
+#org @talk 
+= As if these thieves would be able\nto throw us out of the ship...\lHell no! I paid for this cruise!

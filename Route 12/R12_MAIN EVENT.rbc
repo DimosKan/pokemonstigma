@@ -1,0 +1,144 @@
+'---------------
+#dynamic 0x80FB39
+#org @start 
+lock 
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+playsong 0x155 0x0
+applymovement 2 @moverival 
+waitmovement 2 
+msgbox @talkrival 0x6  
+closeonkeypress 
+applymovement 2 @moverival2 
+applymovement 0xFF @movehero 
+waitmovement 0xFF 
+applymovement 6 @moveINFECTED 
+trainerbattle 0x1 0x00E 0x0 @begin @defeat @later 
+
+#org @later 
+applymovement 2 @moverival3
+waitmovement 2  
+msgbox @talkrival2 0x6 
+closeonkeypress 
+applymovement 0xFF @movehero2 
+waitmovement 0xFF 
+msgbox @talkhero2 0x6 
+closeonkeypress 
+applymovement 2 @moverival3 
+waitmovement 2 
+msgbox @talkrival3 0x6 
+closeonkeypress
+applymovement 2 @leaverival 
+waitmovement 2
+setflag 0x25B 
+hidesprite 2 
+setvar 0x4013 0x1
+setvar 0x4014 0x1
+release 
+end 
+
+#org @girl 
+playsong 0x155 0x0
+applymovement 1 @moverival 
+waitmovement 1 
+msgbox @talkrival4 0x6  
+closeonkeypress 
+applymovement 1 @moverival2 
+applymovement 0xFF @movehero 
+waitmovement 0xFF 
+applymovement 6 @moveINFECTED  
+trainerbattle 0x1 0x00E 0x0 @begin @defeat @later2 
+
+#org @later2 
+applymovement 1 @moverival3
+waitmovement 1
+msgbox @talkrival5 0x6 
+closeonkeypress
+applymovement 0xFF @movehero2 
+waitmovement 0xFF
+msgbox @talkhero2 0x6 
+applymovement 1 @moverival3 
+waitmovement 1
+msgbox @talkrival6 0x6 
+closeonkeypress
+applymovement 1 @leaverival
+waitmovement 1
+setflag 0x25B
+hidesprite 1
+setvar 0x4013 0x1
+setvar 0x4014 0x1
+release 
+end 
+
+#org @moverival 
+#raw 0x4A
+#raw 0x62
+#raw 0xFE
+
+#org @moverival2 
+#raw 0x3 
+#raw 0xFE
+
+#org @movehero 
+#raw 0x20
+#raw 0x20
+#raw 0x20
+#raw 0xFE
+
+#org @moveINFECTED 
+#raw 0x4A 
+#raw 0xFE
+
+#org @moverival3 
+#raw 0x4A 
+#raw 0xFE
+
+#org @movehero2
+#raw 0x0 
+#raw 0x21 
+#raw 0xFE
+
+#org @leaverival 
+#raw 0x0
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @talkrival
+= SELENA: What the hell are these\nthings?!\l[player], please help me!
+
+#org @begin
+= INFECTED: GUAAAAH!!!
+
+#org @defeat
+= The INFECTED trainer fell on his\nknees and he is unable to move.
+
+#org @talkrival4
+= RYAN: What the hell are these\nthings?!\l[player], please help me!
+
+#org @talkrival2
+= SELENA: Seems they are too\nexhausted to follow us.
+
+#org @talkhero2
+= [player]: I hope so... 
+
+#org @talkrival3
+= SELENA: Quick! Let's get out of\nhere!
+
+#org @talkrival5
+= RYAN: Seems they are too\nexhausted to follow us.
+
+#org @talkrival6
+= RYAN: Quick! Let's get out of\nhere!

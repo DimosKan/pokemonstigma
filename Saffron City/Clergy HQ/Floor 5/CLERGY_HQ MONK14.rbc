@@ -1,0 +1,13 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x96 0x0 @begin @defeat
+msgbox @beaten 0x6 
+
+#org @begin 
+= This is holy territory!\nYour soul shall be banished!
+
+#org @defeat 
+= What?! Are you trying to banish\nme?!
+
+#org @beaten 
+= What?! Are you trying to banish\nme?!

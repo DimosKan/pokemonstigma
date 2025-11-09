@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x1EC 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release 
+end
+
+#org @begin 
+= Hey, what are you doing here?\nAre you also robbing this place?
+
+#org @defeat 
+= This place is full of science\nstuff...\lWHERE IS THE MONEY?!
+
+#org @beaten 
+= This place is full of science\nstuff...\lWHERE IS THE MONEY?!

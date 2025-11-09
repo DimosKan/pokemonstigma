@@ -1,0 +1,10 @@
+#dynamic 0x802B5E 
+#org @start 
+lock 
+msgbox @talk 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= Go away, humans!

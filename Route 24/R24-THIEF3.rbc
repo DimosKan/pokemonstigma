@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+faceplayer
+trainerbattle 0x0 06A 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= This is a robbery! Drop your\nballs down!
+
+#org @defeat 
+= And by balls I mean... balls.\nThat's right! Give them to me!
+
+#org @beaten 
+= And by balls I mean... balls.\nThat's right! Give them to me!

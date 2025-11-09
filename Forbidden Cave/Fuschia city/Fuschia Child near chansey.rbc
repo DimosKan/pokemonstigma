@@ -1,0 +1,23 @@
+'---------------
+#dynamic 0x8004D4
+#org @start
+lock 
+faceplayer
+checkflag 0x26F
+if 0x1 goto @done 
+msgbox @talk1 0x6
+giveitem 0x016E 0x1 MSG_OBTAIN
+setflag 0x26F
+release
+end
+
+#org @talk1
+= TIMMY wanted a flamethrower for\nhis birthday!\lBut mommy gave TIMMY this stupid\ltoy!
+
+#org @done 
+msgbox @talk2 0x6
+release 
+end 
+
+#org @talk2 
+= TIMMY wants a flamethrower!!! 

@@ -1,0 +1,69 @@
+#dynamic 0x81BDFA 
+#org @start 
+lockall
+textcolor 0x0 
+faceplayer 
+checkflag 0x2A0
+if 0x1 goto @done
+msgbox @akyro 0x6 
+
+#org @done
+checkflag 0x2C8 
+if 0x1 goto @telos 
+checkitem 0x175 0x1 
+compare 0x800D 0x1 
+if 0x4 goto @got 
+msgbox @nope 0x6 
+release 
+end 
+
+#org @got
+msgbox @akyro 0x6 
+sound 0x15 
+applymovement 5 @surp 
+waitmovement 5 
+msgbox @talk 0x5 
+compare LASTRESULT 0x1
+if 0x1 goto @yes
+msgbox @no 0x6
+
+#org @yes
+msgbox @action 0x6 
+pause 0xA
+msgbox @love 0x6 
+removeitem 0x175 0x1 
+giveitem 0x176 0x1 MSG_OBTAIN
+setflag 0x2C8
+release 
+end 
+
+#org @telos 
+msgbox @talkative 0x6 
+release 
+end 
+
+#org @talkative
+= Hey, pal, Whaccha doin' ?\nStole anything good recently?
+
+#org @nope  
+= What?\nYou came to rescue me?\lNaah, I kinda like being here.\lYou know, a nice bed, free food,\llots of soaps...\lThey closed me in because I stole\lsome SAPPHIRES,\lbut little did they know that I\lstill have some of them with me!
+
+#org @no
+= Ohhh come on! I need some variety\nin my life, y' know!
+
+#org @akyro  
+= What?\nYou came to rescue me?\lNaah, I kinda like being here.\lYou know, a nice bed, free food,\llots of soaps...\lThey closed me in because I stole\lsome SAPPHIRES,\lbut little did they know that I\lstill have some of them with me!
+
+#org @talk 
+= Huh, are you willing to trade\nyour RUBY for one of my\lSAPPHIRES?\lIt's a deal then!
+
+#org @love
+= Here is one of my precious\nSAPPHIRES
+
+#org @action 
+= [black_fr][Player] gives the RUBY\nto the thief.
+
+
+#org @surp 
+#raw 0x62
+#raw 0xFE

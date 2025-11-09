@@ -1,0 +1,10 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+faceplayer 
+msgbox @gurl 0x6 
+release 
+end 
+
+#org @gurl
+= We could have tidied this place\nup,\lbut we want that day to remain a\lsweet sexy memory.

@@ -1,0 +1,203 @@
+#dynamic 0x80A4AA 
+#org @start
+lock
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+applymovement 2 @faceright
+waitmovement 2 
+msgbox @rival1 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 3 @faceright 
+waitmovement 3 
+msgbox @lumos1 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 2 @discussright
+waitmovement 2 
+msgbox @rival2 0x6
+showsprite 4 
+applymovement 4 @showsprite
+waitmovement 4 
+showsprite 4
+clearflag 0x25D
+msgbox @girl1 0x6 
+fadescreen 0x3
+setflag 0x22B
+setflag 0x229 
+hidesprite 2 
+hidesprite 3 
+pause 0x20 
+fadescreen 0x2
+msgbox @ba1 0x6 
+applymovement 4 @hidesprite 
+waitmovement 4 
+hidesprite 4
+setflag 0x25D
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero3 0x6
+fadescreen 0x3
+pause 0x20 
+fadescreen 0x2
+msgbox @ba2 0x6 
+setvar 0x40BF 0x1 
+release 
+end 
+
+#org @girl
+applymovement 1 @faceright
+waitmovement 1 
+msgbox @rival3 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @heromale1 0x6 
+applymovement 3 @faceright 
+waitmovement 3 
+msgbox @lumosmale1 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 1 @discussright
+waitmovement 1 
+msgbox @rival4 0x6
+showsprite 4 
+applymovement 4 @showsprite
+waitmovement 4 
+clearflag 0x25D
+showsprite 4 
+msgbox @girl1 0x6 
+fadescreen 0x3
+setflag 0x22A
+setflag 0x229 
+hidesprite 1 
+hidesprite 3 
+pause 0x20 
+fadescreen 0x2
+msgbox @ba1 0x6 
+applymovement 4 @hidesprite 
+waitmovement 4 
+hidesprite 4
+setflag 0x25D
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero3 0x6
+fadescreen 0x3
+pause 0x20 
+fadescreen 0x2
+msgbox @ba2 0x6
+setvar 0x40BF 0x1 
+release 
+end
+
+#org @showsprite 
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0xFE
+
+#org @hidesprite 
+#raw 0x60
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60
+#raw 0x1C
+#raw 0x1C
+#raw 0x61
+#raw 0x1C
+#raw 0x1C
+#raw 0x60
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @rival1 
+= SELENA: [Player], there is no use,\nthere is no way we can defeat\lhim...
+
+#org @hero1 
+= [Player]: SELENA... how did you...?
+
+#org @lumos1 
+= LUMOS: I think she is right, [Player].\nWe did everything we could but he\lis far too strong...\lIf we follow him he might give us\la chance to survive!
+
+#org @hero2
+= [Player]: How can you say that LUMOS?\nAfter all we've been through?!
+
+#org @rival2
+= SELENA: It's game over, pal.\nThe best thing we can do is\lretreat...
+
+#org @girl1 
+= GIRL: Don't believe a single word\nfrom their mouth!
+
+#org @ba1 
+= [black_fr]BURIED ALIVE: No, not you again!\nStop spoiling the fun!
+
+#org @hero3
+= [Player]: There is no use,\nyou cannot reach me as long as I\lhave her on my side!
+
+#org @ba2 
+= [black_fr]BURIED ALIVE: Wanna bet?
+
+#org @rival3 
+= RYAN: [Player], there is no use,\nthere is no way we can defeat\lhim...
+
+#org @heromale1 
+= [Player]: RYAN... how did you...?
+
+#org @rival4
+= RYAN: It's game over, pal.\nThe best thing we can do is\lretreat...
+
+#org @lumosmale1 
+= LUMOS: I think he is right, [Player].\nWe did everything we could but he\lis far too strong...\lIf we follow him he might give us\la chance to survive!

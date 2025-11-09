@@ -1,0 +1,47 @@
+#dynamic 0x8061C9
+
+#org @start
+lock
+textcolor 0x0
+countpokemon
+compare 0x800D 0x0
+if 0x1 goto @no_pokemon
+release
+end
+
+#org @no_pokemon
+checkgender
+compare 0x800D 0x1 
+if 0x1 goto @girl
+applymovement 0x8 @SoSDown
+showpokepic 0xFE 0x0 0x3
+msgbox @1 0x6
+hidepokepic
+applymovement 0xFF @2
+waitmovement 0x0
+release
+end
+
+#org @girl
+applymovement 0xB @SoSDown
+showpokepic 0x100 0x0 0x3
+msgbox @1_girl 0x6
+hidepokepic
+applymovement 0xFF @2
+waitmovement 0x0
+release
+end
+
+#org @SoSDown
+#raw 0x21
+#raw 0xFE
+
+#org @1
+= SELENA: Choose fast!
+
+#org @1_girl
+= RYAN: Choose fast!
+
+#org @2
+#raw 0x11
+#raw 0xFE

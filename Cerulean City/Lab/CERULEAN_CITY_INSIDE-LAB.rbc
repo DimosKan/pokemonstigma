@@ -1,0 +1,255 @@
+#dynamic 0x802B5E 
+#org @start 
+lock 
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy 
+applymovement 0xFF @comehero 
+waitmovement 0xFF
+playsong 0x12E 0x0  
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @lumos1 0x6 
+applymovement 4 @faceright
+waitmovement 4 
+msgbox @lumos11 0x6 
+applymovement 5 @faceleft
+waitmovement 5
+msgbox @rich1 0x6 
+applymovement 4 @discussright 
+waitmovement 4 
+msgbox @lumos2 0x6 
+applymovement 5 @faceright 
+waitmovement 5 
+applymovement 4 @facedown
+applymovement 0xFF @facedown 
+applymovement 2 @faceleft  
+applymovement 3 @discussup
+waitmovement 3 
+msgbox @eric1 0x6 
+applymovement 4 @discussdown
+applymovement 2 @faceup 
+applymovement 0xFF @faceup
+waitmovement 4 
+msgbox @lumos3 0x6 
+applymovement 3 @discussup
+applymovement 4 @facedown
+applymovement 0xFF @facedown 
+applymovement 2 @faceleft 
+waitmovement 3 
+msgbox @eric2 0x6 
+applymovement 3 @leaveric 
+waitmovement 3
+setflag 0x25F
+hidesprite 3 
+applymovement 4 @discussdown
+applymovement 2 @faceup 
+applymovement 0xFF @faceup
+waitmovement 4 
+msgbox @lumos4 0x6 
+fadescreen 0x3
+setflag 0x293 
+hidesprite 4
+pause 0x20
+fadescreen 0x2 
+applymovement 2 @moverival
+waitmovement 2
+applymovement 0xFF @faceright
+msgbox @rival1 0x6 
+applymovement 0xFF @facehero 
+applymovement 2 @leaverival
+fadesong 0x134 
+waitmovement 2
+setflag 0x2B6
+setflag 0x2B9
+setflag 0x2B8
+setflag 0x2B7
+setflag 0x25E
+setflag 0x2C4
+hidesprite 2
+hidesprite 9 
+hidesprite 13
+setvar 0x4051 0x1 
+setvar 0x4041 0x1 
+release 
+end 
+
+#org @girl  
+applymovement 0xFF @comehero 
+waitmovement 0xFF
+playsong 0x12E 0x0  
+applymovement 4 @discussdown
+waitmovement 4 
+msgbox @lumos1 0x6 
+applymovement 4 @faceright
+waitmovement 4 
+msgbox @lumos11 0x6 
+applymovement 5 @faceleft
+waitmovement 5
+msgbox @rich1 0x6 
+applymovement 4 @discussright 
+waitmovement 4 
+msgbox @lumos2 0x6 
+applymovement 5 @faceright 
+waitmovement 5 
+applymovement 4 @facedown
+applymovement 0xFF @facedown 
+applymovement 1 @faceleft  
+applymovement 3 @discussup
+waitmovement 3 
+msgbox @eric1 0x6 
+applymovement 4 @discussdown
+applymovement 1 @faceup 
+applymovement 0xFF @faceup
+waitmovement 4 
+msgbox @lumos3 0x6 
+applymovement 3 @discussup
+applymovement 4 @facedown
+applymovement 0xFF @facedown 
+applymovement 1 @faceleft 
+waitmovement 3 
+msgbox @eric2 0x6 
+applymovement 3 @leaveric 
+waitmovement 3
+setflag 0x25F 
+hidesprite 3 
+applymovement 4 @discussdown
+applymovement 1 @faceup 
+applymovement 0xFF @faceup
+waitmovement 4 
+msgbox @lumos4 0x6 
+fadescreen 0x3
+setflag 0x293 
+hidesprite 4
+pause 0x20
+fadescreen 0x2 
+applymovement 1 @moverival
+waitmovement 1
+applymovement 0xFF @faceright
+msgbox @rival2 0x6 
+applymovement 0xFF @facehero 
+applymovement 1 @leaverival
+fadesong 0x134  
+waitmovement 1
+setflag 0x2B6
+setflag 0x2B9
+setflag 0x2B8
+setflag 0x2B7
+setflag 0x25E
+setflag 0x26A
+setflag 0x2C4 
+hidesprite 1
+hidesprite 9 
+hidesprite 13 
+setvar 0x4051 0x1 
+setvar 0x4041 0x1 
+release 
+end 
+
+#org @facehero 
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x0
+#raw 0xFE
+
+#org @leaverival
+#raw 0x10
+#raw 0x12
+#raw 0x10
+#raw 0x12
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @moverival 
+#raw 0x11
+#raw 0x2
+#raw 0xFE
+
+#org @leaveric 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @comehero 
+#raw 0x11
+#raw 0x13
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @faceright
+#raw 0x3
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @lumos1 
+= LUMOS: As I previously explained\nto your friends,\lthis is my laboratory.\lHere, with my colleagues we are\lconducting experiments on the\linfected POK\h1BMON...
+
+#org @lumos11
+= LUMOS: Anything new, RICHARD?
+
+#org @rich1
+= RICHARD: Not at all...\nThe DNA found isn't similar to any\lof 801 known POK\h1BMON...
+
+#org @lumos2 
+= LUMOS: I have no idea what's\ngoing on...\lContinue your research...
+
+#org @eric1 
+= ERIC: So this is the laboratory\nyou were talking about.\lYou have done a pretty good job.
+
+#org @lumos3 
+= LUMOS: Thank you. Anyway, you two\nbetter go challenge the GYM.\lI will be right back.
+
+#org @lumos4 
+= LUMOS: I am going to leave now. I\ngot some more things to overwatch.
+
+#org @eric2  
+= ERIC: And I will go... explore\nthe city a bit...\lYeah.. Bye...
+
+#org @rival1
+= SELENA: Seems everyone has left.\nSo, don't waste time!\lLet's go to the Gym!
+
+#org @rival2
+= RYAN: Seems everyone has left.\nSo, don't waste time!\lLet's go to the Gym!

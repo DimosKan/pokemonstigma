@@ -1,0 +1,54 @@
+#dynamic 0x8059AC 
+#org @start 
+lock
+textcolor 0x0 
+faceplayer
+checkflag 0x2A5
+if 0x1 goto @done 
+msgbox @talk 0x6
+countpokemon 
+compare 0x800D 0x6
+if 0x1 goto @continue
+
+#org @continue 
+givepokemon 0x81 0xF 0x1 0x0 0x0 0x0 
+fanfare 0x13E
+msgbox @3 0x4
+waitfanfare
+msgbox @4 0x5
+compare LASTRESULT 0x1
+if 0x1 call @name
+msgbox @5 0x6
+setflag 0x2A5
+release
+end
+
+#org @done 
+msgbox @6 0x6 
+closeonkeypress 
+release 
+end 
+
+#org @talk 
+= This MAGIKARP used to be my\npartner, but now with this virus\lthing I will leave KANTO, so\lI don't need it anymore.
+
+#org @3
+= [black_fr]You received a MAGIKARP!
+
+#org @4
+= [black_fr]Would you like to give a\nnickname to MAGIKARP?
+
+#org @5
+= Please take care of\nMAGIKARP.
+
+#org @6
+= This MAGIKARP used to be my\npartner. Please, take good care\lof MAGIKARP.
+
+#org @name 
+countpokemon 
+subvar 0x800D 0x1 
+copyvar 0x8004 0x800D 
+fadescreen 0x1 
+special 0x166 
+waitstate
+return 

@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x7D 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= [blue_fr]You shall not pass!
+
+#org @defeat 
+= Fly you fool!
+
+#org @beaten 
+= [blue_fr]Fly you fool!

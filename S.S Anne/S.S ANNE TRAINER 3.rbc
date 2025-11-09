@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x11B 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= Biggs was supposed to get rid of\nall the passengers!\lHow are you still in here?!
+
+#org @defeat 
+= He is getting fired the moment we\nreach SINNOH!
+
+#org @beaten 
+= YOU HAD ONE FUCKING JOB BIGGS!

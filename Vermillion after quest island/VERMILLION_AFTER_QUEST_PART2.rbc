@@ -1,0 +1,483 @@
+#dynamic 0x80A4AA 
+#org @start
+checkflag 0x21A
+if 0x0 goto @part1 
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+
+#org @boy
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero1 0x6
+applymovement 18 @discussdown
+waitmovement 18 
+msgbox @rival1 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 0xFF @faceup
+applymovement 19 @discussdown
+waitmovement 0x0 
+msgbox @lumos1 0x6
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero3 0x6
+applymovement 19 @discussdown 
+waitmovement 19 
+msgbox @lumos2 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero4 0x6
+applymovement 18 @discussdown  
+applymovement 0xFF @faceup
+waitmovement 0x0 
+msgbox @rival2 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero5 0x6
+applymovement 25 @discussdown
+applymovement 19 @faceup 
+applymovement 0xFF @faceup 
+applymovement 18 @faceup 
+waitmovement 0x0 
+msgbox @hil1 0x6 
+applymovement 0xFF @discussup
+applymovement 18 @facedown
+waitmovement 0xFF 
+msgbox @hero6 0x6
+applymovement 19 @facedown 
+waitmovement 19 
+msgbox @lumos3 0x6 
+applymovement 25 @discussdown
+waitmovement 25 
+msgbox @hil2 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @hero7 0x6  
+applymovement 25 @discussdown
+waitmovement 25 
+msgbox @hil3 0x6
+applymovement 19 @discussright  
+applymovement 18 @faceleft
+waitmovement 0x0 
+msgbox @lumos4 0x6
+applymovement 0xFF @faceupspecial 
+applymovement 18 @faceupspecial 
+applymovement 19 @gotohilda 
+waitmovement 0x0  
+msgbox @lumos5 0x6 
+applymovement 19 @gotorival
+applymovement 18 @faceleft
+waitmovement 19 
+msgbox @lumos6 0x6
+applymovement 19 @faceup 
+waitmovement 19 
+msgbox @lumos7 0x6 
+applymovement 19 @gotoplayer 
+applymovement 18 @facedown
+waitmovement 19 
+msgbox @lumos8 0x6 
+applymovement 0xFF @discussup
+msgbox @hero8 0x6 
+applymovement 18 @discussdown
+waitmovement 0x0 
+msgbox @rival4 0x6
+applymovement 25 @discussdown 
+applymovement 19 @faceup 
+applymovement 18 @faceup 
+applymovement 0xFF @faceup
+waitmovement 0x0 
+msgbox @hil4 0x6 
+fadescreen 0x1 
+setflag 0x215 
+setflag 0x216
+setflag 0x217
+setflag 0x218
+hidesprite 17
+hidesprite 19
+hidesprite 25 
+pause 0x16 
+fadescreen 0x0 
+setvar 0x40B1 0x1 
+release
+end 
+
+#org @girl
+applymovement 0xFF @discussup 
+waitmovement 0xFF
+msgbox @hero1 0x6
+applymovement 17 @discussdown
+waitmovement 17 
+msgbox @rival5 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 0xFF @faceup
+applymovement 19 @discussdown
+waitmovement 0x0 
+msgbox @lumos1 0x6
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero3 0x6
+applymovement 19 @discussdown 
+waitmovement 19 
+msgbox @lumos2 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero4 0x6
+applymovement 17 @discussdown  
+applymovement 0xFF @faceup
+waitmovement 0x0 
+msgbox @rival6 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF 
+msgbox @hero5 0x6
+applymovement 25 @discussdown
+applymovement 19 @faceup 
+applymovement 0xFF @faceup 
+applymovement 17 @faceup 
+waitmovement 0x0 
+msgbox @hil1 0x6 
+applymovement 0xFF @discussup
+applymovement 17 @facedown
+waitmovement 0xFF 
+msgbox @hero6 0x6
+applymovement 19 @facedown 
+waitmovement 19 
+msgbox @lumos3 0x6 
+applymovement 25 @discussdown
+waitmovement 25 
+msgbox @hil2 0x6 
+applymovement 0xFF @discussup
+waitmovement 0xFF
+msgbox @hero7 0x6  
+applymovement 25 @discussdown
+waitmovement 25 
+msgbox @hil3 0x6
+applymovement 19 @discussright  
+applymovement 17 @faceleft
+waitmovement 0x0 
+msgbox @lumos4 0x6
+applymovement 0xFF @faceupspecial 
+applymovement 17 @faceupspecial 
+applymovement 19 @gotohilda 
+waitmovement 0x0  
+msgbox @lumos5 0x6 
+applymovement 19 @gotorival
+applymovement 17 @faceleft
+waitmovement 19 
+msgbox @lumosm6 0x6
+applymovement 19 @faceup 
+waitmovement 19 
+msgbox @lumos7 0x6 
+applymovement 19 @gotoplayer 
+applymovement 17 @facedown
+waitmovement 19 
+msgbox @lumos8 0x6 
+applymovement 0xFF @discussup
+msgbox @hero8 0x6 
+applymovement 17 @discussdown
+waitmovement 0x0 
+msgbox @rival7 0x6
+applymovement 25 @discussdown 
+applymovement 19 @faceup 
+applymovement 17 @faceup 
+applymovement 0xFF @faceup
+waitmovement 0x0 
+msgbox @hil4 0x6 
+fadescreen 0x1 
+setflag 0x215 
+setflag 0x216
+setflag 0x217
+setflag 0x218
+hidesprite 17
+hidesprite 19
+hidesprite 25 
+pause 0x16 
+fadescreen 0x0 
+setvar 0x40B1 0x1 
+release
+end 
+
+#org @part1
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy2
+compare 0x800D 0x1
+if 0x1 goto @girl2
+end
+
+#org @boy2
+applymovement 0xFF @enter
+waitmovement 0xFF
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @Bhero1 0x6 
+clearflag 0x217
+showsprite 16
+applymovement 16 @gotoheroes 
+waitmovement 16
+msgbox @BBhilda1 0x6 
+applymovement 19 @discussup 
+applymovement 18 @faceleft 
+waitmovement 19
+msgbox @Blum1 0x6 
+applymovement 0xFF @discussup 
+applymovement 18 @facedown
+applymovement 19 @facedown
+waitmovement 0xFF 
+msgbox @Bhero2 0x6 
+applymovement 19 @discussright
+applymovement 18 @faceleft 
+waitmovement 19
+msgbox @Blum2 0x6
+applymovement 19 @faceright 
+applymovement 18 @discussleft
+waitmovement 0x0
+msgbox @Brival1 0x6
+applymovement 16 @discussdown 
+waitmovement 16 
+msgbox @BBhilda2 0x6 
+sound 0x15
+applymovement 19 @facedown 
+applymovement 18 @facedown
+applymovement 0xFF @surp
+waitmovement 0xFF 
+msgbox @Bhero3 0x6
+pause 0x30
+setflag 0x217 
+warpmuted 0x3 0x39 0x0 0xFF 0xFF
+
+#org @girl2
+applymovement 0xFF @enter
+waitmovement 0xFF
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @Bhero1 0x6
+clearflag 0x217
+showsprite 16 
+applymovement 16 @gotoheroes 
+waitmovement 16
+msgbox @BBhildam1 0x6 
+applymovement 19 @discussup 
+applymovement 17 @faceleft 
+waitmovement 19
+msgbox @Blum1 0x6 
+applymovement 0xFF @discussup 
+applymovement 17 @facedown
+applymovement 19 @facedown
+waitmovement 0xFF 
+msgbox @Bhero2 0x6 
+applymovement 19 @discussright
+applymovement 17 @faceleft 
+waitmovement 19
+msgbox @Blum2 0x6
+applymovement 19 @faceright 
+applymovement 17 @discussleft
+waitmovement 0x0
+msgbox @Brival2 0x6
+applymovement 16 @discussdown 
+waitmovement 16 
+msgbox @BBhilda2 0x6
+sound 0x15
+applymovement 19 @facedown 
+applymovement 17 @facedown
+applymovement 0xFF @surp
+waitmovement 0xFF 
+msgbox @Bhero3 0x6
+setflag 0x217 
+pause 0x30
+warp 0x3 0x39 0x0 0xFF 0xFF
+
+#org @faceupspecial
+#raw 0x1C
+#raw 0x1C
+#raw 0x1
+#raw 0xFE
+
+#org @gotohilda 
+#raw 0x11
+#raw 0x13
+#raw 0x1
+#raw 0xFE
+
+#org @gotorival 
+#raw 0x10
+#raw 0x3
+#raw 0xFE
+
+#org @gotoplayer 
+#raw 0x12
+#raw 0x0
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @hero1 
+= [Player]: LAVENDER TOWN...
+
+#org @rival1
+= SELENA: What?
+
+#org @hero2
+= [Player]: He is in LAVENDER TOWN!
+
+#org @lumos1 
+= LUMOS: How can you be so sure?
+
+#org @hero3
+= [Player]: I don't have time to explain,\nbut I know it.\lHe is in POK\h1BMON TOWER!
+
+#org @lumos2
+= LUMOS: You mean....\noh...\lthe day that I saved you...
+
+#org @hero4
+= [Player]: He is in the grave\non the top floor!
+
+#org @rival2
+= SELENA: What?!\nThat means he is... dead?!
+
+#org @hero5
+= [Player]: I don't know what he is,\nbut I'm going to end him!
+
+#org @hil1 
+= HILDA: Wait [Player],\nbefore you go,\lplease challenge me in my GYM!
+
+#org @hero6
+= [Player]: Are you serious now?
+
+#org @lumos3
+= LUMOS: Do as she says, [Player].
+
+#org @hil2
+= HILDA: This way you will be able\nto control POK\h1BMON of any level...\lYou never know, it may come handy!
+
+#org @hero7
+= [Player]: Well, I guess\nyou are right...\lI will pay a visit just before\lI go to LAVENDER TOWN.
+
+#org @hil3
+= HILDA: Ok! I will be waiting!
+
+#org @lumos4
+= LUMOS: Now, we have no time to\nwaste!
+
+#org @lumos5
+= HILDA, you stay here to handle the\nsituation on VERMILLION CITY.
+
+#org @lumos6
+= SELENA, fly over to SAFFRON CITY\nand ask for help from the Monks.
+
+#org @lumos7
+= I am going to check the\nrest of the caves just in case.\l[Player]'s guess isn't correct.
+
+#org @lumos8
+= LUMOS: You, [Player],\nyou know what to do...
+
+#org @hero8
+= [Player]: Yes, get to LAVENDER TOWN\nand defeat the man.
+
+#org @rival4
+= SELENA: Keep strong, [Player],\nwe will get there\las soon as we can!
+
+#org @hil4
+= HILDA: Good luck.
+
+#org @rival5
+= RYAN: What?
+
+#org @rival6
+= RYAN: What?!\nThat means he is... dead?!
+
+#org @rival7
+= RYAN: Keep strong, [Player],\nwe will get there\las soon as we can!
+
+#org @lumosm6
+= RYAN, fly over to SAFFRON CITY\nand ask for help from the Monks.
+
+#org @gotoheroes 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @enter 
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @Bhero1 
+= [Player]: Oh no... things are \neven worse here than before!
+
+#org @BBhilda1 
+= HILDA: LUMOS, [Player], SELENA,\nwhat happened?!\lDid you get rid of them?
+
+#org @BBhildam1 
+= HILDA: LUMOS, [Player], RYAN,\nwhat happened?!\lDid you get rid of them?
+
+#org @Blum1 
+= LUMOS: Totally... but it seems\nlike it wasn't enough...
+
+#org @Bhero2
+= [Player]: We... we have to defeat\nthe creature that has achieved\lcontact with MISSINGNO...
+
+#org @Blum2
+= LUMOS: But...\nwhere can he be?\lKANTO region is huge!
+
+#org @Brival1 
+= SELENA: Damn! Why this all had to\nbe that way!
+
+#org @BBhilda2
+= HILDA: He has to be in a cave\nhidden or something...\lmaybe SEAFOAM CAVERN?
+
+#org @Blum3
+= LUMOS: I honestly have no idea...\nand we don't have much time!\lThis creature has already become\lstrong enough to handle the\lcatastrophe all by itself!
+
+#org @Bhero3
+= [Player]: Wait a minute...
+
+#org @Brival2 
+= RYAN: Damn! Why this all had to\nbe that way!
+
+#org @BBhildam1 
+= HILDA: LUMOS, [Player], SELENA,\nwhat happened?!\lDid you get rid of them?

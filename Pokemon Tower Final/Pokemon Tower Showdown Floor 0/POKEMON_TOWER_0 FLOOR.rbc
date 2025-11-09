@@ -1,0 +1,31 @@
+#dynamic 0x80A4AA 
+#org @start 
+pause 0x30
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2 
+msgbox @ba1 0x6 
+applymovement 0xFF @discussup 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+fadescreen 0x3 
+pause 0x20 
+fadescreen 0x2 
+msgbox @ba2 0x6 
+setvar 0x40B6 0x1
+release 
+end 
+
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+ 
+#org @ba1 
+= [black_fr]BURIED ALIVE: Hehehehehe,\nso you decided to come.\lWelcome to my Mansion!\lWould you like some tea\lor anything?
+
+#org @hero1 
+= [Player]: Just shut the fuck up!\nI'm coming for you!
+
+#org @ba2
+= [black_fr]BURIED ALIVE: And I'm looking\nforward to it...

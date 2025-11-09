@@ -1,0 +1,10 @@
+#dynamic 0x808017
+#org @start 
+lock 
+faceplayer 
+msgbox @talk 0x6 
+release 
+end 
+
+#org @talk 
+= Hahahaha, it's so funny hiding a\nwhole underground path entrance in\lmy house! They will never find out\lwhere all those people are coming\lfrom!

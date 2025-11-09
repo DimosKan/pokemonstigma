@@ -1,0 +1,133 @@
+#dynamic 0x81BDFA 
+#org @start 
+lockall
+textcolor 0x0 
+faceplayer 
+checkflag 0x24D
+if 0x1 goto @done
+msgbox @akyro 0x6 
+
+#org @done
+checkitem 0x176 0x1 
+compare 0x800D 0x1 
+if 0x4 goto @got 
+msgbox @nope 0x6 
+release 
+end 
+
+#org @got
+msgbox @akyro 0x6 
+sound 0x15 
+applymovement 28 @surp 
+waitmovement 28 
+msgbox @talk 0x5 
+compare LASTRESULT 0x1
+if 0x1 goto @yes
+msgbox @no 0x6
+
+#org @yes
+pause 0x20 
+msgbox @action 0x6 
+pause 0xA
+msgbox @love 0x6 
+removeitem 0x173 0x1 
+giveitem 0x155 0x1 MSG_OBTAIN
+setflag 0x24E
+msgbox @talk1 0x6
+applymovement 0xFF @facedown 
+compare PLAYERFACING 0x3 
+if 0x1 goto @left
+compare PLAYERFACING 0x2 
+if 0x1 goto @up 
+compare PLAYERFACING 0x4
+if 0x1 goto @right 
+compare PLAYERFACING 0x1
+if 0x1 goto @down 
+
+#org @left 
+applymovement 28 @leavenow 
+waitmovement 0x0 
+setflag 0x27E
+setflag 0x27F
+hidesprite 28
+release
+end 
+
+#org @right 
+applymovement 28 @leavenow 
+waitmovement 0x0
+setflag 0x27E
+setflag 0x27F 
+hidesprite 28 
+release
+end 
+
+#org @up
+applymovement 28 @leavenowup
+waitmovement 0x0
+setflag 0x27E
+setflag 0x27F
+hidesprite 28  
+release
+end 
+
+#org @down 
+applymovement 28 @leavenow 
+waitmovement 0x0
+setflag 0x27E
+setflag 0x27F 
+hidesprite 28
+release
+end 
+
+
+#org @leavenowup
+#raw 0x13 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @leavenow 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @facedown 
+#raw 0x2D
+#raw 0xFE
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @nope  
+= I always wanted to rule the\nworld, but now I'm stuck in this\lstupid MONK order fighting zombies\land flying unicorns!\lBut someday I will find a way to\lget to BIRTH ISLAND!\lI heard that a totally not\lpowerful legendary POKeMON that\lwill help me become the ultimate\lTRAINER lives there.\lIf only I had a faster way to get\lthere except swimming.
+
+#org @no
+= Ohhhh come ooon now!\nI will give you something in\lreturn that you find useful!
+
+#org @akyro  
+= I always wanted to rule the\nworld, but now I'm stuck in this\lstupid MONK order fighting zombies\land flying unicorns!\lBut someday I will find a way to\lget to BIRTH ISLAND!\lI heard that a totally not\lpowerful legendary POKeMON that\lwill help me become the ultimate\lTRAINER lives there.\lIf only I had a faster way to get\lthere except swimming.
+
+#org @talk 
+= What is that ticket?!\nGive it to me!
+
+#org @love
+= Hahah, now it is finally time!\nYou may have this, kid,\lI don't need it anymore!
+
+#org @action 
+= [black_fr][Player] gives the\nAURORA TICKET to the\lambitious MONK.
+
+#org @talk1 
+= Now it's time for me to rule the\nentire universe, fufufufufu!

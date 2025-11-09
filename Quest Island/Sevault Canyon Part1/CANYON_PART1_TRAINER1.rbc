@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x0C5 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release
+end
+
+#org @begin 
+= [red_fr]This is NIHILUS\nterritory from now on.\lYou don't seem to be one from us!
+
+#org @defeat 
+= Or maybe are you?
+
+#org @beaten 
+= [red_fr]Are you TEAM NIHILUS or not?

@@ -1,0 +1,494 @@
+#dynamic 0x80458A 
+#org @start 
+lock
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+fadesong 0x157
+textcolor 0x0
+applymovement 3 @discussleft
+waitmovement 3 
+msgbox @hi1 0x6 
+applymovement 4 @discussright 
+waitmovement 4 
+msgbox @imp1 0x6 
+applymovement 3 @discussleft
+waitmovement 3 
+msgbox @hi2 0x6 
+applymovement 2 @faceleft
+waitmovement 2 
+msgbox @rival1 0x6 
+applymovement 0xFF @faceright 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 4 @faceup
+applymovement 0xFF @facedown 
+applymovement 2 @facedown 
+waitmovement 0x0 
+msgbox @imp2 0x6
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 4 @discussup
+waitmovement 4 
+msgbox @imp3 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero3 0x6 
+sound 0x15 
+applymovement 4 @surprise
+waitmovement 4  
+applymovement 4 @discussup
+waitmovement 4 
+msgbox @imp4 0x6 
+applymovement 2 @faceleft 
+waitmovement 2 
+msgbox @rival2 0x6 
+applymovement 4 @discussup
+waitmovement 4 
+msgbox @imp5 0x6 
+applymovement 4 @faceright 
+applymovement 2 @facedown
+applymovement 3 @discussleft 
+waitmovement 0x0 
+msgbox @hi3 0x6 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @imp6 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero5 0x6
+applymovement 4 @discussup
+waitmovement 4 
+msgbox @imp7 0x6 
+trainerbattle 0x1 0x0B4 0x0 @begin @defeat @later
+
+#org @later
+playsong 0x157 0x0 
+special 0x113
+applymovement 0x7F @move
+applymovement 3 @facedown
+applymovement 4 @coward
+sound 0xE
+waitmovement 4 
+msgbox @imp8 0x6
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @hi4 0x6 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @imp9 0x6 
+fadescreen 0x1 
+hidesprite 4
+setflag 0x2F4
+pause 0x20 
+fadescreen 0x0 
+pause 0x40 
+applymovement 3 @comehilda
+waitmovement 3 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi5 0x6 
+applymovement 0xFF @discussdown
+waitmovement 0xFF 
+msgbox @hero6 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi6 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero7 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi7 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @rival3 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi8 0x6  
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero8 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi9 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @rival4 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi10 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero9 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi11 0x6
+applymovement 2 @discussdown 
+waitmovement 2 
+msgbox @rival5 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi12 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero10 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi13 0x6
+applymovement 3 @leavehi
+applymovement 0x7F @antimove
+waitmovement 3 
+special 0x114
+setflag 0x2F3
+hidesprite 3
+clearflag 0x2F7
+showsprite 7
+setvar 0x40A0 0x1 
+release 
+end 
+
+#org @girl
+fadesong 0x157
+textcolor 0x0
+applymovement 3 @discussleft
+waitmovement 3 
+msgbox @hi1 0x6 
+applymovement 4 @discussright 
+waitmovement 4 
+msgbox @imp1 0x6 
+applymovement 3 @discussleft
+waitmovement 3 
+msgbox @hi2 0x6 
+applymovement 1 @faceleft
+waitmovement 1 
+msgbox @rivalm1 0x6 
+applymovement 0xFF @faceright 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 4 @faceup
+applymovement 0xFF @facedown 
+applymovement 1 @facedown 
+waitmovement 0x0 
+msgbox @imp2 0x6
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 4 @discussup
+waitmovement 4 
+msgbox @imp3 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero3 0x6 
+sound 0x15
+applymovement 4 @surprise
+waitmovement 4  
+applymovement 4 @discussup
+waitmovement 4 
+msgbox @imp4 0x6 
+applymovement 1 @faceleft 
+waitmovement 1 
+msgbox @rivalm2 0x6 
+applymovement 4 @discussup
+waitmovement 4 
+msgbox @imp5 0x6 
+applymovement 4 @faceright 
+applymovement 1 @facedown
+applymovement 3 @discussleft 
+waitmovement 0x0 
+msgbox @hi3 0x6 
+applymovement 4 @discussright
+waitmovement 4 
+msgbox @imp6 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero5 0x6
+applymovement 4 @discussup
+waitmovement 4 
+msgbox @imp7 0x6 
+trainerbattle 0x1 0x0B4 0x0 @begin @defeat @later2
+
+#org @later2
+playsong 0x157 0x0
+special 0x113
+applymovement 0x7F @move 
+applymovement 4 @coward
+applymovement 3 @facedown
+sound 0xE
+waitmovement 4
+msgbox @imp8 0x6
+applymovement 3 @discussdown 
+waitmovement 3
+msgbox @hi4 0x6 
+applymovement 4 @discussup 
+waitmovement 4 
+msgbox @imp9 0x6 
+fadescreen 0x1 
+hidesprite 4
+setflag 0x2F4
+pause 0x20 
+fadescreen 0x0 
+pause 0x40 
+applymovement 3 @comehilda
+waitmovement 3 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi5 0x6 
+applymovement 0xFF @discussdown
+waitmovement 0xFF 
+msgbox @hero6 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi6 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero7 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi7 0x6
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @rivalm3 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi8 0x6  
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero8 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi9 0x6
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @rivalm4 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi10 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero9 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi11 0x6
+applymovement 1 @discussdown 
+waitmovement 1 
+msgbox @rivalm5 0x6
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi12 0x6 
+applymovement 0xFF @discussdown 
+waitmovement 0xFF 
+msgbox @hero10 0x6 
+applymovement 3 @discussup 
+waitmovement 3 
+msgbox @hi13 0x6
+applymovement 3 @leavehi
+applymovement 0x7F @antimove
+waitmovement 3
+special 0x114
+setflag 0x2F3
+hidesprite 3
+clearflag 0x2F7
+showsprite 7
+setvar 0x40A0 0x1 
+release 
+end 
+
+#org @move
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @antimove
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @leavehi
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0x1
+#raw 0xFE
+
+#org @comehilda 
+#raw 0x12
+#raw 0x1
+#raw 0xFE
+
+#org @surprise 
+#raw 0x65
+#raw 0xFE
+
+#org @coward 
+#raw 0x4C
+#raw 0x1D
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+#raw 0xFE
+
+#org @faceup 
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @discussup 
+#raw 0x22
+#raw 0xFE
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @rivalm1 
+= RYAN: [Player] It was about time! Did\nyou manage to get past all these\lGRUNTS?
+
+#org @rivalm2  
+= RYAN: What MISSINGNO?\nWhat is this?!
+
+#org @rivalm3 
+= RYAN: This whole thing is\ncompletely insane!\lHow can some humans be so evil?!
+
+#org @rivalm4 
+= RYAN: What did STEPHANO say?\nWhat happened in SAFFRON CITY?
+
+#org @rivalm5 
+= RYAN: What?!
+
+#org @hi1 
+= HILDA: I won't repeat myself. Let\nus reach the ship right now!
+
+#org @imp1 
+= [red_fr]IMPERIO: You definitely are a\nbothersome bitch.\lI told you, this ship is occupied\lby us, TEAM NIHILUS!
+
+#org @hi2 
+= HILDA: You exactly did you\ncall a bitch, bitch?
+
+#org @rival1 
+= SELENA: [Player] It was about time! Did\nyou manage to get past all these\lGRUNTS?
+
+#org @hero1 
+= [Player]: As it seems...\nWe have to act fast!\lThey are turning all the\lcitizens intro ghouls!
+
+#org @imp2 
+= [red_fr]IMPERIO: How rude not to say a\nsingle "hi" to an old friend.\lWell, what can you do... It seems\lwe meet again, [Player]!
+
+#org @hero2 
+= [Player]: Stop this madness, IMPERIO!\nStop harming those innocent\lpeople!
+
+#org @imp3 
+= [red_fr]IMPERIO: Innocent people? I don't\nsee any of them around here,\ldo you?\lAll people in this world\lare rotten,\lthat's why they need to\lbe vanished!
+
+#org @hero3 
+= [Player]: That's why you are using\nMISSINGNO?\lYou are trying to save\lthe world by destroying it?!
+
+#org @imp4 
+= [red_fr]IMPERIO: What?! How do you know\nabout It?!
+
+#org @rival2  
+= SELENA: What MISSINGNO?\nWhat is this?!
+
+#org @imp5 
+= [red_fr]IMPERIO: How dare you speak\nIt's name!\lAnyway, it's nothing of importance\lright now... that more than\l90% of the total population of\lKANTO has been Infected...
+
+#org @hi3 
+= HILDA: And you feel happy about\nthat?!\lOur species is dying because of\lyou, and the only thing that you\lsay is "it's nothing of\limportance right now" ?!
+
+#org @imp6
+= [red_fr]IMPERIO: You ignorant children.\nYou will never understand our\lMasters Plan!\lThat's because you are also\lrotten, like everyone else! Only\lTEAM NIHILUS had the clear mind to\lstep ahead, change this pitiful\lworld and get this far!
+
+#org @hero5 
+= [Player]: If you wanted to change\nthis "rotten" world,\lwhy didn't you seek\lfor ARCEUS' help?\lWhy did you chose MISSINGNO's\lpath?!
+
+#org @imp7 
+= [red_fr]IMPERIO: Shut your mouth, brat!\nNever speak It's name again!\lAnyway, It seems you know already\ltoo much about this case...\lIn fact, I feel happy that my\lGrunts didn't get you...\lBecause now I can have\lall the fun by myself!
+
+#org @begin 
+= [Player]: Then bring it on!
+
+#org @imp8
+= [red_fr]IMPERIO: Wh...what...\nwhat is this?!\lWhy is the Scar shining?! Aaargg!
+
+#org @hi4 
+= HILDA: Your trip ends now,\nIMPERIO!\lGet back to your cave!
+
+#org @imp9
+= [red_fr]IMPERIO: In fact...Arggg...\nTh..thats what I was planning to\ldo right now...\lmy sweetie little package\lmust have arrived by now...\lI can let you go to \lSEVII ISLANDS...\lThe rest of the commanders can\ltake care of you there... TEAM\lNI...Arggg...NIHILUS...Regroup!
+
+#org @hi5 
+= HILDA: Thank you for helping us,\n[Player] We wouldn't be able to take\lcare of her without you...
+
+#org @hero6 
+= [Player]: HILDA...look...I'm sorry,\nbut...-your mother...\lI-I just couldn't...
+
+#org @hi6 
+= HILDA: Just-Just stop.\nI was prepared for that...\lsince I lost my brother...
+
+#org @hero7 
+= [Player]: I'm sorry...
+
+#org @hi7 
+= HILDA: They are the ones who\nshould be sorry.\lAnd they will pay.\lI swear!
+
+#org @rival3 
+= SELENA: This whole thing is\ncompletely insane!\lHow can some humans be so evil?!
+
+#org @hi8 
+= HILDA: The darkness in some\npeople's soul can be infinite\lif they don't have the light to\lsurround it.\lLike you do, [Player].
+
+#org @hero8 
+= [Player]: You mean... my UNOWN stone?
+
+#org @hi9 
+= HILDA: And much more than you can\nimagine.\lNow that LUMOS informed me\labout everything STEPHANO said,\lI can clearly understand your soul.
+
+#org @rival4 
+= SELENA: What did STEPHANO say?\nWhat happened in SAFFRON CITY?
+
+#org @hi10
+= HILDA: I will explain it all to\nyou while we travel to \lSEVII ISLANDS...\lWe have to hurry!
+
+#org @hero9 
+= [Player]: What do they seek to obtain\non SEVII ISLANDS?
+
+#org @hi11
+= HILDA: Probably, the Legendaries!
+
+#org @rival5 
+= SELENA: What?!
+
+#org @hi12
+= HILDA: They have probably learned\nwhere HO-OH and LUGIA,\las well as MOLTRES are located...\lAs far as I can think,\lthey want to transform them\lwith MISSINGNO's Power!
+
+#org @hero10 
+= [Player]: Wait, is your guess is\ncorrect,\lthey must have done the same with\lthe fossils they stole from\lPEWTER CITY!\lIf they get their hands on the\lLegendaries, they will be\lunstoppable!
+
+#org @hi13 
+= HILDA: Correct. We don't have\ntime to waste,\llet's end this war once and for\lall on SEVII ISLANDS!\l[Player], tell me when\lyou are ready to set sail!
+
+#org @defeat 
+= Ha! You may have defeated me\nbut... what the... my...

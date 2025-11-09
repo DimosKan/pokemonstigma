@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xAD 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6
+release 
+end
+
+#org @begin 
+= [red_fr]GRUNT: Surprised?\nVERMILLION CITY is now\lbeing reborned by our virus!\lIt has already begun!
+
+#org @defeat 
+= Oh the passion...\nAre you really thinkin' that by\lbeating a pitiful grunt you can\lchange the world?!
+
+#org @beaten 
+= [red_fr]GRUNT: Oh the passion...\nAre you really thinkin' that by\lbeating a pitiful grunt you can\lchange the world?!

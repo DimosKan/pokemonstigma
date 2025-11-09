@@ -1,0 +1,9 @@
+#dynamic 0x8035E3 
+#org @start 
+lock 
+msgbox @talk 0x6 
+closeonkeypress 
+
+
+#org @talk 
+= This is the door that is guarded\nby the guardians that guarded the\lguardian of this door.

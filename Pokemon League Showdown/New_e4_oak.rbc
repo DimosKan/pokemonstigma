@@ -1,0 +1,96 @@
+#dynamic 0x800000
+#org @start
+lock
+faceplayer
+textcolor 0x0
+checkflag 0xF0 
+if 0x1 goto @next 
+msgbox @1 MSG_NORMAL 
+pause 0x20
+msgbox @2 MSG_NORMAL 
+pause 0x20
+msgbox @3 MSG_NORMAL 
+pause 0x20
+msgbox @4 MSG_NORMAL
+pause 0x20
+msgbox @5 MSG_NORMAL
+pause 0x20
+msgbox @6 MSG_NORMAL
+pause 0x20
+msgbox @7 MSG_NORMAL 
+pause 0x20
+msgbox @8 MSG_NORMAL 
+pause 0x20
+msgbox @9 MSG_NORMAL 
+pause 0x20
+msgbox @10 MSG_NORMAL 
+pause 0x20
+msgbox @11 MSG_NORMAL
+pause 0x20
+trainerbattle 0x1 0xF9 0x0 @12 @13 @next
+
+
+#org @next
+msgbox @14 MSG_NORMAL 
+pause 0x20
+msgbox @15 MSG_NORMAL 
+pause 0x20
+msgbox @14 MSG_NORMAL
+pause 0x20
+msgbox @17 MSG_NORMAL
+pause 0x20
+setflag 0xF0
+release
+end
+
+
+'---------
+' Strings
+'---------
+#org @1
+= OAK: Hello, there! Glad to meet\nyou!
+
+#org @2
+= [player]: Professor OAK?!\nWhat the hell are you doing here?
+
+#org @3
+= OAK: So, how is your Pokedex\ncoming along?
+
+#org @4
+= [player]: Really now...\nwhat the fuck is going wrong with\lthis Elite Four?
+
+#org @5
+= OAK: Are you a boy or a girl?
+
+#org @6
+= [player]: ... Why are you here?\nYou are not supposed to have any\lPokemon!\lYou have retired!
+
+#org @7
+= OAK: Well, they say that life\nstarts after you've become 70!
+
+#org @8
+= [player]: Well... not really...
+
+#org @9
+= OAK: Yes really!\nI feel younger than ever since I\lhad sex with that boy's mother...\lerr- after\lthat boy completed my Pokedex!
+
+#org @10
+= [player]: Well...\nI'm glad that LAVENDER TOWN's\lProfessor is a woman...
+
+#org @11
+= OAK: You sexist kid!\nAnyway, you will have to get past\lme if you want to get to the\lChampion.\lSo give me your best shot!\lAnd your Pokedex! And your mom!
+
+#org @12
+= [player]: Sigh... Why am I going\nthrough this?
+
+#org @13
+= Wait! Do I have a grandson?!
+
+#org @14
+= OAK: You can't use your bike here!
+
+#org @15
+= [player]: I didn't have the intension\nof doing so...
+
+#org @17
+= [player]: Green.

@@ -1,0 +1,12 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0xA2 0x0 @begin @defeat
+setvar 0x4094 0x1
+release 
+end 
+
+#org @begin 
+= ???: Looks like we have a new\nvisitor.
+
+#org @defeat 
+= Your soul shall be ours!

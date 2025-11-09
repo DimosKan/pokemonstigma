@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 0x06E 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Hmmm. So you made it through the\nfirst wave of the pervert\lrobbers. Guess what! Here is a\lsecond wave!
+
+#org @defeat 
+= BALLS! I SAY BALLS!
+
+#org @beaten 
+= BALLS! I SAY BALLS!

@@ -1,0 +1,13 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x9C 0x0 @begin @defeat
+msgbox @beaten 0x6 
+
+#org @begin 
+= Do you also remember this being\nhere?
+
+#org @defeat 
+= I have no memory of this place.
+
+#org @beaten 
+= I have no memory of this place.

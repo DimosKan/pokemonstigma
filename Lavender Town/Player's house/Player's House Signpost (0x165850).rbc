@@ -1,0 +1,8 @@
+#dynamic 0x800000
+
+#org @start
+msgbox @sign 0x3
+end
+
+#org @sign
+= \v\h01's house

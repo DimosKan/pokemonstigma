@@ -1,0 +1,145 @@
+#dynamic 0x81BDFA 
+#org @start 
+lockall
+textcolor 0x0 
+faceplayer 
+checkflag 0x2A0
+if 0x1 goto @done
+msgbox @akyro 0x6 
+release 
+end 
+
+#org @done
+checkitem 0x176 0x1 
+compare 0x800D 0x1 
+if 0x4 goto @got 
+msgbox @nope 0x6 
+release 
+end 
+
+#org @got
+msgbox @akyro 0x6 
+sound 0x15 
+applymovement 5 @surp 
+waitmovement 5 
+msgbox @talk 0x6 
+compare LASTRESULT 0x1
+if 0x1 goto @yes
+msgbox @no 0x6
+
+#org @yes
+msgbox @action 0x6 
+pause 0xA
+msgbox @love 0x6 
+removeitem 0x176 0x1 
+giveitem 0x174 0x1 MSG_OBTAIN
+setflag 0x2B4 
+msgbox @aftergive 0x6 
+compare PLAYERFACING 0x3
+if 0x1 goto @left
+compare PLAYERFACING 0x2 
+if 0x1 goto @down 
+compare PLAYERFACING 0x1 
+if 0x1 goto @up 
+compare PLAYERFACING 0x4 
+if 0x1 goto @right 
+
+#org @up 
+applymovement 10 @leaveup 
+waitmovement 10 
+hidesprite 10 
+releaseall 
+end
+
+#org @down 
+applymovement 10 @leavedown 
+waitmovement 10 
+hidesprite 10 
+releaseall 
+end
+
+#org @left 
+applymovement 10 @leaveleft  
+waitmovement 10 
+hidesprite 10 
+releaseall 
+end
+
+#org @right 
+applymovement 10 @leaveright 
+waitmovement 10 
+hidesprite 10 
+releaseall 
+end
+
+#org @leaveup 
+#raw 0x20
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#org @leavedown 
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#org @leaveleft
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#org @leaveright 
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0x1D
+#raw 0xFE
+
+#org @nope  
+= I always wanted to become a\nmillionare.\lYou know, having a boat,\lmen ,drugs...\lIf only I had a SAPPHIRE to sell.
+
+#org @no
+= Ya, I got it...\nIt's too valuable for you...\lMy stupid dream will never\lcome true...
+
+#org @akyro  
+= I always wanted to become a\nmillionare.\lYou know, having a boat,\lmen ,drugs...\lIf only I had a SAPPHIRE to sell.
+
+#org @talk 
+= What is this?\nAre you sure I can have this\lSAPPHIRE?\lThank you, young boy.\lI have nothing special\lto give you in return,\lbut you can have this...
+
+#org @talk2 
+= Oh my, that's amazing!\lWhere did you find this beauty?\pLet me test something with It and\ncome back later.
+
+#org @love
+= Splendid!\nYou wouldn't imagine what was\lhiding in that rock!\lAs a man of science,\lit's not right to keep other\lpeople's property,\lso you shall have it...
+
+#org @action 
+= [black_fr][Player] gives the SAPPHIRE\nto the ambitious lady.
+
+#org @aftergive 
+= Don't worry, it doesn't contain\nanything funny...\lor does it?\lViva Las Vegas,\lwoohoo!
+
+#org @love 
+= Thank you, young boy.\nI have nothing special to give you\lin return,\lbut you can have this...
+
+#org @surp 
+#raw 0x62
+#raw 0xFE
+
+#org @antiface 
+#raw 0x4B
+#raw 0xFE

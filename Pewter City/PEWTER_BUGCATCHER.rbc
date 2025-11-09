@@ -1,0 +1,20 @@
+#dynamic 0x8026C4 
+#org @start 
+lock 
+faceplayer 
+checkflag 0x293
+if 0x1 goto @done 
+msgbox @bugger 0x6
+release 
+end 
+
+#org @done 
+msgbox @bugger2 0x6 
+release 
+end
+
+#org @bugger 
+= Please help us!
+
+#org @bugger2 
+= Some times i wonder if there is\nany way to bring dead pokemon\lback...

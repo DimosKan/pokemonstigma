@@ -1,0 +1,10 @@
+#dynamic 0x800000 
+#org @start 
+lock
+faceplayer 
+msgbox @talk 0x6 
+release 
+end
+
+#org @talk 
+= Aaaarrgghhhh, kids these days...\nwe can't even enjoy a peaceful\lcruise anymore!\lThe paiiiiiiin!

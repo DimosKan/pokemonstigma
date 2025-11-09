@@ -1,0 +1,142 @@
+#dynamic 0x802B9E 
+#org @start 
+lock
+textcolor 0x0 
+checkgender
+compare 0x800D 0x0
+if 0x1 goto @boy
+compare 0x800D 0x1
+if 0x1 goto @girl
+end
+
+#org @boy
+sound 0x15
+applymovement 0xFF @surprise 
+waitmovement 0xFF
+applymovement 2 @lookup 
+applymovement 3 @lookup 
+waitmovement 0x0 
+pause 0x20 
+playsong 0x012E 0x0 
+applymovement 2 @moverivals 
+applymovement 3 @moverivals 
+waitmovement 2 
+applymovement 2 @discussright 
+applymovement 0xFF @faceleft  
+waitmovement 2 
+msgbox @rival1 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 0xFF @faceright 
+applymovement 3 @discussleft 
+waitmovement 3 
+msgbox @eric1 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 4 @discussup 
+waitmovement 4 
+applymovement 2 @lookdown 
+applymovement 3 @discussleft 
+applymovement 0xFF @lookdown 
+msgbox @lumos1 0x6 
+pause 0x40
+setvar 0x404B 0x1
+warp 0x7 0x9 0x0 0x4 0x7
+
+#org @girl
+sound 0x15 
+applymovement 0xFF @surprise 
+waitmovement 0xFF
+applymovement 1 @lookup 
+applymovement 3 @lookup 
+waitmovement 0x0 
+pause 0x20 
+playsong 0x012E 0x0
+applymovement 1 @moverivals 
+applymovement 3 @moverivals 
+waitmovement 1 
+applymovement 1 @discussright 
+applymovement 0xFF @faceleft  
+waitmovement 1 
+msgbox @rival2 0x6 
+applymovement 0xFF @discussleft 
+waitmovement 0xFF 
+msgbox @hero1 0x6 
+applymovement 0xFF @faceright 
+applymovement 3 @discussleft 
+waitmovement 3 
+msgbox @eric1 0x6 
+applymovement 0xFF @discussright 
+waitmovement 0xFF 
+msgbox @hero2 0x6 
+applymovement 4 @discussup 
+waitmovement 4 
+applymovement 2 @lookdown 
+applymovement 3 @discussleft
+applymovement 0xFF @lookdown
+msgbox @lumos1 0x6 
+pause 0x40
+setvar 0x4041 0x0 
+setvar 0x404B 0x1
+warp 0x7 0x9 0x0 0x4 0x7
+
+#org @discussright 
+#raw 0x24
+#raw 0xFE
+
+#org @discussleft 
+#raw 0x23
+#raw 0xFE
+
+#org @discussup
+#raw 0x22
+#raw 0xFE
+
+#org @discussdown
+#raw 0x21
+#raw 0xFE
+
+#org @faceleft 
+#raw 0x2
+#raw 0xFE
+
+#org @lookdown
+#raw 0x0
+#raw 0xFE
+
+#org @lookup
+#raw 0x1
+#raw 0xFE
+
+#org @faceright 
+#raw 0x3
+#raw 0xFE
+
+#org @surprise 
+#raw 0x62
+#raw 0xFE
+
+#org @moverivals 
+#raw 0x11
+#raw 0x4A
+#raw 0xFE
+
+#org @hero1 
+= [Player]: Yeah, I wasn't lucky enough\nto pick the right door...
+
+#org @hero2 
+= [Player]: You mean that both doors lead\nto that maze?\lJust wait until I get my hands on\lthem...
+
+#org @eric1 
+= ERIC: Right door?\nThere was no right door!\lThose two are a bunch\lof scammers!
+
+#org @rival1 
+= SELENA: [Player]! I'm glad you made it\nthrough this crazy maze.
+
+#org @rival2 
+= RYAN: [Player]! I'm glad you made it\nthrough this crazy maze.
+
+#org @lumos1 
+= LUMOS: Will you ever stop\nblabbering?\lWe have work to do.\lFollow me.

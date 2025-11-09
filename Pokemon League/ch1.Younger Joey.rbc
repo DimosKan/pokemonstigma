@@ -1,0 +1,85 @@
+#dynamic 0x80A4AA 
+#org @start 
+faceplayer 
+msgbox @jo1 0x6
+pause 0x20 
+msgbox @hero1 0x6
+pause 0x20 
+msgbox @jo2 0x6
+pause 0x20 
+msgbox @hero2 0x6
+pause 0x20 
+msgbox @jo3 0x6
+pause 0x20 
+msgbox @hero3 0x6
+pause 0x20 
+msgbox @jo4 0x6
+pause 0x20 
+msgbox @hero4 0x6
+pause 0x20 
+msgbox @jo5 0x6
+pause 0x20 
+msgbox @hero5 0x6
+pause 0x20
+msgbox @jo6 0x6
+pause 0x20 
+trainerbattle 0x1 0x76 0x0 @hero6 @defeat @later
+
+#org @later
+msgbox @jo3 0x6 
+setflag 0x18B
+release
+end
+
+#org @defeated 
+msgbox @ok 0x6 
+release
+end
+
+#org @defeat
+= No way! My RATTATA'S got beaten?\nThat's unbelievable!
+
+#org @again 
+= Have you come to challenge my\nTOP POTENTIAL RATTATA AGAIN?\lHahahaha! This time, you are dead!
+
+#org @ok
+= But... My RATTATA...
+
+#org @jo1
+= JOEY: Yo!
+
+#org @hero1
+= [Player]: ....
+
+#org @jo2
+= JOEY: ... Yo!
+
+#org @hero2
+= [Player]: What...\nHow...\lWhy?
+
+#org @jo3
+= JOEY: Hah!\nYou didn't except me here,\ldid you?
+
+#org @hero3
+= [Player]: To be completely honest,\nerr.. Nope...\lYou were supposed to be one of the\lfirst trainers on ROUTE 1...\lYou can't be here!
+
+#org @jo4
+= JOEY: Irrelevant.\nSeems like little JOEY did some\lserious training since\lGeneration 1\land finally made it to the\lElite Four!
+
+#org @hero4
+= [Player]: No...no you can't...\nYou have a RATTATA as a main\lPOKEMON...
+
+#org @jo5
+= JOEY: Irrelevant.\nRattatas rock!
+
+#org @hero5
+= [Player]: ... Seems like an argument...
+
+#org @jo6
+= JOEY: Anyway, you came to\nchallenge the Champion or not?\lIf so, then it's time to feel the\lwrath of The Almighty Ultra Mega\lPowerful YOUNGSTER JOEY of Death\land Chaos!
+
+#org @hero6
+= [Player]: ...
+
+#org @jo7
+= JOEY: But...but\nI thought I...\lAfter all these years...\lNahh, RATTATAS still rock!\lFeel free to challenge the rest of\lthe Elite Four.\lI'm heading back to ROUTE 1\lfor some serious training!

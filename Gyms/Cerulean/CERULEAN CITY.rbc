@@ -1,0 +1,243 @@
+'---------------
+#dynamic 0x800681
+#org @start 
+lock
+textcolor 0x0
+setflag 0x2BC
+setflag 0x2BD
+setflag 0x2BE
+setflag 0x2BF
+setflag 0x2C1
+setflag 0x2C2
+hidesprite 15
+hidesprite 12
+hidesprite 14
+hidesprite 13
+hidesprite 25
+checkflag 0x2C3 
+if 0x1 goto @checkpoint 
+applymovement 0xFF @go 
+waitmovement 0xFF
+lockall
+special 0x113
+applymovement 0x7F @movecamera
+waitmovement 0x7F
+sound 0x0012
+setmaptile 0x56 0x1 0x28E 0x1
+setmaptile 0x56 0x2 0x296 0x0
+special 0x8E 
+clearflag 0x2BC
+sound 0x0008
+showsprite 12 
+applymovement 12 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 12
+special 0x114
+trainerbattle 0x1 0x61 0x0 @before @after @later2
+
+#org @later2 
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 12 @goback
+waitmovement 12
+setflag 0x2BC 
+hidesprite 12 
+pause 0x40 
+clearflag 0x2BD
+showsprite 15
+applymovement 15 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 15
+special 0x114
+trainerbattle 0x1 0x62 0x0 @before2 @after2 @later3 
+
+#org @later3
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 15 @goback
+waitmovement 15
+setflag 0x2BD 
+hidesprite 15  
+pause 0x40 
+clearflag 0x2BF
+showsprite 13
+applymovement 13 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 13
+special 0x114
+trainerbattle 0x1 0x63 0x0 @before3 @after3 @later4
+
+#org @later4
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 13 @goback
+waitmovement 13
+setflag 0x2BE 
+hidesprite 13  
+pause 0x40 
+clearflag 0x2BE
+showsprite 14
+applymovement 14 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 14
+special 0x114
+trainerbattle 0x1 0x66 0x0 @before4 @after4 @later5
+
+#org @later5
+applymovement 14 @discussdown 
+waitmovement 14
+msgbox @talkminion 0x6
+special 0x113
+applymovement 0x7F @movecamera
+applymovement 14 @goback
+waitmovement 14
+setflag 0x2BE 
+hidesprite 14
+setflag 0x2C3  
+pause 0x40 
+clearflag 0x2C1
+sound 0x0008
+showsprite 5
+applymovement 5 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 5
+special 0x114
+trainerbattle 0x1 0x67 0x0 @before5 @after5 @later6
+
+#org @later6
+msgbox @givebadge 0x6
+fanfare 0x13E
+msgbox @dadadan 0x6 
+waitfanfare 
+msgbox @badgeafter 0x6 
+applymovement 3 @discussdown
+waitmovement 3 
+giveitem 0x133 0x1 MSG_OBTAIN
+msgbox @TM 0x6
+setflag 0x2C1
+hidesprite 5
+showsprite 25
+clearflag 0x2C2
+setflag 0x824 
+setvar 0x4052 0x1 
+release 
+end 
+
+#org @checkpoint
+applymovement 0x7F @movecamera
+waitmovement 0x7F
+sound 0x0012
+setmaptile 0x56 0x1 0x28E 0x1
+setmaptile 0x56 0x2 0x296 0x0
+special 0x8E 
+clearflag 0x2C1
+sound 0x0008
+showsprite 5
+applymovement 5 @gotobattle
+applymovement 0x7F @moveback
+waitmovement 5
+special 0x114
+trainerbattle 0x1 0x67 0x0 @beforecheck @after5 @later6
+
+#org @lookup 
+#raw 0x1
+#raw 0xFE
+
+#org @facedown 
+#raw 0x0
+#raw 0xFE
+
+#org @movecamera 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @moveback 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @go 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @discussdown 
+#raw 0x21
+#raw 0xFE
+
+#org @surprised
+#raw 0x1
+#raw 0x1C
+#raw 0x1C
+#raw 0x62
+#raw 0x0
+#raw 0xFE
+
+#org @gotobattle 
+#raw 0x10
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @goback 
+#raw 0x11
+#raw 0x11
+#raw 0x11
+#raw 0xFE
+
+#org @beforecheck 
+= LUCAS: Oh, so you came back.\nI like persistent people!\lLet' see if you got any stronger!
+
+#org @dadadan
+= [black_fr]\v\h01 received the\nINSPIRATION BADGE!
+
+#org @before 
+= Hey ever thought of killing\nyourself?\lI am thinking about it\lall the time!
+
+#org @after
+= Alrighty then!\nSuicide it is!
+
+#org @before2
+= I will send you to the\nShadow realm!
+
+#org @after2
+= We are not playing Yu-Gi-Oh! here,\nright?
+
+#org @talkminion
+= Good luck on the next app...\nOh wait... I was the last one...\lDoesn't matter now, is it?\lLUCAS shall be thy next trial.\lPrepare thyself for grand trouble.
+
+#org @before3
+= LUCAS... I will not disappoint you\nEVER AGAIN!
+
+#org @after3 
+= I am not worthy to be called...\nAn apprentice...
+
+#org @before4
+= Bonjour!
+
+#org @after4 
+= Bonne-Nuite!
+
+#org @before5
+= LUCAS: Hi! Errr...\nI know I am supposed to say\lsomething creative about this GYM,\lbut I became a GYM LEADER, just recently \l
+so...\lI am not well prepared.\lI also forgot my notes at home...\lAnd some of my\lPOK\h1BMON.\lAnyway, I can't say much\labout someone like you\l,who has put up a great effort,\lagainst TEAM NIHILUS and the\lvirus they are spreading...\lYeah... I presume\lyou came for the GYM BADGE. So...\lOK why the hell not...
+
+#org @after5
+= Dammit, if I only had\none more chance...
+
+#org @givebadge 
+= Well, at least I now have a\nreason to go get my POK\h1BMON\lback...\land become a better GYM LEADER...\lAnd I also have to bring my notes\lback...\lSo, here is your badge!
+
+#org @badgeafter
+= Oh... and don't forget to take\nthis TM with you along with\lthe BADGE
+
+#org @TM
+= LUCAS: GIGA DRAIN is harsh attack\nthat absorbs half the damage\lit inflicted to restore health.

@@ -1,0 +1,21 @@
+#dynamic 0x802561 
+#org @start 
+lock 
+applymovement 1 @faceplayer 
+applymovement 0xFF @facenpc
+waitmovement 0xFF 
+msgbox @xontros 0x6 
+setvar 0x4044 0x1 
+release 
+end 
+
+#org @faceplayer 
+#raw 0x4A
+#raw 0xFE
+
+#org @facenpc 
+#raw 0x2
+#raw 0xFE
+
+#org @xontros 
+= Hey you! You seem like a\nPOK\h1BMON TRAINER!\lPlease, help us!\lSome mysterious Guys have taken\lover the Museum!

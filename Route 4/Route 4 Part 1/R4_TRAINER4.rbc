@@ -1,0 +1,16 @@
+#dynamic 0x80596C
+#org @start
+lock 
+trainerbattle 0x0 0x047 0x0 @begin @defeat
+msgbox @after 0x6 
+release 
+end 
+
+#org @begin 
+= I’m fat
+
+#org @defeat 
+= And you are ugly
+
+#org @after 
+= You racist pig!

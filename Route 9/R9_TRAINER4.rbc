@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 053 0x163  @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release 
+end 
+
+#org @begin 
+= You cant't use your bike here,\nkiddo!
+
+#org @defeat 
+= I mean... not yet!\nHahah!
+
+#org @beaten 
+= Now, back to work...

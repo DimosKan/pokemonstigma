@@ -1,0 +1,16 @@
+#dynamic 0x80A4AA
+#org @start
+lock 
+textcolor 0x0 
+if 0x1 goto @done 
+msgbox @talk 0x6 
+setvar 0x40A7 0x1
+release
+end 
+
+#org @done 
+release 
+end 
+
+#org @talk 
+= [Player]: Seems like LUGIA\nis not here\lbetter go to HO-OH

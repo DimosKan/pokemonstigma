@@ -1,0 +1,33 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x1 0xAC 0x0 @begin @defeat @later 
+
+#org @later
+applymovement 6 @faceup 
+waitmovement 6 
+setdooropened 0x1D 0x11
+doorchange
+applymovement 6 @move
+waitmovement 0x0
+setdoorclosed 0x1D 0x11
+doorchange
+hidesprite 6
+setflag 0x2E4 
+release 
+end 
+
+
+#org @move 
+#raw 0x11
+#raw 0xFE 
+
+#org @faceup
+#raw 0x1
+#raw 0xFE 
+
+#org @begin 
+= [red_fr]GRUNT: I won't let you\ninto the market!
+
+#org @defeat 
+= Oh my god! My dear POK\h1BMON! I need\na hyper potion!
+

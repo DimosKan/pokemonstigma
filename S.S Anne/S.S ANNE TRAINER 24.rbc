@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x130 0x0 @begin @defeat
+faceplayer 
+msgbox @beaten 0x6 
+release
+end 
+
+#org @begin 
+= I'm BARRY, and I wish I had no\nbrothers!
+
+#org @defeat 
+= I hate my brothers!
+
+#org @beaten 
+= I hate my brothers!

@@ -1,0 +1,64 @@
+#dynamic 0x8017CB
+#org @start 
+lock
+textcolor 0x0 
+applymovement 7 @come
+waitmovement 7 
+msgbox @talk1 0x6 
+applymovement 7 @part2 
+waitmovement 7 
+msgbox @talk3 0x6 
+applymovement 0xFF @eyefollow 
+applymovement 7 @goaway
+waitmovement 7 
+pause 0x20
+setflag 0x290 
+hidesprite 7 
+msgbox @teleies 0x6
+setvar 0x403B 0x1 
+release 
+end 
+
+#org @talk1 
+= ???: I'm on the ledge Of glory!
+
+#org @talk3 
+= TERRY: And I am hanging by a\nmoment of truth!
+
+#org @teleies 
+= [player]: ...
+
+#org @come 
+#raw 0x10
+#raw 0x10
+#raw 0xFE
+
+#org @part2 
+#raw 0x14
+#raw 0x10
+#raw 0xFE
+
+#org @goaway
+#raw 0x10
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0x12
+#raw 0xFE
+
+#org @eyefollow 
+#raw 0x1C
+#raw 0x1C
+#raw 0x1C
+#raw 0x2
+#raw 0xFE

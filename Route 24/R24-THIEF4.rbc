@@ -1,0 +1,15 @@
+#dynamic 0x802AF0 
+#org @start 
+lock 
+trainerbattle 0x0 06B 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= Why don't you give your balls to\nthis poor guy?
+
+#org @defeat 
+= But, seriously. Give them to him.
+
+#org @beaten 
+= Pff... What now?

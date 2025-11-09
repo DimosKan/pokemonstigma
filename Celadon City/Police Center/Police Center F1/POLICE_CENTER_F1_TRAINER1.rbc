@@ -1,0 +1,15 @@
+#dynamic 0x801717 
+#org @start 
+lock 
+trainerbattle 0x0 0x77 0x0 @begin @defeat
+msgbox @beaten 0x6 
+closeonkeypress 
+
+#org @begin 
+= [blue_rs]What the hell?!\nWhat are you doing here?!
+
+#org @defeat 
+= WARNING! A prisoner has escaped!
+
+#org @beaten 
+= [blue_rs]WARNING! A PRIS...pfff...\nwhatever.

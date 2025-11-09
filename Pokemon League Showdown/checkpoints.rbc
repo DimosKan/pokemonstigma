@@ -1,0 +1,52 @@
+#dynamic 0x80000
+#org @start 
+lock
+cleartrainerflag 0xF6
+cleartrainerflag 0xF9
+cleartrainerflag 0xF7
+cleartrainerflag 0xF8
+cleartrainerflag 0x2DF
+setvar 0x40EA 0x0 
+setvar 0x40DA 0x0 
+setvar 0x40DB 0x0 
+setvar 0x40DC 0x0 
+setvar 0x40DD 0x0 
+setvar 0x40DE 0x0 
+setvar 0x40DF 0x0
+setvar 0x40EB 0x0 
+checkflag 0xD4
+if 0x1 goto @checkpoint1 
+checkflag 0xD5 
+if 0x1 goto @checkpoint2 
+release
+end 
+
+#org @checkpoint1 
+msgbox @1 MSG_YESNO 
+compare LASTRESULT 0x1
+if 0x1 goto @take1
+msgbox @2 MSG_NORMAL
+release
+end
+
+#org @checkpoint2 
+msgbox @1 MSG_YESNO
+compare LASTRESULT 0x1
+if 0x1 goto @take2
+msgbox @2 MSG_NORMAL
+release
+end
+
+#org @take1 
+warp 0x1 62 0x1 0xFF 0xFF 
+end 
+
+#org @take2
+warp 10 16 0x0 0xFF 0xFF 
+end 
+
+#org @1
+= A checkpoint was saved throughout\nyour harsh battles against\lthe evil.\lDo you want to proceed to your\llast saved special checkpoint?
+
+#org @2 
+= Step to the door again\nwhen you are ready to fight.

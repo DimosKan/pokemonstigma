@@ -1,0 +1,16 @@
+#dynamic 0x802AF0 
+#org @start  
+trainerbattle 0x0 0x8C 0x0 @begin @defeat
+faceplayer
+msgbox @beaten 0x6 
+release 
+end
+
+#org @begin 
+= [black_fr]Hm? How can I help you?
+
+#org @defeat 
+= Wait! Your face sounds familiar.
+
+#org @beaten 
+= [black_fr]Wait! Your face sounds familiar.

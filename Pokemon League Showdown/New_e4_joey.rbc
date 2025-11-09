@@ -1,0 +1,81 @@
+#dynamic 0x800000
+#org @start 
+faceplayer
+textcolor 0x0
+checkflag 0xEE
+if 0x1 goto @14 
+msgbox @1 MSG_NORMAL 
+pause 0x20
+msgbox @2 MSG_NORMAL 
+pause 0x20
+msgbox @3 MSG_NORMAL 
+pause 0x20
+msgbox @4 MSG_NORMAL 
+pause 0x20
+msgbox @5 MSG_NORMAL 
+pause 0x20
+msgbox @6 MSG_NORMAL 
+pause 0x20
+msgbox @7 MSG_NORMAL 
+pause 0x20
+msgbox @8 MSG_NORMAL 
+pause 0x20
+msgbox @9 MSG_NORMAL
+pause 0x20
+msgbox @10 MSG_NORMAL
+pause 0x20
+msgbox @11 MSG_NORMAL
+pause 0x20
+trainerbattle 0x1 0xF6 0x0 @12 @13 @14
+'---------------
+#org @14
+msgbox @15 MSG_NORMAL '"JOEY: Hah!\nYou didn't except me h..."
+setflag 0xEE
+release
+end
+
+
+'---------
+' Strings
+'---------
+#org @1
+= JOEY: Yo!
+
+#org @2
+= [player]: ....
+
+#org @3
+= JOEY: ... Yo!
+
+#org @4
+= [player]: What...\nHow...\lWhy?
+
+#org @5
+= JOEY: Hah!\nYou didn't except me here,\ldid you?
+
+#org @6
+= [player]: To be completely honest,\nerr.. Nope...\lYou were supposed to be one of the\lfirst trainers on ROUTE 30...\lYou can't be here!
+
+#org @7
+= JOEY: Irrelevant.\nSeems like little JOEY did some\lserious training since\lGeneration 1\land finally made it to the\lELITE 4!
+
+#org @8
+= [player]: No...no you can't...\nYou have a RATICATE as a main\lPOK\h1BMON...
+
+#org @9
+= JOEY: Irrelevant.\nRATICATES rock!
+
+#org @10
+= [player]: ... Seems like an argument...
+
+#org @11
+= JOEY: Anyway, you came to\nchallenge the Champion or not?\lIf so, then it's time to feel the\lwrath of The Almighty Ultra Mega\lPowerful YOUNGSTER JOEY of Death\land Chaos!
+
+#org @12
+= [player]: ...
+
+#org @13
+= No way! My RATICATE'S got beaten?\nThat's unbelievable!
+
+#org @15
+= But...\nbut I thought I...\lAfter all these years...\lNahh, RATICATE still rock!\lFeel free to challenge the rest of\lthe ELITE FOUR.\lI'm heading back to ROUTE 30\lfor some serious training!
